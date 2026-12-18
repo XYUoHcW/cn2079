@@ -1,0 +1,5805 @@
+{
+	"file_type": "character",
+	"version": 5,
+	"id": "AvHppbeZ8vzV8RgP1",
+	"total_points": 196,
+	"points_record": [
+		{
+			"when": "2026-12-17T12:00:15+01:00",
+			"points": 196,
+			"reason": "Initial points"
+		}
+	],
+	"profile": {
+		"name": "Kubo Kurosawa",
+		"age": "50",
+		"birthday": "April 4",
+		"eyes": "Dark",
+		"hair": "Black",
+		"skin": "Light Brown",
+		"handedness": "Right",
+		"gender": "Male",
+		"height": "6'",
+		"weight": "185 lb",
+		"player_name": "J.J. Rodak",
+		"title": "detective sergeant (DS)",
+		"organization": "NCPD",
+		"tech_level": "10",
+		"portrait": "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"
+	},
+	"settings": {
+		"page": {
+			"paper_size": "letter",
+			"orientation": "portrait",
+			"top_margin": "0.25 in",
+			"left_margin": "0.25 in",
+			"bottom_margin": "0.25 in",
+			"right_margin": "0.25 in"
+		},
+		"layout": {
+			"root": {
+				"type": "column",
+				"weight": 1,
+				"children": [
+					{
+						"type": "row",
+						"weight": 1,
+						"children": [
+							{
+								"type": "block",
+								"key": "portrait",
+								"weight": 1,
+								"square": true
+							},
+							{
+								"type": "column",
+								"weight": 4.3,
+								"children": [
+									{
+										"type": "row",
+										"weight": 1,
+										"children": [
+											{
+												"type": "block",
+												"key": "identity",
+												"weight": 1.6
+											},
+											{
+												"type": "block",
+												"key": "miscellaneous",
+												"weight": 1
+											}
+										]
+									},
+									{
+										"type": "block",
+										"key": "description",
+										"weight": 1
+									}
+								]
+							},
+							{
+								"type": "block",
+								"key": "points",
+								"weight": 1
+							}
+						]
+					},
+					{
+						"type": "row",
+						"weight": 1,
+						"children": [
+							{
+								"type": "column",
+								"weight": 1.6,
+								"children": [
+									{
+										"type": "row",
+										"weight": 1,
+										"children": [
+											{
+												"type": "column",
+												"weight": 1,
+												"children": [
+													{
+														"type": "block",
+														"key": "primary_attributes",
+														"weight": 1
+													},
+													{
+														"type": "block",
+														"key": "damage",
+														"weight": 1
+													}
+												]
+											},
+											{
+												"type": "block",
+												"key": "secondary_attributes",
+												"weight": 1
+											}
+										]
+									},
+									{
+										"type": "block",
+										"key": "point_pools",
+										"weight": 1
+									}
+								]
+							},
+							{
+								"type": "block",
+								"key": "body",
+								"weight": 1.25
+							},
+							{
+								"type": "column",
+								"weight": 1.3,
+								"children": [
+									{
+										"type": "block",
+										"key": "encumbrance",
+										"weight": 1
+									},
+									{
+										"type": "block",
+										"key": "lifting",
+										"weight": 1
+									}
+								]
+							}
+						]
+					},
+					{
+						"type": "row",
+						"weight": 1,
+						"children": [
+							{
+								"type": "block",
+								"key": "reactions",
+								"weight": 1
+							},
+							{
+								"type": "block",
+								"key": "conditional_modifiers",
+								"weight": 1
+							}
+						]
+					},
+					{
+						"type": "block",
+						"key": "melee",
+						"weight": 1
+					},
+					{
+						"type": "block",
+						"key": "ranged",
+						"weight": 1
+					},
+					{
+						"type": "row",
+						"weight": 1,
+						"children": [
+							{
+								"type": "block",
+								"key": "traits",
+								"weight": 1
+							},
+							{
+								"type": "block",
+								"key": "skills",
+								"weight": 0.875
+							}
+						]
+					},
+					{
+						"type": "block",
+						"key": "spells",
+						"weight": 1
+					},
+					{
+						"type": "block",
+						"key": "equipment",
+						"weight": 1
+					},
+					{
+						"type": "block",
+						"key": "other_equipment",
+						"weight": 1
+					},
+					{
+						"type": "block",
+						"key": "notes",
+						"weight": 1
+					}
+				]
+			}
+		},
+		"attributes": [
+			{
+				"id": "st",
+				"type": "integer",
+				"name": "ST",
+				"full_name": "Strength",
+				"base": "10",
+				"cost_per_point": 10,
+				"cost_adj_percent_per_sm": 10
+			},
+			{
+				"id": "dx",
+				"type": "integer",
+				"name": "DX",
+				"full_name": "Dexterity",
+				"base": "10",
+				"cost_per_point": 20
+			},
+			{
+				"id": "iq",
+				"type": "integer",
+				"name": "IQ",
+				"full_name": "Intelligence",
+				"base": "10",
+				"cost_per_point": 20
+			},
+			{
+				"id": "ht",
+				"type": "integer",
+				"name": "HT",
+				"full_name": "Health",
+				"base": "10",
+				"cost_per_point": 10
+			},
+			{
+				"id": "will",
+				"type": "integer",
+				"name": "Will",
+				"base": "$iq",
+				"cost_per_point": 5
+			},
+			{
+				"id": "fright_check",
+				"type": "integer",
+				"name": "Fright Check",
+				"base": "$will",
+				"cost_per_point": 2
+			},
+			{
+				"id": "per",
+				"type": "integer",
+				"name": "Per",
+				"full_name": "Perception",
+				"base": "$iq",
+				"cost_per_point": 5
+			},
+			{
+				"id": "vision",
+				"type": "integer",
+				"name": "Vision",
+				"base": "$per",
+				"cost_per_point": 2
+			},
+			{
+				"id": "hearing",
+				"type": "integer",
+				"name": "Hearing",
+				"base": "$per",
+				"cost_per_point": 2
+			},
+			{
+				"id": "taste_smell",
+				"type": "integer",
+				"name": "Taste & Smell",
+				"base": "$per",
+				"cost_per_point": 2
+			},
+			{
+				"id": "touch",
+				"type": "integer",
+				"name": "Touch",
+				"base": "$per",
+				"cost_per_point": 2
+			},
+			{
+				"id": "basic_speed",
+				"type": "decimal",
+				"name": "Basic Speed",
+				"base": "($dx + $ht) / 4",
+				"cost_per_point": 20
+			},
+			{
+				"id": "basic_move",
+				"type": "integer",
+				"name": "Basic Move",
+				"base": "Math.floor($basic_speed)",
+				"cost_per_point": 5
+			},
+			{
+				"id": "fp",
+				"type": "pool",
+				"name": "FP",
+				"full_name": "Fatigue Points",
+				"base": "$ht",
+				"cost_per_point": 3,
+				"thresholds": [
+					{
+						"id": "lluMWd6o3hHfqEyI1",
+						"state": "Unconscious",
+						"value": "-$fp",
+						"features": [
+							{
+								"type": "attribute_bonus",
+								"attribute": "move",
+								"multiply": true,
+								"amount": 0.5
+							},
+							{
+								"type": "attribute_bonus",
+								"attribute": "dodge",
+								"multiply": true,
+								"amount": 0.5
+							},
+							{
+								"type": "attribute_bonus",
+								"limitation": "lifting_only",
+								"attribute": "st",
+								"multiply": true,
+								"amount": 0.5
+							}
+						],
+						"ops": [
+							"halve_move",
+							"halve_dodge",
+							"halve_st"
+						]
+					},
+					{
+						"id": "l0LrJDnfVPYs_-uQI",
+						"state": "Collapse",
+						"value": "0",
+						"explanation": "- Roll vs. Will to do anything besides talk or rest; failure causes unconsciousness\n- Each FP you lose below 0 also causes 1 HP of injury\n- Move, Dodge and ST are halved (B426)",
+						"features": [
+							{
+								"type": "attribute_bonus",
+								"attribute": "move",
+								"multiply": true,
+								"amount": 0.5
+							},
+							{
+								"type": "attribute_bonus",
+								"attribute": "dodge",
+								"multiply": true,
+								"amount": 0.5
+							},
+							{
+								"type": "attribute_bonus",
+								"limitation": "lifting_only",
+								"attribute": "st",
+								"multiply": true,
+								"amount": 0.5
+							}
+						],
+						"ops": [
+							"halve_move",
+							"halve_dodge",
+							"halve_st"
+						]
+					},
+					{
+						"id": "lSB3Gw8_6xsmaqN-x",
+						"state": "Tired",
+						"value": "Math.ceil($fp / 3) - 1",
+						"explanation": "Move, Dodge and ST are halved (B426)",
+						"features": [
+							{
+								"type": "attribute_bonus",
+								"attribute": "move",
+								"multiply": true,
+								"amount": 0.5
+							},
+							{
+								"type": "attribute_bonus",
+								"attribute": "dodge",
+								"multiply": true,
+								"amount": 0.5
+							},
+							{
+								"type": "attribute_bonus",
+								"limitation": "lifting_only",
+								"attribute": "st",
+								"multiply": true,
+								"amount": 0.5
+							}
+						],
+						"ops": [
+							"halve_move",
+							"halve_dodge",
+							"halve_st"
+						]
+					},
+					{
+						"id": "lEEDz2JtZYh2-SEgX",
+						"state": "Tiring",
+						"value": "$fp - 1"
+					},
+					{
+						"id": "lVaXOwvjNtlX2FzEW",
+						"state": "Rested",
+						"value": "$fp"
+					}
+				]
+			},
+			{
+				"id": "hp",
+				"type": "pool",
+				"name": "HP",
+				"full_name": "Hit Points",
+				"base": "$st",
+				"cost_per_point": 2,
+				"cost_adj_percent_per_sm": 10,
+				"thresholds": [
+					{
+						"id": "lDyO3pkC2I77a6l6y",
+						"state": "Dead",
+						"value": "Math.round(-$hp * 5)",
+						"features": [
+							{
+								"type": "attribute_bonus",
+								"attribute": "move",
+								"multiply": true,
+								"amount": 0.5
+							},
+							{
+								"type": "attribute_bonus",
+								"attribute": "dodge",
+								"multiply": true,
+								"amount": 0.5
+							}
+						],
+						"ops": [
+							"halve_move",
+							"halve_dodge"
+						]
+					},
+					{
+						"id": "l4C8Cfgv9LnLt1Qwr",
+						"state": "Dying #4",
+						"value": "Math.round(-$hp * 4)",
+						"explanation": "- Roll vs. HT to avoid death\n- Roll vs. HT-4 every second to avoid falling unconscious\n- Move and Dodge are halved (B419)",
+						"features": [
+							{
+								"type": "attribute_bonus",
+								"attribute": "move",
+								"multiply": true,
+								"amount": 0.5
+							},
+							{
+								"type": "attribute_bonus",
+								"attribute": "dodge",
+								"multiply": true,
+								"amount": 0.5
+							}
+						],
+						"ops": [
+							"halve_move",
+							"halve_dodge"
+						]
+					},
+					{
+						"id": "lzA6NdQNZ2QrECaEY",
+						"state": "Dying #3",
+						"value": "Math.round(-$hp * 3)",
+						"explanation": "- Roll vs. HT to avoid death\n- Roll vs. HT-3 every second to avoid falling unconscious\n- Move and Dodge are halved (B419)",
+						"features": [
+							{
+								"type": "attribute_bonus",
+								"attribute": "move",
+								"multiply": true,
+								"amount": 0.5
+							},
+							{
+								"type": "attribute_bonus",
+								"attribute": "dodge",
+								"multiply": true,
+								"amount": 0.5
+							}
+						],
+						"ops": [
+							"halve_move",
+							"halve_dodge"
+						]
+					},
+					{
+						"id": "l8MGGVkG4dQkFRknl",
+						"state": "Dying #2",
+						"value": "Math.round(-$hp * 2)",
+						"explanation": "- Roll vs. HT to avoid death\n- Roll vs. HT-2 every second to avoid falling unconscious\n- Move and Dodge are halved (B419)",
+						"features": [
+							{
+								"type": "attribute_bonus",
+								"attribute": "move",
+								"multiply": true,
+								"amount": 0.5
+							},
+							{
+								"type": "attribute_bonus",
+								"attribute": "dodge",
+								"multiply": true,
+								"amount": 0.5
+							}
+						],
+						"ops": [
+							"halve_move",
+							"halve_dodge"
+						]
+					},
+					{
+						"id": "l786hiRtAyiZEQIp2",
+						"state": "Dying #1",
+						"value": "-$hp",
+						"explanation": "- Roll vs. HT to avoid death\n- Roll vs. HT-1 every second to avoid falling unconscious\n- Move and Dodge are halved (B419)",
+						"features": [
+							{
+								"type": "attribute_bonus",
+								"attribute": "move",
+								"multiply": true,
+								"amount": 0.5
+							},
+							{
+								"type": "attribute_bonus",
+								"attribute": "dodge",
+								"multiply": true,
+								"amount": 0.5
+							}
+						],
+						"ops": [
+							"halve_move",
+							"halve_dodge"
+						]
+					},
+					{
+						"id": "lv0Xe7J0ZozwVcLD_",
+						"state": "Collapse",
+						"value": "0",
+						"explanation": "- Roll vs. HT every second to avoid falling unconscious\n- Move and Dodge are halved (B419)",
+						"features": [
+							{
+								"type": "attribute_bonus",
+								"attribute": "move",
+								"multiply": true,
+								"amount": 0.5
+							},
+							{
+								"type": "attribute_bonus",
+								"attribute": "dodge",
+								"multiply": true,
+								"amount": 0.5
+							}
+						],
+						"ops": [
+							"halve_move",
+							"halve_dodge"
+						]
+					},
+					{
+						"id": "lxwdx2jxHhWZ4l5Kz",
+						"state": "Reeling",
+						"value": "Math.ceil($hp / 3) - 1",
+						"explanation": "Move and Dodge are halved (B419)",
+						"features": [
+							{
+								"type": "attribute_bonus",
+								"attribute": "move",
+								"multiply": true,
+								"amount": 0.5
+							},
+							{
+								"type": "attribute_bonus",
+								"attribute": "dodge",
+								"multiply": true,
+								"amount": 0.5
+							}
+						],
+						"ops": [
+							"halve_move",
+							"halve_dodge"
+						]
+					},
+					{
+						"id": "lru2Jk6eogs2wUjVh",
+						"state": "Wounded",
+						"value": "$hp - 1"
+					},
+					{
+						"id": "llYQN1_nj87Vg-lmR",
+						"state": "Healthy",
+						"value": "$hp"
+					}
+				]
+			}
+		],
+		"body_type": {
+			"name": "Humanoid",
+			"roll": "3d",
+			"locations": [
+				{
+					"id": "eye",
+					"choice_name": "Eyes",
+					"table_name": "Eyes",
+					"hit_penalty": -9,
+					"description": "An attack that misses by 1 hits the torso instead. Only\nimpaling (imp), piercing (pi-, pi, pi+, pi++), and\ntight-beam burning (burn) attacks can target the eye – and\nonly from the front or sides. Injury over HP÷10 blinds the\neye. Otherwise, treat as skull, but without the extra DR!",
+					"calc": {
+						"roll_range": "-",
+						"dr": {
+							"all": 14
+						}
+					}
+				},
+				{
+					"id": "skull",
+					"choice_name": "Skull",
+					"table_name": "Skull",
+					"slots": 2,
+					"hit_penalty": -7,
+					"dr_bonus": 2,
+					"description": "An attack that misses by 1 hits the torso instead. Wounding\nmodifier is x4. Knockdown rolls are at -10. Critical hits\nuse the Critical Head Blow Table (B556). Exception: These\nspecial effects do not apply to toxic (tox) damage.",
+					"calc": {
+						"roll_range": "3-4",
+						"dr": {
+							"all": 14
+						}
+					}
+				},
+				{
+					"id": "face",
+					"choice_name": "Face",
+					"table_name": "Face",
+					"slots": 1,
+					"hit_penalty": -5,
+					"description": "An attack that misses by 1 hits the torso instead. Jaw,\ncheeks, nose, ears, etc. If the target has an open-faced\nhelmet, ignore its DR. Knockdown rolls are at -5. Critical\nhits use the Critical Head Blow Table (B556). Corrosion\n(cor) damage gets a x1½ wounding modifier, and if it\ninflicts a major wound, it also blinds one eye (both eyes on\ndamage over full HP). Random attacks from behind hit the\nskull instead.",
+					"calc": {
+						"roll_range": "5",
+						"dr": {
+							"all": 12
+						}
+					}
+				},
+				{
+					"id": "leg",
+					"choice_name": "Leg",
+					"table_name": "Right Leg",
+					"slots": 2,
+					"hit_penalty": -2,
+					"description": "Reduce the wounding multiplier of large piercing (pi+), huge\npiercing (pi++), and impaling (imp) damage to x1. Any major\nwound (loss of over ½ HP from one blow) cripples the limb.\nDamage beyond that threshold is lost.",
+					"calc": {
+						"roll_range": "6-7",
+						"dr": {
+							"all": 12
+						}
+					}
+				},
+				{
+					"id": "arm",
+					"choice_name": "Arm",
+					"table_name": "Right Arm",
+					"slots": 1,
+					"hit_penalty": -2,
+					"description": "Reduce the wounding multiplier of large piercing (pi+), huge\npiercing (pi++), and impaling (imp) damage to x1. Any major\nwound (loss of over ½ HP from one blow) cripples the limb.\nDamage beyond that threshold is lost. If holding a shield,\ndouble the penalty to hit: -4 for shield arm instead of -2.",
+					"calc": {
+						"roll_range": "8",
+						"dr": {
+							"all": 12
+						}
+					}
+				},
+				{
+					"id": "torso",
+					"choice_name": "Torso",
+					"table_name": "Torso",
+					"slots": 2,
+					"calc": {
+						"roll_range": "9-10",
+						"dr": {
+							"all": 19
+						}
+					}
+				},
+				{
+					"id": "groin",
+					"choice_name": "Groin",
+					"table_name": "Groin",
+					"slots": 1,
+					"hit_penalty": -3,
+					"description": "An attack that misses by 1 hits the torso instead. Human\nmales and the males of similar species suffer double shock\nfrom crushing (cr) damage, and get -5 to knockdown rolls.\nOtherwise, treat as a torso hit.",
+					"calc": {
+						"roll_range": "11",
+						"dr": {
+							"all": 19
+						}
+					}
+				},
+				{
+					"id": "arm",
+					"choice_name": "Arm",
+					"table_name": "Left Arm",
+					"slots": 1,
+					"hit_penalty": -2,
+					"description": "Reduce the wounding multiplier of large piercing (pi+), huge\npiercing (pi++), and impaling (imp) damage to x1. Any major\nwound (loss of over ½ HP from one blow) cripples the limb.\nDamage beyond that threshold is lost. If holding a shield,\ndouble the penalty to hit: -4 for shield arm instead of -2.",
+					"calc": {
+						"roll_range": "12",
+						"dr": {
+							"all": 12
+						}
+					}
+				},
+				{
+					"id": "leg",
+					"choice_name": "Leg",
+					"table_name": "Left Leg",
+					"slots": 2,
+					"hit_penalty": -2,
+					"description": "Reduce the wounding multiplier of large piercing (pi+), huge\npiercing (pi++), and impaling (imp) damage to x1. Any major\nwound (loss of over ½ HP from one blow) cripples the limb.\nDamage beyond that threshold is lost.",
+					"calc": {
+						"roll_range": "13-14",
+						"dr": {
+							"all": 12
+						}
+					}
+				},
+				{
+					"id": "hand",
+					"choice_name": "Hand",
+					"table_name": "Hand",
+					"slots": 1,
+					"hit_penalty": -4,
+					"description": "If holding a shield, double the penalty to hit: -8 for\nshield hand instead of -4. Reduce the wounding multiplier of\nlarge piercing (pi+), huge piercing (pi++), and impaling\n(imp) damage to x1. Any major wound (loss of over ⅓ HP\nfrom one blow) cripples the extremity. Damage beyond that\nthreshold is lost.",
+					"calc": {
+						"roll_range": "15",
+						"dr": {
+							"all": 12
+						}
+					}
+				},
+				{
+					"id": "foot",
+					"choice_name": "Foot",
+					"table_name": "Foot",
+					"slots": 1,
+					"hit_penalty": -4,
+					"description": "Reduce the wounding multiplier of large piercing (pi+), huge\npiercing (pi++), and impaling (imp) damage to x1. Any major\nwound (loss of over ⅓ HP from one blow) cripples the\nextremity. Damage beyond that threshold is lost.",
+					"calc": {
+						"roll_range": "16",
+						"dr": {
+							"all": 12
+						}
+					}
+				},
+				{
+					"id": "neck",
+					"choice_name": "Neck",
+					"table_name": "Neck",
+					"slots": 2,
+					"hit_penalty": -5,
+					"description": "An attack that misses by 1 hits the torso instead. Neck and\nthroat. Increase the wounding multiplier of crushing (cr)\nand corrosion (cor) attacks to x1½, and that of cutting\n(cut) damage to x2. At the GM’s option, anyone killed by a\ncutting (cut) blow to the neck is decapitated!",
+					"calc": {
+						"roll_range": "17-18",
+						"dr": {
+							"all": 12
+						}
+					}
+				},
+				{
+					"id": "vitals",
+					"choice_name": "Vitals",
+					"table_name": "Vitals",
+					"hit_penalty": -3,
+					"description": "An attack that misses by 1 hits the torso instead. Heart,\nlungs, kidneys, etc. Increase the wounding modifier for an\nimpaling (imp) or any piercing (pi-, pi, pi+, pi++) attack\nto x3. Increase the wounding modifier for a tight-beam\nburning (burn) attack to x2. Other attacks cannot target the\nvitals.",
+					"calc": {
+						"roll_range": "-",
+						"dr": {
+							"all": 19
+						}
+					}
+				}
+			]
+		},
+		"damage_progression": "basic_set",
+		"default_length_units": "ft_in",
+		"default_weight_units": "lb",
+		"user_description_display": "tooltip",
+		"modifiers_display": "inline",
+		"notes_display": "inline",
+		"skill_level_adj_display": "tooltip",
+		"show_spell_adj": true,
+		"buy_percent": 100,
+		"sell_percent": 50
+	},
+	"attributes": [
+		{
+			"attr_id": "st",
+			"adj": 1,
+			"calc": {
+				"value": 11,
+				"current": 11,
+				"points": 10
+			}
+		},
+		{
+			"attr_id": "dx",
+			"adj": 2,
+			"calc": {
+				"value": 12,
+				"current": 12,
+				"points": 40
+			}
+		},
+		{
+			"attr_id": "iq",
+			"adj": 1,
+			"calc": {
+				"value": 11,
+				"current": 11,
+				"points": 20
+			}
+		},
+		{
+			"attr_id": "ht",
+			"adj": 0,
+			"calc": {
+				"value": 10,
+				"current": 10,
+				"points": 0
+			}
+		},
+		{
+			"attr_id": "will",
+			"adj": 0,
+			"calc": {
+				"value": 11,
+				"current": 11,
+				"points": 0
+			}
+		},
+		{
+			"attr_id": "fright_check",
+			"adj": 0,
+			"calc": {
+				"value": 11,
+				"current": 11,
+				"points": 0
+			}
+		},
+		{
+			"attr_id": "per",
+			"adj": 0,
+			"calc": {
+				"value": 11,
+				"current": 11,
+				"points": 0
+			}
+		},
+		{
+			"attr_id": "vision",
+			"adj": 0,
+			"calc": {
+				"value": 14,
+				"current": 14,
+				"points": 0
+			}
+		},
+		{
+			"attr_id": "hearing",
+			"adj": 0,
+			"calc": {
+				"value": 11,
+				"current": 11,
+				"points": 0
+			}
+		},
+		{
+			"attr_id": "taste_smell",
+			"adj": 0,
+			"calc": {
+				"value": 11,
+				"current": 11,
+				"points": 0
+			}
+		},
+		{
+			"attr_id": "touch",
+			"adj": 0,
+			"calc": {
+				"value": 11,
+				"current": 11,
+				"points": 0
+			}
+		},
+		{
+			"attr_id": "basic_speed",
+			"adj": 0,
+			"calc": {
+				"value": 5.5,
+				"current": 5.5,
+				"points": 0
+			}
+		},
+		{
+			"attr_id": "basic_move",
+			"adj": 0,
+			"calc": {
+				"value": 5,
+				"current": 5,
+				"points": 0
+			}
+		},
+		{
+			"attr_id": "fp",
+			"adj": 0,
+			"calc": {
+				"value": 10,
+				"current": 10,
+				"points": 0
+			}
+		},
+		{
+			"attr_id": "hp",
+			"adj": 0,
+			"calc": {
+				"value": 11,
+				"current": 11,
+				"points": 0
+			}
+		}
+	],
+	"traits": [
+		{
+			"id": "Tdf2yZ_6UCg65pqlW",
+			"source": {
+				"library": "/gcs_user_library",
+				"path": "Cyberpunk 2079/Cyberpunk2079 Meta-Traits.adq",
+				"id": "TJz4WOHk8NBKKZjOW"
+			},
+			"name": "Neuroport",
+			"children": [
+				{
+					"id": "TAGavmMWT_-pHPibh",
+					"source": {
+						"library": "richardwilkes/gcs_master_library",
+						"path": "Ultra Tech/Ultra Tech Meta-Traits.adq",
+						"id": "TormoepiG_m9LMYLX"
+					},
+					"name": "Chip Slots (TL9)",
+					"reference": "UT216",
+					"local_notes": "Major procedure (minor at TL10-12). Cost is $5,000 per slot plus $3,000 per point of abilities that a chip can hold. LC3.",
+					"children": [
+						{
+							"id": "tu6c5IVaZge3AvE8K",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Ultra Tech/Ultra Tech Meta-Traits.adq",
+								"id": "tmgBjVQ8JJjF00ZU9"
+							},
+							"name": "Modular Abilities (Chip Slots)",
+							"reference": "B71",
+							"tags": [
+								"Advantage",
+								"Exotic",
+								"Mental"
+							],
+							"modifiers": [
+								{
+									"id": "mntbDJkmNUFCjbiop",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Ultra Tech/Ultra Tech Meta-Traits.adq",
+										"id": "malnI3c_NA6Ldvv_i"
+									},
+									"name": "Temporary Disadvantage, Electrical",
+									"cost_adj": "-20%"
+								}
+							],
+							"base_points": 5,
+							"points_per_level": 3,
+							"can_level": true,
+							"levels": 1,
+							"calc": {
+								"points": 7,
+								"level": 1,
+								"current_level": 1
+							}
+						},
+						{
+							"id": "tPlKYoVn1CgI4vb5g",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Ultra Tech/Ultra Tech Meta-Traits.adq",
+								"id": "tmgBjVQ8JJjF00ZU9"
+							},
+							"name": "Modular Abilities (Chip Slots)",
+							"reference": "B71",
+							"tags": [
+								"Advantage",
+								"Exotic",
+								"Mental"
+							],
+							"modifiers": [
+								{
+									"id": "my5RjmKrDDz11wobQ",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Ultra Tech/Ultra Tech Meta-Traits.adq",
+										"id": "malnI3c_NA6Ldvv_i"
+									},
+									"name": "Temporary Disadvantage, Electrical",
+									"cost_adj": "-20%"
+								}
+							],
+							"base_points": 5,
+							"points_per_level": 3,
+							"can_level": true,
+							"levels": 1,
+							"calc": {
+								"points": 7,
+								"level": 1,
+								"current_level": 1
+							}
+						}
+					],
+					"calc": {
+						"points": 14
+					}
+				},
+				{
+					"id": "TC9SR1iEWcRqc0OkM",
+					"source": {
+						"library": "richardwilkes/gcs_master_library",
+						"path": "Ultra Tech/Ultra Tech Meta-Traits.adq",
+						"id": "Te7rurfPlIUycz_sc"
+					},
+					"name": "Neural Jack (TL9)",
+					"reference": "UT217",
+					"local_notes": "Major procedure (minor at TL10-12). $4,000. LC3.",
+					"children": [
+						{
+							"id": "tVy7NWTKt8g5xqfzE",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Ultra Tech/Ultra Tech Meta-Traits.adq",
+								"id": "t2w6ShwfSmh0SBc_5"
+							},
+							"name": "Telecommunication",
+							"reference": "B91",
+							"tags": [
+								"Advantage",
+								"Exotic",
+								"Mental",
+								"Physical"
+							],
+							"modifiers": [
+								{
+									"id": "mSYmp1YBaqPgOL45k",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Ultra Tech/Ultra Tech Meta-Traits.adq",
+										"id": "m1UjV2Favka4yI9j0"
+									},
+									"name": "Sensie",
+									"reference": "P82",
+									"cost_adj": "80%"
+								},
+								{
+									"id": "mXicZYrz3TZoXfLbj",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Ultra Tech/Ultra Tech Meta-Traits.adq",
+										"id": "moppB3zdePoUkEcQZ"
+									},
+									"name": "Cable Jack",
+									"reference": "UT31",
+									"cost_adj": "5"
+								}
+							],
+							"calc": {
+								"points": 9
+							}
+						}
+					],
+					"calc": {
+						"points": 9
+					}
+				},
+				{
+					"id": "THJfcPW53u0LqpCu4",
+					"source": {
+						"library": "richardwilkes/gcs_master_library",
+						"path": "Ultra Tech/Ultra Tech Meta-Traits.adq",
+						"id": "TR9pxShU1fe06LzBz"
+					},
+					"name": "Computer Implant (TL9)",
+					"reference": "UT215",
+					"local_notes": "Major procedure (minor at TL10-12). $4,000 + the cost of a tiny computer (p. 22) with the compact option. LC4.",
+					"children": [
+						{
+							"id": "tEUyUGd3eOUDzFR3D",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Ultra Tech/Ultra Tech Meta-Traits.adq",
+								"id": "tbM89yiK8kEVnGFc7"
+							},
+							"name": "Eidetic Memory",
+							"reference": "B51",
+							"tags": [
+								"Advantage",
+								"Mental"
+							],
+							"modifiers": [
+								{
+									"id": "m-l8Pxd923sC7G5Up",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Ultra Tech/Ultra Tech Meta-Traits.adq",
+										"id": "mSlzFr4ycY5bQc_a7"
+									},
+									"name": "Photographic",
+									"reference": "B51",
+									"cost_adj": "5"
+								},
+								{
+									"id": "mCGm6khby9C70JBOs",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Ultra Tech/Ultra Tech Meta-Traits.adq",
+										"id": "muxXo52oEByWaQnq1"
+									},
+									"name": "Temporary Disadvantage, Electrical",
+									"cost_adj": "-20%"
+								},
+								{
+									"id": "mYRB-TaKXxg7V66hA",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Ultra Tech/Ultra Tech Meta-Traits.adq",
+										"id": "mEbAyGP3elJmPOPGU"
+									},
+									"name": "Recorded data only",
+									"cost_adj": "-20%"
+								}
+							],
+							"base_points": 5,
+							"calc": {
+								"points": 6
+							}
+						},
+						{
+							"id": "t4O4cY4vHe3Sg6Qal",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Ultra Tech/Ultra Tech Meta-Traits.adq",
+								"id": "tRXqtB9-5vfigQRLW"
+							},
+							"name": "Accessory (Tiny computer)",
+							"reference": "B100",
+							"tags": [
+								"Exotic",
+								"Perk",
+								"Physical"
+							],
+							"base_points": 1,
+							"calc": {
+								"points": 1
+							}
+						}
+					],
+					"calc": {
+						"points": 7
+					}
+				},
+				{
+					"id": "T4LAs8-QdqBAa6tun",
+					"source": {
+						"library": "richardwilkes/gcs_master_library",
+						"path": "Ultra Tech/Ultra Tech Meta-Traits.adq",
+						"id": "TaYwser7A85Mb7v9r"
+					},
+					"name": "Implant Radio (TL9)",
+					"reference": "UT211",
+					"local_notes": "Simple procedure. $100. LC4.",
+					"children": [
+						{
+							"id": "tiKAO5tp7DjcmIbeG",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Ultra Tech/Ultra Tech Meta-Traits.adq",
+								"id": "tYiljco30mM6vHUd6"
+							},
+							"name": "Telecommunication",
+							"reference": "B91",
+							"tags": [
+								"Advantage",
+								"Exotic",
+								"Mental",
+								"Physical"
+							],
+							"modifiers": [
+								{
+									"id": "m2-PKm3YmxHbjAz76",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Ultra Tech/Ultra Tech Meta-Traits.adq",
+										"id": "m5FVj5tI7mpp0v_fj"
+									},
+									"name": "Radio",
+									"reference": "B91",
+									"cost_adj": "10"
+								},
+								{
+									"id": "mApum2J2e-L8fqXLv",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Ultra Tech/Ultra Tech Meta-Traits.adq",
+										"id": "mmdfUmjU2zuvcmrqk"
+									},
+									"name": "Secure",
+									"reference": "P82",
+									"cost_adj": "20%"
+								},
+								{
+									"id": "mz2WHHCDEMeQ6ZCRw",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Ultra Tech/Ultra Tech Meta-Traits.adq",
+										"id": "mVCGOpjis08mGKIsL"
+									},
+									"name": "Reduced Range, 1/10",
+									"cost_adj": "-30%"
+								},
+								{
+									"id": "mjhgIfXAyHxaX90i-",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Ultra Tech/Ultra Tech Meta-Traits.adq",
+										"id": "m_NdHbOAczMBbQoJJ"
+									},
+									"name": "Temporary Disadvantage, Electrical",
+									"cost_adj": "-20%"
+								}
+							],
+							"calc": {
+								"points": 7
+							}
+						}
+					],
+					"calc": {
+						"points": 7
+					}
+				}
+			],
+			"calc": {
+				"points": 37
+			}
+		},
+		{
+			"id": "TGaKECjmnLDMnqVI6",
+			"source": {
+				"library": "richardwilkes/gcs_master_library",
+				"path": "Ultra Tech/Ultra Tech Meta-Traits.adq",
+				"id": "Tv09zRP3wDXjV1izf"
+			},
+			"name": "Subdermal Armor (TL9)",
+			"reference": "UT211",
+			"local_notes": "Radical procedure (major at TL10-12). $2,000. LC2.",
+			"children": [
+				{
+					"id": "tJMxo_HWk1EbjFKs4",
+					"source": {
+						"library": "richardwilkes/gcs_master_library",
+						"path": "Ultra Tech/Ultra Tech Meta-Traits.adq",
+						"id": "tNdiWZaRSfoD2qTn2"
+					},
+					"name": "Damage Resistance",
+					"reference": "B47",
+					"tags": [
+						"Advantage",
+						"Exotic",
+						"Physical"
+					],
+					"modifiers": [
+						{
+							"id": "m8AE2OuZTVJz_vDdz",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Ultra Tech/Ultra Tech Meta-Traits.adq",
+								"id": "mxQyNhFPNMThxBQU7"
+							},
+							"name": "Limited",
+							"reference": "B46",
+							"local_notes": "Piercing and Cutting",
+							"cost_adj": "-20%"
+						},
+						{
+							"id": "moUicR-snKuGOfr4o",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Ultra Tech/Ultra Tech Meta-Traits.adq",
+								"id": "mCco1F6k7KH_coy7J"
+							},
+							"name": "Tough Skin",
+							"local_notes": "Effects that just require skin contact or a scratch ignore this DR",
+							"cost_adj": "-40%"
+						}
+					],
+					"points_per_level": 5,
+					"features": [
+						{
+							"type": "dr_bonus",
+							"locations": [
+								"eye"
+							],
+							"amount": 1,
+							"per_level": true
+						},
+						{
+							"type": "dr_bonus",
+							"locations": [
+								"skull"
+							],
+							"amount": 1,
+							"per_level": true
+						},
+						{
+							"type": "dr_bonus",
+							"locations": [
+								"face"
+							],
+							"amount": 1,
+							"per_level": true
+						},
+						{
+							"type": "dr_bonus",
+							"locations": [
+								"neck"
+							],
+							"amount": 1,
+							"per_level": true
+						},
+						{
+							"type": "dr_bonus",
+							"locations": [
+								"torso"
+							],
+							"amount": 1,
+							"per_level": true
+						},
+						{
+							"type": "dr_bonus",
+							"locations": [
+								"vitals"
+							],
+							"amount": 1,
+							"per_level": true
+						},
+						{
+							"type": "dr_bonus",
+							"locations": [
+								"groin"
+							],
+							"amount": 1,
+							"per_level": true
+						},
+						{
+							"type": "dr_bonus",
+							"locations": [
+								"arm"
+							],
+							"amount": 1,
+							"per_level": true
+						},
+						{
+							"type": "dr_bonus",
+							"locations": [
+								"hand"
+							],
+							"amount": 1,
+							"per_level": true
+						},
+						{
+							"type": "dr_bonus",
+							"locations": [
+								"leg"
+							],
+							"amount": 1,
+							"per_level": true
+						},
+						{
+							"type": "dr_bonus",
+							"locations": [
+								"foot"
+							],
+							"amount": 1,
+							"per_level": true
+						},
+						{
+							"type": "dr_bonus",
+							"locations": [
+								"tail"
+							],
+							"amount": 1,
+							"per_level": true
+						},
+						{
+							"type": "dr_bonus",
+							"locations": [
+								"wing"
+							],
+							"amount": 1,
+							"per_level": true
+						},
+						{
+							"type": "dr_bonus",
+							"locations": [
+								"fin"
+							],
+							"amount": 1,
+							"per_level": true
+						},
+						{
+							"type": "dr_bonus",
+							"locations": [
+								"brain"
+							],
+							"amount": 1,
+							"per_level": true
+						}
+					],
+					"can_level": true,
+					"levels": 8,
+					"calc": {
+						"points": 16,
+						"level": 8,
+						"current_level": 8
+					}
+				},
+				{
+					"id": "tvNuE8CqJbaYL4sg7",
+					"source": {
+						"library": "richardwilkes/gcs_master_library",
+						"path": "Ultra Tech/Ultra Tech Meta-Traits.adq",
+						"id": "t3jKS3CH4mZ0HgBuJ"
+					},
+					"name": "Damage Resistance",
+					"reference": "B47",
+					"tags": [
+						"Advantage",
+						"Exotic",
+						"Physical"
+					],
+					"modifiers": [
+						{
+							"id": "mdkGLip4lo8MoRoXc",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Ultra Tech/Ultra Tech Meta-Traits.adq",
+								"id": "mia4iX91h7r6lFNuY"
+							},
+							"name": "Tough Skin",
+							"local_notes": "Effects that just require skin contact or a scratch ignore this DR",
+							"cost_adj": "-40%"
+						}
+					],
+					"points_per_level": 5,
+					"features": [
+						{
+							"type": "dr_bonus",
+							"locations": [
+								"eye"
+							],
+							"amount": 1,
+							"per_level": true
+						},
+						{
+							"type": "dr_bonus",
+							"locations": [
+								"skull"
+							],
+							"amount": 1,
+							"per_level": true
+						},
+						{
+							"type": "dr_bonus",
+							"locations": [
+								"face"
+							],
+							"amount": 1,
+							"per_level": true
+						},
+						{
+							"type": "dr_bonus",
+							"locations": [
+								"neck"
+							],
+							"amount": 1,
+							"per_level": true
+						},
+						{
+							"type": "dr_bonus",
+							"locations": [
+								"torso"
+							],
+							"amount": 1,
+							"per_level": true
+						},
+						{
+							"type": "dr_bonus",
+							"locations": [
+								"vitals"
+							],
+							"amount": 1,
+							"per_level": true
+						},
+						{
+							"type": "dr_bonus",
+							"locations": [
+								"groin"
+							],
+							"amount": 1,
+							"per_level": true
+						},
+						{
+							"type": "dr_bonus",
+							"locations": [
+								"arm"
+							],
+							"amount": 1,
+							"per_level": true
+						},
+						{
+							"type": "dr_bonus",
+							"locations": [
+								"hand"
+							],
+							"amount": 1,
+							"per_level": true
+						},
+						{
+							"type": "dr_bonus",
+							"locations": [
+								"leg"
+							],
+							"amount": 1,
+							"per_level": true
+						},
+						{
+							"type": "dr_bonus",
+							"locations": [
+								"foot"
+							],
+							"amount": 1,
+							"per_level": true
+						},
+						{
+							"type": "dr_bonus",
+							"locations": [
+								"tail"
+							],
+							"amount": 1,
+							"per_level": true
+						},
+						{
+							"type": "dr_bonus",
+							"locations": [
+								"wing"
+							],
+							"amount": 1,
+							"per_level": true
+						},
+						{
+							"type": "dr_bonus",
+							"locations": [
+								"fin"
+							],
+							"amount": 1,
+							"per_level": true
+						},
+						{
+							"type": "dr_bonus",
+							"locations": [
+								"brain"
+							],
+							"amount": 1,
+							"per_level": true
+						}
+					],
+					"can_level": true,
+					"levels": 4,
+					"calc": {
+						"points": 12,
+						"level": 4,
+						"current_level": 4
+					}
+				}
+			],
+			"calc": {
+				"points": 28
+			}
+		},
+		{
+			"id": "TNDYWSgjb-Gcol_tw",
+			"source": {
+				"library": "richardwilkes/gcs_master_library",
+				"path": "Ultra Tech/Ultra Tech Meta-Traits.adq",
+				"id": "TFTPbtdKp1mMYtKUF"
+			},
+			"name": "Kiroshi \"Doomsayer\" Optics (TL10)",
+			"reference": "UT209",
+			"local_notes": "Two major eye procedures. $10,000. LC4.",
+			"children": [
+				{
+					"id": "tfQWv410p1Ncrpm3Q",
+					"source": {
+						"library": "richardwilkes/gcs_master_library",
+						"path": "Basic Set/Basic Set Traits.adq",
+						"id": "tOzNzbrbSew6q7kjX"
+					},
+					"name": "Hyperspectral Vision",
+					"reference": "B60,P51",
+					"tags": [
+						"Advantage",
+						"Exotic",
+						"Physical"
+					],
+					"prereqs": {
+						"type": "prereq_list",
+						"all": true,
+						"prereqs": [
+							{
+								"type": "trait_prereq",
+								"has": false,
+								"name": {
+									"compare": "is",
+									"qualifier": "infravision"
+								}
+							},
+							{
+								"type": "trait_prereq",
+								"has": false,
+								"name": {
+									"compare": "is",
+									"qualifier": "ultravision"
+								}
+							}
+						]
+					},
+					"modifiers": [
+						{
+							"id": "m3eAWF601JBtVZ1uO",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Basic Set/Basic Set Traits.adq",
+								"id": "m7jOl1jCf3hYkPNKS"
+							},
+							"name": "Extended Low-Band",
+							"reference": "B60",
+							"cost_adj": "30%"
+						},
+						{
+							"id": "m38C81osaNgVBVhEL",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Basic Set/Basic Set Traits.adq",
+								"id": "mebPBveBMnXuH_rdr"
+							},
+							"name": "Extended High-Band",
+							"reference": "B60",
+							"cost_adj": "30%",
+							"disabled": true
+						},
+						{
+							"id": "meeyEFCmZCZRuLCdr",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Basic Set/Basic Set Traits.adq",
+								"id": "mD0ade4ptOrw2CIr4"
+							},
+							"name": "Extended",
+							"reference": "P52",
+							"local_notes": "@Special@",
+							"cost_adj": "30%",
+							"disabled": true
+						},
+						{
+							"id": "mA3QoInXR0tAuBuDE",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Ultra Tech/Ultra Tech Meta-Traits.adq",
+								"id": "mM4nPj7PwWEIgzfPD"
+							},
+							"name": "Temporary Disadvantage, Electrical",
+							"cost_adj": "-20%"
+						}
+					],
+					"base_points": 25,
+					"features": [
+						{
+							"type": "conditional_modifier",
+							"situation": "spot hidden clues or objects with Forensics, Observation or Search",
+							"amount": 3
+						},
+						{
+							"type": "attribute_bonus",
+							"attribute": "vision",
+							"amount": 3
+						},
+						{
+							"type": "skill_bonus",
+							"selection_type": "skills_with_name",
+							"name": {
+								"compare": "is",
+								"qualifier": "Tracking"
+							},
+							"amount": 3
+						}
+					],
+					"calc": {
+						"points": 28
+					}
+				},
+				{
+					"id": "tigs88lEWYwfQjaAx",
+					"source": {
+						"library": "richardwilkes/gcs_master_library",
+						"path": "Ultra Tech/Ultra Tech Meta-Traits.adq",
+						"id": "tx6PWBrQIGPeswPf3"
+					},
+					"name": "Protected Sense (Vision)",
+					"reference": "B78",
+					"tags": [
+						"Advantage",
+						"Exotic",
+						"Physical"
+					],
+					"base_points": 5,
+					"calc": {
+						"points": 5
+					}
+				},
+				{
+					"id": "tev3hHPdZ4oQwgnfr",
+					"source": {
+						"library": "richardwilkes/gcs_master_library",
+						"path": "Ultra Tech/Ultra Tech Meta-Traits.adq",
+						"id": "tleFsaDt5FV-H3tMK"
+					},
+					"name": "Nictitating Membrane",
+					"reference": "B71",
+					"tags": [
+						"Advantage",
+						"Exotic",
+						"Physical"
+					],
+					"modifiers": [
+						{
+							"id": "mUw87MXpyO2avDAMx",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Ultra Tech/Ultra Tech Meta-Traits.adq",
+								"id": "mM4nPj7PwWEIgzfPD"
+							},
+							"name": "Temporary Disadvantage, Electrical",
+							"cost_adj": "-20%"
+						}
+					],
+					"points_per_level": 1,
+					"features": [
+						{
+							"type": "dr_bonus",
+							"locations": [
+								"eye"
+							],
+							"amount": 1,
+							"per_level": true
+						}
+					],
+					"can_level": true,
+					"levels": 2,
+					"calc": {
+						"points": 2,
+						"level": 2,
+						"current_level": 2
+					}
+				},
+				{
+					"id": "ttCnlyBVTcFo7z2zC",
+					"source": {
+						"library": "richardwilkes/gcs_master_library",
+						"path": "Ultra Tech/Ultra Tech Meta-Traits.adq",
+						"id": "tbcvDvFw0qp-PwE_c"
+					},
+					"name": "Accessory ((Video Display)",
+					"reference": "B100",
+					"tags": [
+						"Exotic",
+						"Perk",
+						"Physical"
+					],
+					"base_points": 1,
+					"calc": {
+						"points": 1
+					}
+				},
+				{
+					"id": "tJbd4OHKco-TQdJjS",
+					"source": {
+						"library": "richardwilkes/gcs_master_library",
+						"path": "Ultra Tech/Ultra Tech Meta-Traits.adq",
+						"id": "tp3PU-zIqLTFhaG0h"
+					},
+					"name": "Blindness",
+					"reference": "B124",
+					"local_notes": "-6 to all combat skills; cannot target hit locations",
+					"tags": [
+						"Disadvantage",
+						"Physical"
+					],
+					"modifiers": [
+						{
+							"id": "m-j7ymLzrUpQz5g7x",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Ultra Tech/Ultra Tech Meta-Traits.adq",
+								"id": "mdyIU2yxqg7zJUjy4"
+							},
+							"name": "Mitigator",
+							"reference": "B112",
+							"cost_adj": "-70%"
+						}
+					],
+					"base_points": -50,
+					"calc": {
+						"points": -15
+					}
+				}
+			],
+			"calc": {
+				"points": 21
+			}
+		},
+		{
+			"id": "tBQuJSwqTj9k_7kCM",
+			"source": {
+				"library": "richardwilkes/gcs_master_library",
+				"path": "Basic Set/Basic Set Traits.adq",
+				"id": "tdEOEbc8ltxyQNFJj"
+			},
+			"name": "Comfortable Wealth",
+			"reference": "B25, L8, DFA54, DW33",
+			"reference_highlight": "Comfortable",
+			"local_notes": "Starting wealth is twice normal",
+			"tags": [
+				"Advantage",
+				"Social",
+				"Wealth"
+			],
+			"prereqs": {
+				"type": "prereq_list",
+				"all": true,
+				"prereqs": [
+					{
+						"type": "trait_prereq",
+						"has": false,
+						"name": {
+							"compare": "is",
+							"qualifier": "Average Wealth"
+						}
+					},
+					{
+						"type": "trait_prereq",
+						"has": false,
+						"name": {
+							"compare": "is",
+							"qualifier": "Dead Broke"
+						}
+					},
+					{
+						"type": "trait_prereq",
+						"has": false,
+						"name": {
+							"compare": "is",
+							"qualifier": "Poor"
+						}
+					},
+					{
+						"type": "trait_prereq",
+						"has": false,
+						"name": {
+							"compare": "is",
+							"qualifier": "Struggling"
+						}
+					},
+					{
+						"type": "trait_prereq",
+						"has": false,
+						"name": {
+							"compare": "is",
+							"qualifier": "Wealthy"
+						}
+					},
+					{
+						"type": "trait_prereq",
+						"has": false,
+						"name": {
+							"compare": "is",
+							"qualifier": "Very Wealthy"
+						}
+					},
+					{
+						"type": "trait_prereq",
+						"has": false,
+						"name": {
+							"compare": "is",
+							"qualifier": "Filthy Rich"
+						}
+					},
+					{
+						"type": "trait_prereq",
+						"has": false,
+						"name": {
+							"compare": "is",
+							"qualifier": "Multimillionaire"
+						}
+					}
+				]
+			},
+			"base_points": 10,
+			"calc": {
+				"points": 10
+			}
+		},
+		{
+			"id": "tXjELaXoFKiEiXO0a",
+			"source": {
+				"library": "richardwilkes/gcs_master_library",
+				"path": "Basic Set/Basic Set Traits.adq",
+				"id": "tmp8yecgaZq9TOk59"
+			},
+			"name": "@Type@ Rank",
+			"reference": "B29",
+			"tags": [
+				"Advantage",
+				"Social"
+			],
+			"replacements": {
+				"Type": "NCPD Sergeant"
+			},
+			"modifiers": [
+				{
+					"id": "mw87NtFn3aGPIrqcN",
+					"source": {
+						"library": "richardwilkes/gcs_master_library",
+						"path": "Basic Set/Basic Set Traits.adq",
+						"id": "mNe37SgtxC8eULCFo"
+					},
+					"name": "Replaces Status",
+					"reference": "B29",
+					"cost_adj": "5",
+					"affects": "levels_only",
+					"disabled": true
+				},
+				{
+					"id": "m4KW_XX0vfkVqQQtB",
+					"source": {
+						"library": "richardwilkes/gcs_master_library",
+						"path": "Basic Set/Basic Set Traits.adq",
+						"id": "mbMcdbaNtxtcYULba"
+					},
+					"name": "Courtesy",
+					"reference": "B29",
+					"cost_adj": "-4",
+					"affects": "levels_only",
+					"disabled": true
+				}
+			],
+			"points_per_level": 5,
+			"can_level": true,
+			"levels": 2,
+			"calc": {
+				"points": 10,
+				"level": 2,
+				"current_level": 2
+			}
+		},
+		{
+			"id": "tU_nSMWMyEe1Y7iW3",
+			"source": {
+				"library": "richardwilkes/gcs_master_library",
+				"path": "Basic Set/Basic Set Traits.adq",
+				"id": "tw1Ad0oSMw2ATM4X1"
+			},
+			"name": "Language: @Language@",
+			"reference": "B24",
+			"tags": [
+				"Advantage",
+				"Language",
+				"Mental"
+			],
+			"prereqs": {
+				"type": "prereq_list",
+				"all": true,
+				"prereqs": [
+					{
+						"type": "trait_prereq",
+						"has": false,
+						"name": {
+							"compare": "is",
+							"qualifier": "Language Talent"
+						},
+						"level": {
+							"compare": "at_least"
+						}
+					}
+				]
+			},
+			"replacements": {
+				"Language": "Japanese"
+			},
+			"modifiers": [
+				{
+					"id": "mAmFIHNIMs_RcnLCR",
+					"source": {
+						"library": "richardwilkes/gcs_master_library",
+						"path": "Basic Set/Basic Set Traits.adq",
+						"id": "m90gyWfoFCwhuguRP"
+					},
+					"name": "Native",
+					"reference": "B23",
+					"cost_adj": "-6",
+					"disabled": true
+				},
+				{
+					"id": "mTz1i86Q-viq8gZPA",
+					"source": {
+						"library": "richardwilkes/gcs_master_library",
+						"path": "Basic Set/Basic Set Traits.adq",
+						"id": "mV0rSv1Gy7ewmWN9R"
+					},
+					"name": "Spoken",
+					"reference": "B24",
+					"local_notes": "None",
+					"disabled": true
+				},
+				{
+					"id": "mpccpR6BlNhBiaCJj",
+					"source": {
+						"library": "richardwilkes/gcs_master_library",
+						"path": "Basic Set/Basic Set Traits.adq",
+						"id": "mug1KQtWB_7W1tX4Y"
+					},
+					"name": "Spoken",
+					"reference": "B24",
+					"local_notes": "Broken",
+					"cost_adj": "1",
+					"disabled": true
+				},
+				{
+					"id": "m3yrRrxVloHP6Tq_g",
+					"source": {
+						"library": "richardwilkes/gcs_master_library",
+						"path": "Basic Set/Basic Set Traits.adq",
+						"id": "mgrc2vgOzAxWOZZkh"
+					},
+					"name": "Spoken",
+					"reference": "B24",
+					"local_notes": "Accented",
+					"cost_adj": "2"
+				},
+				{
+					"id": "m3IwiWkGu_dt71sOY",
+					"source": {
+						"library": "richardwilkes/gcs_master_library",
+						"path": "Basic Set/Basic Set Traits.adq",
+						"id": "mwuNCQGVTYqtk7HoN"
+					},
+					"name": "Spoken",
+					"reference": "B24",
+					"local_notes": "Native",
+					"cost_adj": "3",
+					"disabled": true
+				},
+				{
+					"id": "mCvLYzLh1oTIaEuCK",
+					"source": {
+						"library": "richardwilkes/gcs_master_library",
+						"path": "Basic Set/Basic Set Traits.adq",
+						"id": "ms1sy-pok847luQ-Z"
+					},
+					"name": "Written",
+					"reference": "B24",
+					"local_notes": "None",
+					"disabled": true
+				},
+				{
+					"id": "mrbEz8MICwSihPMS8",
+					"source": {
+						"library": "richardwilkes/gcs_master_library",
+						"path": "Basic Set/Basic Set Traits.adq",
+						"id": "mvnaY2g__eAf4A1Nq"
+					},
+					"name": "Written",
+					"reference": "B24",
+					"local_notes": "Broken",
+					"cost_adj": "1",
+					"disabled": true
+				},
+				{
+					"id": "mf1WDyTqLkEKCYMAE",
+					"source": {
+						"library": "richardwilkes/gcs_master_library",
+						"path": "Basic Set/Basic Set Traits.adq",
+						"id": "mqRs0mpk9UnRqT6OY"
+					},
+					"name": "Written",
+					"reference": "B24",
+					"local_notes": "Accented",
+					"cost_adj": "2",
+					"disabled": true
+				},
+				{
+					"id": "m-zdSUQ2p23TstEyq",
+					"source": {
+						"library": "richardwilkes/gcs_master_library",
+						"path": "Basic Set/Basic Set Traits.adq",
+						"id": "mHNFSyWAL4HOlu5DK"
+					},
+					"name": "Written",
+					"reference": "B24",
+					"local_notes": "Native",
+					"cost_adj": "3"
+				}
+			],
+			"calc": {
+				"points": 5
+			}
+		},
+		{
+			"id": "t8W1gKSig8gBjh3QK",
+			"source": {
+				"library": "richardwilkes/gcs_master_library",
+				"path": "Basic Set/Basic Set Traits.adq",
+				"id": "t4McL1AEbuPtYbiha"
+			},
+			"name": "Legal Enforcement Powers",
+			"reference": "B65",
+			"local_notes": "@Description@",
+			"tags": [
+				"Advantage",
+				"Social"
+			],
+			"replacements": {
+				"Description": "NCPD"
+			},
+			"points_per_level": 5,
+			"can_level": true,
+			"levels": 1,
+			"calc": {
+				"points": 5,
+				"resolved_notes": "NCPD",
+				"level": 1,
+				"current_level": 1
+			}
+		},
+		{
+			"id": "tGo19ge4Pv-U-eEYp",
+			"source": {
+				"library": "richardwilkes/gcs_master_library",
+				"path": "Basic Set/Basic Set Traits.adq",
+				"id": "t1Ob8iazARmhXvVrZ"
+			},
+			"name": "Ally (@Who@)",
+			"reference": "B36,P41",
+			"tags": [
+				"Advantage",
+				"Social"
+			],
+			"replacements": {
+				"Who": "Hana Kurosawa, adult daughter"
+			},
+			"modifiers": [
+				{
+					"id": "MVycf78xwP4yx5ssc",
+					"source": {
+						"library": "richardwilkes/gcs_master_library",
+						"path": "Basic Set/Basic Set Traits.adq",
+						"id": "MKZ_lD6nb8YkM_joD"
+					},
+					"name": "Point Total",
+					"reference": "B37",
+					"children": [
+						{
+							"id": "moMUvyVAq7-ZRDKDn",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Basic Set/Basic Set Traits.adq",
+								"id": "mau2Zd7MflLWZ5Aw2"
+							},
+							"name": "25% of your starting points",
+							"reference": "B37",
+							"cost_adj": "1",
+							"disabled": true
+						},
+						{
+							"id": "m3x9jVAQ1a5MfwLBZ",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Basic Set/Basic Set Traits.adq",
+								"id": "mgZSSxxQrWXiPxjpn"
+							},
+							"name": "50% of your starting points",
+							"reference": "B37",
+							"cost_adj": "2"
+						},
+						{
+							"id": "mpp8zFS4MZ33z9IG6",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Basic Set/Basic Set Traits.adq",
+								"id": "mBC6VGLOdgXRONiSK"
+							},
+							"name": "75% of your starting points",
+							"reference": "B37",
+							"cost_adj": "3",
+							"disabled": true
+						},
+						{
+							"id": "m-NaD24kQcmXST5Da",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Basic Set/Basic Set Traits.adq",
+								"id": "mXFEWS1VGXTPkV28n"
+							},
+							"name": "100% of your starting points",
+							"reference": "B37",
+							"cost_adj": "5",
+							"disabled": true
+						},
+						{
+							"id": "mD6KpjJ-RkpZYnoEa",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Basic Set/Basic Set Traits.adq",
+								"id": "myPe2fSY4vnh68jMW"
+							},
+							"name": "150% of your starting points",
+							"reference": "B37",
+							"cost_adj": "10",
+							"disabled": true
+						}
+					]
+				},
+				{
+					"id": "Mo9dsQuJ1NWH7xweD",
+					"source": {
+						"library": "richardwilkes/gcs_master_library",
+						"path": "Basic Set/Basic Set Traits.adq",
+						"id": "MQaEKqIyPTLElooNW"
+					},
+					"name": "Ally Group",
+					"reference": "B37",
+					"children": [
+						{
+							"id": "mvkSLqoSKG0aFJ1c5",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Basic Set/Basic Set Traits.adq",
+								"id": "mBpvjTBP5rea0ipi0"
+							},
+							"name": "Group of 6-10",
+							"reference": "B37",
+							"cost_adj": "x6",
+							"disabled": true
+						},
+						{
+							"id": "mAunMzPBUam5MJ-cx",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Basic Set/Basic Set Traits.adq",
+								"id": "m7UWzAEO_Ni8-Ujxc"
+							},
+							"name": "Group of 11-20",
+							"reference": "B37",
+							"cost_adj": "x8",
+							"disabled": true
+						},
+						{
+							"id": "mDf8DJ_wswGPMWjFu",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Basic Set/Basic Set Traits.adq",
+								"id": "m2X26CeJK_y3Q7ntJ"
+							},
+							"name": "Group of 21-50",
+							"reference": "B37",
+							"cost_adj": "x10",
+							"disabled": true
+						},
+						{
+							"id": "mLWj-3uskURaGSeE5",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Basic Set/Basic Set Traits.adq",
+								"id": "me1Ug15R-JWzUknsG"
+							},
+							"name": "Group of 51-100",
+							"reference": "B37",
+							"cost_adj": "x12",
+							"disabled": true
+						},
+						{
+							"id": "mAXBPJh8gYUl2g6SW",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Basic Set/Basic Set Traits.adq",
+								"id": "m6op-x87pq80k5r1f"
+							},
+							"name": "Group of 101-1000",
+							"reference": "B37",
+							"cost_adj": "x18",
+							"disabled": true
+						},
+						{
+							"id": "mFetvfsVTyNPkGCPw",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Basic Set/Basic Set Traits.adq",
+								"id": "mi3yzk1t8Bwoic4x3"
+							},
+							"name": "Group of 1001-10000",
+							"reference": "B37",
+							"cost_adj": "x24",
+							"disabled": true
+						},
+						{
+							"id": "mtTiN-VhN8WnR7sGn",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Basic Set/Basic Set Traits.adq",
+								"id": "myFO_vO9hbj9VW-4a"
+							},
+							"name": "Group of 10001-100000",
+							"reference": "B37",
+							"cost_adj": "x30",
+							"disabled": true
+						},
+						{
+							"id": "mgjKlpiYBIqTdDOph",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Basic Set/Basic Set Traits.adq",
+								"id": "mWgEH3BOxwNX-iSRu"
+							},
+							"name": "Group of 100001-1000000",
+							"reference": "B37",
+							"cost_adj": "x36",
+							"disabled": true
+						}
+					]
+				},
+				{
+					"id": "mBdubyfIeOCoB3CRu",
+					"source": {
+						"library": "richardwilkes/gcs_master_library",
+						"path": "Basic Set/Basic Set Traits.adq",
+						"id": "mVzdHYM_kPEXr0ON7"
+					},
+					"name": "Minion",
+					"reference": "B38",
+					"local_notes": "IQ 0 or Heteronomy",
+					"disabled": true
+				},
+				{
+					"id": "maeXbxKyZnWb7wTIP",
+					"source": {
+						"library": "richardwilkes/gcs_master_library",
+						"path": "Basic Set/Basic Set Traits.adq",
+						"id": "m7e9jkvT5fyAeJFfM"
+					},
+					"name": "Minion",
+					"reference": "B38",
+					"cost_adj": "50%",
+					"disabled": true
+				},
+				{
+					"id": "mu5c13AW27wHznwQf",
+					"source": {
+						"library": "richardwilkes/gcs_master_library",
+						"path": "Basic Set/Basic Set Traits.adq",
+						"id": "mmU82GlZABjT8PIzo"
+					},
+					"name": "Special Abilities",
+					"reference": "B38",
+					"local_notes": "@Abilities@",
+					"cost_adj": "50%",
+					"disabled": true
+				},
+				{
+					"id": "MoY7vat_pU8lLmtNi",
+					"source": {
+						"library": "richardwilkes/gcs_master_library",
+						"path": "Basic Set/Basic Set Traits.adq",
+						"id": "MR3sPr-WUS9OWhVUM"
+					},
+					"name": "Summonable",
+					"children": [
+						{
+							"id": "mQXrPOQ_MxEL7SkKA",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Basic Set/Basic Set Traits.adq",
+								"id": "m2keNP3IBxUEenZtb"
+							},
+							"name": "Summonable",
+							"reference": "B38,P41",
+							"cost_adj": "100%",
+							"disabled": true
+						},
+						{
+							"id": "mZKoluRrCprjaZQXe",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Basic Set/Basic Set Traits.adq",
+								"id": "msHz18p8CN70fRXOi"
+							},
+							"name": "Conjured",
+							"reference": "DF9:4,P41",
+							"cost_adj": "100%",
+							"disabled": true
+						},
+						{
+							"id": "myRGmkgHoTYBYXWIZ",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Basic Set/Basic Set Traits.adq",
+								"id": "m1pdB7856vN3p6L7o"
+							},
+							"name": "Harder Summoning 1",
+							"reference": "DF9:4",
+							"cost_adj": "-5%",
+							"disabled": true
+						},
+						{
+							"id": "mfmlAuhmrCbOnpd_M",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Basic Set/Basic Set Traits.adq",
+								"id": "mr-vcLkD0FZZ-KKeg"
+							},
+							"name": "Harder Summoning 2",
+							"reference": "DF9:4",
+							"cost_adj": "-10%",
+							"disabled": true
+						},
+						{
+							"id": "mgTTWmJA9_KP9GRST",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Basic Set/Basic Set Traits.adq",
+								"id": "m2ODiVJsg_6TG9thv"
+							},
+							"name": "Harder Summoning 3",
+							"reference": "DF9:4",
+							"cost_adj": "-20%",
+							"disabled": true
+						}
+					]
+				},
+				{
+					"id": "Ma_8W81SKU5SBLM6j",
+					"source": {
+						"library": "richardwilkes/gcs_master_library",
+						"path": "Basic Set/Basic Set Traits.adq",
+						"id": "MjPCA4yB6jON5ZNgP"
+					},
+					"name": "Sympathy",
+					"reference": "B38",
+					"children": [
+						{
+							"id": "msRMGSuof52l4PW4R",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Basic Set/Basic Set Traits.adq",
+								"id": "mJiPWSv1U8Vwi0wa9"
+							},
+							"name": "Sympathy",
+							"reference": "B38",
+							"local_notes": "Death of one party reduces the other to 0 HP",
+							"cost_adj": "-25%",
+							"disabled": true
+						},
+						{
+							"id": "mRR5hPhVFW211vPRd",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Basic Set/Basic Set Traits.adq",
+								"id": "mTIE-3CENLK8echsM"
+							},
+							"name": "Sympathy",
+							"reference": "B38",
+							"local_notes": "Death of one party reduces the other to 0 HP and wounds affect ally but not you",
+							"cost_adj": "-5%",
+							"disabled": true
+						},
+						{
+							"id": "moQKSnKh3HnztriRf",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Basic Set/Basic Set Traits.adq",
+								"id": "moA__FfolnfuZgSlV"
+							},
+							"name": "Sympathy",
+							"reference": "B38",
+							"local_notes": "Death of one party kills the other",
+							"cost_adj": "-50%",
+							"disabled": true
+						},
+						{
+							"id": "m-h4Pcm9DNap1nCeK",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Basic Set/Basic Set Traits.adq",
+								"id": "m7G5HzH-gyoFsOk3s"
+							},
+							"name": "Sympathy",
+							"reference": "B38",
+							"local_notes": "Death of one party kills the other and wounds affect ally but not you",
+							"cost_adj": "-10%",
+							"disabled": true
+						}
+					]
+				},
+				{
+					"id": "mKf2reiJyvb74JuTr",
+					"source": {
+						"library": "richardwilkes/gcs_master_library",
+						"path": "Basic Set/Basic Set Traits.adq",
+						"id": "mBAhsNaRQDeq97UdU"
+					},
+					"name": "Unwilling",
+					"reference": "B38",
+					"cost_adj": "-50%",
+					"disabled": true
+				},
+				{
+					"id": "m40uUA8LT-2W2IHU0",
+					"source": {
+						"library": "richardwilkes/gcs_master_library",
+						"path": "Basic Set/Basic Set Traits.adq",
+						"id": "m6nekZTHmq6mMOZcC"
+					},
+					"name": "Favor",
+					"reference": "B55",
+					"cost_adj": "x0.2",
+					"disabled": true
+				}
+			],
+			"frequency": 9,
+			"calc": {
+				"points": 2
+			}
+		},
+		{
+			"id": "tmEeqKixEt48bLhsV",
+			"source": {
+				"library": "richardwilkes/gcs_master_library",
+				"path": "Basic Set/Basic Set Traits.adq",
+				"id": "t1Ob8iazARmhXvVrZ"
+			},
+			"name": "Ally (@Who@)",
+			"reference": "B36,P41",
+			"tags": [
+				"Advantage",
+				"Social"
+			],
+			"replacements": {
+				"Who": "Mika Kurosawa, wife"
+			},
+			"modifiers": [
+				{
+					"id": "M9QVyYCqVat9j94cG",
+					"source": {
+						"library": "richardwilkes/gcs_master_library",
+						"path": "Basic Set/Basic Set Traits.adq",
+						"id": "MKZ_lD6nb8YkM_joD"
+					},
+					"name": "Point Total",
+					"reference": "B37",
+					"children": [
+						{
+							"id": "mpJoEfkfNIaZkwUgm",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Basic Set/Basic Set Traits.adq",
+								"id": "mau2Zd7MflLWZ5Aw2"
+							},
+							"name": "25% of your starting points",
+							"reference": "B37",
+							"cost_adj": "1",
+							"disabled": true
+						},
+						{
+							"id": "mOOL-oebaI_RrliQw",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Basic Set/Basic Set Traits.adq",
+								"id": "mgZSSxxQrWXiPxjpn"
+							},
+							"name": "50% of your starting points",
+							"reference": "B37",
+							"cost_adj": "2"
+						},
+						{
+							"id": "mGLQimUF3SxwS0ZFB",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Basic Set/Basic Set Traits.adq",
+								"id": "mBC6VGLOdgXRONiSK"
+							},
+							"name": "75% of your starting points",
+							"reference": "B37",
+							"cost_adj": "3",
+							"disabled": true
+						},
+						{
+							"id": "mNfd6aqIIzJ0lR7c2",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Basic Set/Basic Set Traits.adq",
+								"id": "mXFEWS1VGXTPkV28n"
+							},
+							"name": "100% of your starting points",
+							"reference": "B37",
+							"cost_adj": "5",
+							"disabled": true
+						},
+						{
+							"id": "mHGtp_K32bId62xX7",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Basic Set/Basic Set Traits.adq",
+								"id": "myPe2fSY4vnh68jMW"
+							},
+							"name": "150% of your starting points",
+							"reference": "B37",
+							"cost_adj": "10",
+							"disabled": true
+						}
+					]
+				},
+				{
+					"id": "M7SGbk2uZDhGYxfk_",
+					"source": {
+						"library": "richardwilkes/gcs_master_library",
+						"path": "Basic Set/Basic Set Traits.adq",
+						"id": "MQaEKqIyPTLElooNW"
+					},
+					"name": "Ally Group",
+					"reference": "B37",
+					"children": [
+						{
+							"id": "mFif1h5nMKE9zlNEf",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Basic Set/Basic Set Traits.adq",
+								"id": "mBpvjTBP5rea0ipi0"
+							},
+							"name": "Group of 6-10",
+							"reference": "B37",
+							"cost_adj": "x6",
+							"disabled": true
+						},
+						{
+							"id": "mqbr6FMAWfPrqn525",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Basic Set/Basic Set Traits.adq",
+								"id": "m7UWzAEO_Ni8-Ujxc"
+							},
+							"name": "Group of 11-20",
+							"reference": "B37",
+							"cost_adj": "x8",
+							"disabled": true
+						},
+						{
+							"id": "mxqL3ZJd1DlC3ZGcg",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Basic Set/Basic Set Traits.adq",
+								"id": "m2X26CeJK_y3Q7ntJ"
+							},
+							"name": "Group of 21-50",
+							"reference": "B37",
+							"cost_adj": "x10",
+							"disabled": true
+						},
+						{
+							"id": "m4ey5Xie6fTHSufBu",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Basic Set/Basic Set Traits.adq",
+								"id": "me1Ug15R-JWzUknsG"
+							},
+							"name": "Group of 51-100",
+							"reference": "B37",
+							"cost_adj": "x12",
+							"disabled": true
+						},
+						{
+							"id": "m-t1MdeFsqSSVev76",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Basic Set/Basic Set Traits.adq",
+								"id": "m6op-x87pq80k5r1f"
+							},
+							"name": "Group of 101-1000",
+							"reference": "B37",
+							"cost_adj": "x18",
+							"disabled": true
+						},
+						{
+							"id": "mZJ2Kuc60MX6Mv5jg",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Basic Set/Basic Set Traits.adq",
+								"id": "mi3yzk1t8Bwoic4x3"
+							},
+							"name": "Group of 1001-10000",
+							"reference": "B37",
+							"cost_adj": "x24",
+							"disabled": true
+						},
+						{
+							"id": "myfgZ3p98i0l_c2ld",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Basic Set/Basic Set Traits.adq",
+								"id": "myFO_vO9hbj9VW-4a"
+							},
+							"name": "Group of 10001-100000",
+							"reference": "B37",
+							"cost_adj": "x30",
+							"disabled": true
+						},
+						{
+							"id": "moD4YpevdB6_MgUWf",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Basic Set/Basic Set Traits.adq",
+								"id": "mWgEH3BOxwNX-iSRu"
+							},
+							"name": "Group of 100001-1000000",
+							"reference": "B37",
+							"cost_adj": "x36",
+							"disabled": true
+						}
+					]
+				},
+				{
+					"id": "mDVDkWpPXOWdzeTTK",
+					"source": {
+						"library": "richardwilkes/gcs_master_library",
+						"path": "Basic Set/Basic Set Traits.adq",
+						"id": "mVzdHYM_kPEXr0ON7"
+					},
+					"name": "Minion",
+					"reference": "B38",
+					"local_notes": "IQ 0 or Heteronomy",
+					"disabled": true
+				},
+				{
+					"id": "mLAVAp92JmMmWX0Lf",
+					"source": {
+						"library": "richardwilkes/gcs_master_library",
+						"path": "Basic Set/Basic Set Traits.adq",
+						"id": "m7e9jkvT5fyAeJFfM"
+					},
+					"name": "Minion",
+					"reference": "B38",
+					"cost_adj": "50%",
+					"disabled": true
+				},
+				{
+					"id": "mV6943374tMdmSlKX",
+					"source": {
+						"library": "richardwilkes/gcs_master_library",
+						"path": "Basic Set/Basic Set Traits.adq",
+						"id": "mmU82GlZABjT8PIzo"
+					},
+					"name": "Special Abilities",
+					"reference": "B38",
+					"local_notes": "@Abilities@",
+					"cost_adj": "50%",
+					"disabled": true
+				},
+				{
+					"id": "MXEG2hkB5R8Q-tyBL",
+					"source": {
+						"library": "richardwilkes/gcs_master_library",
+						"path": "Basic Set/Basic Set Traits.adq",
+						"id": "MR3sPr-WUS9OWhVUM"
+					},
+					"name": "Summonable",
+					"children": [
+						{
+							"id": "mH0chv-ajmApwKKlh",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Basic Set/Basic Set Traits.adq",
+								"id": "m2keNP3IBxUEenZtb"
+							},
+							"name": "Summonable",
+							"reference": "B38,P41",
+							"cost_adj": "100%",
+							"disabled": true
+						},
+						{
+							"id": "msQzptCREUVq_C5gN",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Basic Set/Basic Set Traits.adq",
+								"id": "msHz18p8CN70fRXOi"
+							},
+							"name": "Conjured",
+							"reference": "DF9:4,P41",
+							"cost_adj": "100%",
+							"disabled": true
+						},
+						{
+							"id": "mHrXJ93moc2jE-ZDD",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Basic Set/Basic Set Traits.adq",
+								"id": "m1pdB7856vN3p6L7o"
+							},
+							"name": "Harder Summoning 1",
+							"reference": "DF9:4",
+							"cost_adj": "-5%",
+							"disabled": true
+						},
+						{
+							"id": "mR5iFIw-EBABK4a1a",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Basic Set/Basic Set Traits.adq",
+								"id": "mr-vcLkD0FZZ-KKeg"
+							},
+							"name": "Harder Summoning 2",
+							"reference": "DF9:4",
+							"cost_adj": "-10%",
+							"disabled": true
+						},
+						{
+							"id": "mqG8zasrfSt78R76E",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Basic Set/Basic Set Traits.adq",
+								"id": "m2ODiVJsg_6TG9thv"
+							},
+							"name": "Harder Summoning 3",
+							"reference": "DF9:4",
+							"cost_adj": "-20%",
+							"disabled": true
+						}
+					]
+				},
+				{
+					"id": "MqDq-SmlSfMAuJgm2",
+					"source": {
+						"library": "richardwilkes/gcs_master_library",
+						"path": "Basic Set/Basic Set Traits.adq",
+						"id": "MjPCA4yB6jON5ZNgP"
+					},
+					"name": "Sympathy",
+					"reference": "B38",
+					"children": [
+						{
+							"id": "mS-XQAtemlD-IW5ae",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Basic Set/Basic Set Traits.adq",
+								"id": "mJiPWSv1U8Vwi0wa9"
+							},
+							"name": "Sympathy",
+							"reference": "B38",
+							"local_notes": "Death of one party reduces the other to 0 HP",
+							"cost_adj": "-25%",
+							"disabled": true
+						},
+						{
+							"id": "m1oa-7t7EMbUKlKtc",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Basic Set/Basic Set Traits.adq",
+								"id": "mTIE-3CENLK8echsM"
+							},
+							"name": "Sympathy",
+							"reference": "B38",
+							"local_notes": "Death of one party reduces the other to 0 HP and wounds affect ally but not you",
+							"cost_adj": "-5%",
+							"disabled": true
+						},
+						{
+							"id": "mK2zpcNJIdrt-OcHU",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Basic Set/Basic Set Traits.adq",
+								"id": "moA__FfolnfuZgSlV"
+							},
+							"name": "Sympathy",
+							"reference": "B38",
+							"local_notes": "Death of one party kills the other",
+							"cost_adj": "-50%",
+							"disabled": true
+						},
+						{
+							"id": "mYUYA9UedOHO9Zlm5",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Basic Set/Basic Set Traits.adq",
+								"id": "m7G5HzH-gyoFsOk3s"
+							},
+							"name": "Sympathy",
+							"reference": "B38",
+							"local_notes": "Death of one party kills the other and wounds affect ally but not you",
+							"cost_adj": "-10%",
+							"disabled": true
+						}
+					]
+				},
+				{
+					"id": "m_bwgIJJa34DgOjQU",
+					"source": {
+						"library": "richardwilkes/gcs_master_library",
+						"path": "Basic Set/Basic Set Traits.adq",
+						"id": "mBAhsNaRQDeq97UdU"
+					},
+					"name": "Unwilling",
+					"reference": "B38",
+					"cost_adj": "-50%",
+					"disabled": true
+				},
+				{
+					"id": "m8dqs3l_5W2d5Qple",
+					"source": {
+						"library": "richardwilkes/gcs_master_library",
+						"path": "Basic Set/Basic Set Traits.adq",
+						"id": "m6nekZTHmq6mMOZcC"
+					},
+					"name": "Favor",
+					"reference": "B55",
+					"cost_adj": "x0.2",
+					"disabled": true
+				}
+			],
+			"frequency": 9,
+			"calc": {
+				"points": 2
+			}
+		},
+		{
+			"id": "TiV8JL8q1lwskW_Yh",
+			"source": {
+				"library": "richardwilkes/gcs_master_library",
+				"path": "Ultra Tech/Ultra Tech Meta-Traits.adq",
+				"id": "TWAg66ehV8sEnuEsc"
+			},
+			"name": "Biomonitor Implant (TL10)",
+			"reference": "UT208",
+			"local_notes": "Minor procedure (simple at TL10-12); $100; LC4.",
+			"children": [
+				{
+					"id": "ttcLlRafB8ANk3iOY",
+					"source": {
+						"library": "richardwilkes/gcs_master_library",
+						"path": "Ultra Tech/Ultra Tech Meta-Traits.adq",
+						"id": "tQeLdUIluw5aEtkRK"
+					},
+					"name": "Accessory (Biomonitor)",
+					"reference": "B100",
+					"tags": [
+						"Exotic",
+						"Perk",
+						"Physical"
+					],
+					"base_points": 1,
+					"calc": {
+						"points": 1
+					}
+				}
+			],
+			"calc": {
+				"points": 1
+			}
+		},
+		{
+			"id": "tPMqO5n585PPjuEyN",
+			"source": {
+				"library": "richardwilkes/gcs_master_library",
+				"path": "Basic Set/Basic Set Traits.adq",
+				"id": "ta04iFiZ_Kw0s0juj"
+			},
+			"name": "Good Reputation",
+			"reference": "B26,MA54",
+			"tags": [
+				"Advantage",
+				"Social"
+			],
+			"replacements": {
+				"Small class of people": "officials & criminals"
+			},
+			"modifiers": [
+				{
+					"id": "mY-yVq9UOkemy48U8",
+					"source": {
+						"library": "richardwilkes/gcs_master_library",
+						"path": "Basic Set/Basic Set Traits.adq",
+						"id": "m3VRVlWidUTHI1TVi"
+					},
+					"name": "People Affected",
+					"reference": "B27",
+					"local_notes": "Almost everyone",
+					"cost_adj": "x1",
+					"disabled": true
+				},
+				{
+					"id": "mV8N7TdB4r95Zj9z2",
+					"source": {
+						"library": "richardwilkes/gcs_master_library",
+						"path": "Basic Set/Basic Set Traits.adq",
+						"id": "mUaZiminB4CaSIofF"
+					},
+					"name": "People Affected",
+					"reference": "B27",
+					"local_notes": "Almost everyone except @large class of people@",
+					"cost_adj": "x2/3",
+					"disabled": true
+				},
+				{
+					"id": "myAIv1jygY_wkeNgU",
+					"source": {
+						"library": "richardwilkes/gcs_master_library",
+						"path": "Basic Set/Basic Set Traits.adq",
+						"id": "mT38RQTK8wXNTJ_Jp"
+					},
+					"name": "People Affected",
+					"reference": "B27",
+					"local_notes": "@Large class of people@",
+					"cost_adj": "x0.5",
+					"disabled": true
+				},
+				{
+					"id": "mO_95ict-U-WOcF2x",
+					"source": {
+						"library": "richardwilkes/gcs_master_library",
+						"path": "Basic Set/Basic Set Traits.adq",
+						"id": "mh2EO20NJAJ_yR-D4"
+					},
+					"name": "People Affected",
+					"reference": "B27",
+					"local_notes": "@Small class of people@",
+					"cost_adj": "x1/3",
+					"calc": {
+						"resolved_notes": "officials & criminals"
+					}
+				},
+				{
+					"id": "mnXJmyoPrCK0SlzqL",
+					"source": {
+						"library": "richardwilkes/gcs_master_library",
+						"path": "Basic Set/Basic Set Traits.adq",
+						"id": "mG0Xva8NyERPfwCe7"
+					},
+					"name": "Recognized all the time",
+					"reference": "B28",
+					"cost_adj": "x1",
+					"disabled": true
+				},
+				{
+					"id": "mg4eMgxT71Z12VNR3",
+					"source": {
+						"library": "richardwilkes/gcs_master_library",
+						"path": "Basic Set/Basic Set Traits.adq",
+						"id": "mtcQ_Wp7k_O57QW8E"
+					},
+					"name": "Recognized sometimes",
+					"reference": "B28",
+					"local_notes": "10-",
+					"cost_adj": "x0.5"
+				},
+				{
+					"id": "mJ3WFrAyb8j3NQ8OT",
+					"source": {
+						"library": "richardwilkes/gcs_master_library",
+						"path": "Basic Set/Basic Set Traits.adq",
+						"id": "mNeDnE00FcdmqCUod"
+					},
+					"name": "Recognized occasionally",
+					"reference": "B28",
+					"local_notes": "7-",
+					"cost_adj": "x1/3",
+					"disabled": true
+				}
+			],
+			"points_per_level": 5,
+			"features": [
+				{
+					"type": "reaction_bonus",
+					"situation": "from others aware of your reputation",
+					"amount": 1,
+					"per_level": true
+				}
+			],
+			"round_down": true,
+			"can_level": true,
+			"levels": 2,
+			"calc": {
+				"points": 1,
+				"level": 2,
+				"current_level": 2
+			}
+		},
+		{
+			"id": "tBfOxwKYPuUxK-Ipq",
+			"source": {
+				"library": "richardwilkes/gcs_master_library",
+				"path": "Basic Set/Basic Set Traits.adq",
+				"id": "tw1Ad0oSMw2ATM4X1"
+			},
+			"name": "Language: @Language@",
+			"reference": "B24",
+			"tags": [
+				"Advantage",
+				"Language",
+				"Mental"
+			],
+			"prereqs": {
+				"type": "prereq_list",
+				"all": true,
+				"prereqs": [
+					{
+						"type": "trait_prereq",
+						"has": false,
+						"name": {
+							"compare": "is",
+							"qualifier": "Language Talent"
+						},
+						"level": {
+							"compare": "at_least"
+						}
+					}
+				]
+			},
+			"replacements": {
+				"Language": "English"
+			},
+			"modifiers": [
+				{
+					"id": "mZK6hUQwXJ8_ph6z1",
+					"source": {
+						"library": "richardwilkes/gcs_master_library",
+						"path": "Basic Set/Basic Set Traits.adq",
+						"id": "m90gyWfoFCwhuguRP"
+					},
+					"name": "Native",
+					"reference": "B23",
+					"cost_adj": "-6"
+				},
+				{
+					"id": "mT4r1TyDADOCLWpXm",
+					"source": {
+						"library": "richardwilkes/gcs_master_library",
+						"path": "Basic Set/Basic Set Traits.adq",
+						"id": "mV0rSv1Gy7ewmWN9R"
+					},
+					"name": "Spoken",
+					"reference": "B24",
+					"local_notes": "None",
+					"disabled": true
+				},
+				{
+					"id": "mh1_r3A9_xG78PI5L",
+					"source": {
+						"library": "richardwilkes/gcs_master_library",
+						"path": "Basic Set/Basic Set Traits.adq",
+						"id": "mug1KQtWB_7W1tX4Y"
+					},
+					"name": "Spoken",
+					"reference": "B24",
+					"local_notes": "Broken",
+					"cost_adj": "1",
+					"disabled": true
+				},
+				{
+					"id": "m9dqLH9i4Hp6dOUpt",
+					"source": {
+						"library": "richardwilkes/gcs_master_library",
+						"path": "Basic Set/Basic Set Traits.adq",
+						"id": "mgrc2vgOzAxWOZZkh"
+					},
+					"name": "Spoken",
+					"reference": "B24",
+					"local_notes": "Accented",
+					"cost_adj": "2",
+					"disabled": true
+				},
+				{
+					"id": "mrMiEYAh5k56MDb06",
+					"source": {
+						"library": "richardwilkes/gcs_master_library",
+						"path": "Basic Set/Basic Set Traits.adq",
+						"id": "mwuNCQGVTYqtk7HoN"
+					},
+					"name": "Spoken",
+					"reference": "B24",
+					"local_notes": "Native",
+					"cost_adj": "3"
+				},
+				{
+					"id": "maZnVaCwWjyupwTx2",
+					"source": {
+						"library": "richardwilkes/gcs_master_library",
+						"path": "Basic Set/Basic Set Traits.adq",
+						"id": "ms1sy-pok847luQ-Z"
+					},
+					"name": "Written",
+					"reference": "B24",
+					"local_notes": "None",
+					"disabled": true
+				},
+				{
+					"id": "mIphEp-61U7Q03Bp-",
+					"source": {
+						"library": "richardwilkes/gcs_master_library",
+						"path": "Basic Set/Basic Set Traits.adq",
+						"id": "mvnaY2g__eAf4A1Nq"
+					},
+					"name": "Written",
+					"reference": "B24",
+					"local_notes": "Broken",
+					"cost_adj": "1",
+					"disabled": true
+				},
+				{
+					"id": "mPu05G9c9VAe6glTF",
+					"source": {
+						"library": "richardwilkes/gcs_master_library",
+						"path": "Basic Set/Basic Set Traits.adq",
+						"id": "mqRs0mpk9UnRqT6OY"
+					},
+					"name": "Written",
+					"reference": "B24",
+					"local_notes": "Accented",
+					"cost_adj": "2",
+					"disabled": true
+				},
+				{
+					"id": "m2nYZ8yuSIzOK-RIO",
+					"source": {
+						"library": "richardwilkes/gcs_master_library",
+						"path": "Basic Set/Basic Set Traits.adq",
+						"id": "mHNFSyWAL4HOlu5DK"
+					},
+					"name": "Written",
+					"reference": "B24",
+					"local_notes": "Native",
+					"cost_adj": "3"
+				}
+			],
+			"calc": {
+				"points": 0
+			}
+		},
+		{
+			"id": "tI84mGGHlPIQakDNh",
+			"name": "Natural Attacks",
+			"reference": "B271",
+			"weapons": [
+				{
+					"id": "w8TdQFH9rsd37rMJK",
+					"sv": 1,
+					"damage": {
+						"type": "cr",
+						"st": "thr",
+						"base": "-1"
+					},
+					"usage": "Bite",
+					"reach": "C",
+					"defaults": [
+						{
+							"type": "dx"
+						},
+						{
+							"type": "skill",
+							"name": {
+								"compare": "is",
+								"qualifier": "Brawling"
+							}
+						}
+					],
+					"calc": {
+						"level": 12,
+						"damage": "1d-2 cr"
+					}
+				},
+				{
+					"id": "wX1w7PA28ZZaYphZJ",
+					"sv": 1,
+					"damage": {
+						"type": "cr",
+						"st": "thr",
+						"base": "-1"
+					},
+					"usage": "Punch",
+					"reach": "C",
+					"parry": "0",
+					"defaults": [
+						{
+							"type": "dx"
+						},
+						{
+							"type": "skill",
+							"name": {
+								"compare": "is",
+								"qualifier": "Boxing"
+							}
+						},
+						{
+							"type": "skill",
+							"name": {
+								"compare": "is",
+								"qualifier": "Brawling"
+							}
+						},
+						{
+							"type": "skill",
+							"name": {
+								"compare": "is",
+								"qualifier": "Karate"
+							}
+						}
+					],
+					"calc": {
+						"level": 12,
+						"damage": "1d-2 cr",
+						"parry": "9"
+					}
+				},
+				{
+					"id": "w-41BXTlnF5X9xjl7",
+					"sv": 1,
+					"damage": {
+						"type": "cr",
+						"st": "thr"
+					},
+					"usage": "Kick",
+					"reach": "C,1",
+					"defaults": [
+						{
+							"type": "dx",
+							"modifier": -2
+						},
+						{
+							"type": "skill",
+							"name": {
+								"compare": "is",
+								"qualifier": "Brawling"
+							},
+							"modifier": -2
+						},
+						{
+							"type": "skill",
+							"name": {
+								"compare": "is",
+								"qualifier": "Kicking"
+							}
+						},
+						{
+							"type": "skill",
+							"name": {
+								"compare": "is",
+								"qualifier": "Karate"
+							},
+							"modifier": -2
+						}
+					],
+					"calc": {
+						"level": 10,
+						"damage": "1d-1 cr"
+					}
+				}
+			],
+			"calc": {
+				"points": 0
+			}
+		},
+		{
+			"id": "tfwyAtwRS3EbqxhJh",
+			"source": {
+				"library": "richardwilkes/gcs_master_library",
+				"path": "Basic Set/Basic Set Traits.adq",
+				"id": "tj478Y8UdHYlqGNf2"
+			},
+			"name": "Bad Reputation",
+			"reference": "B26,MA54",
+			"tags": [
+				"Disadvantage",
+				"Social"
+			],
+			"replacements": {
+				"Small class of people": "officials & criminals"
+			},
+			"modifiers": [
+				{
+					"id": "m4Qaf_eHvqNsj2gee",
+					"source": {
+						"library": "richardwilkes/gcs_master_library",
+						"path": "Basic Set/Basic Set Traits.adq",
+						"id": "mqul3b0H_eOpNSwcb"
+					},
+					"name": "People Affected",
+					"reference": "B27",
+					"local_notes": "Almost everyone",
+					"cost_adj": "x1",
+					"disabled": true
+				},
+				{
+					"id": "m48xh6BWrZaT8JQE4",
+					"source": {
+						"library": "richardwilkes/gcs_master_library",
+						"path": "Basic Set/Basic Set Traits.adq",
+						"id": "m_b1sKdEneDHsEQPe"
+					},
+					"name": "People Affected",
+					"reference": "B27",
+					"local_notes": "Almost everyone except @large class of people@",
+					"cost_adj": "x2/3",
+					"disabled": true
+				},
+				{
+					"id": "mtg2lbcSARkewj20b",
+					"source": {
+						"library": "richardwilkes/gcs_master_library",
+						"path": "Basic Set/Basic Set Traits.adq",
+						"id": "mBW7dolY-C-5lyBCB"
+					},
+					"name": "People Affected",
+					"reference": "B27",
+					"local_notes": "@Large class of people@",
+					"cost_adj": "x0.5",
+					"disabled": true
+				},
+				{
+					"id": "mzTh7PaJkZLcyQXvK",
+					"source": {
+						"library": "richardwilkes/gcs_master_library",
+						"path": "Basic Set/Basic Set Traits.adq",
+						"id": "mIry06A10aNxbksY0"
+					},
+					"name": "People Affected",
+					"reference": "B27",
+					"local_notes": "@Small class of people@",
+					"cost_adj": "x1/3",
+					"calc": {
+						"resolved_notes": "officials & criminals"
+					}
+				},
+				{
+					"id": "mF3csxxFp4jeTozuq",
+					"source": {
+						"library": "richardwilkes/gcs_master_library",
+						"path": "Basic Set/Basic Set Traits.adq",
+						"id": "mzuXMX0JZH6qZH9vx"
+					},
+					"name": "Recognized all the time",
+					"reference": "B28",
+					"cost_adj": "x1",
+					"disabled": true
+				},
+				{
+					"id": "miZMmb5XbaOItTt1S",
+					"source": {
+						"library": "richardwilkes/gcs_master_library",
+						"path": "Basic Set/Basic Set Traits.adq",
+						"id": "mluAMHu6pqTvg1K8O"
+					},
+					"name": "Recognized sometimes",
+					"reference": "B28",
+					"local_notes": "10-",
+					"cost_adj": "x0.5"
+				},
+				{
+					"id": "mykTsSonqoqfSycvv",
+					"source": {
+						"library": "richardwilkes/gcs_master_library",
+						"path": "Basic Set/Basic Set Traits.adq",
+						"id": "mb7n7trd6J_vl2GRB"
+					},
+					"name": "Recognized occasionally",
+					"reference": "B28",
+					"local_notes": "7-",
+					"cost_adj": "x1/3",
+					"disabled": true
+				}
+			],
+			"points_per_level": -5,
+			"features": [
+				{
+					"type": "reaction_bonus",
+					"situation": "from others aware of your reputation",
+					"amount": -1,
+					"per_level": true
+				}
+			],
+			"can_level": true,
+			"levels": 2,
+			"calc": {
+				"points": -1,
+				"level": 2,
+				"current_level": 2
+			}
+		},
+		{
+			"id": "t0o9CsiSdBbggRpYZ",
+			"source": {
+				"library": "richardwilkes/gcs_master_library",
+				"path": "Basic Set/Basic Set Traits.adq",
+				"id": "toR2WVDUE1bxCVOps"
+			},
+			"name": "Chronic Pain",
+			"reference": "B126",
+			"tags": [
+				"Disadvantage",
+				"Physical"
+			],
+			"replacements": {
+				"drug or treatment": "painkillers"
+			},
+			"modifiers": [
+				{
+					"id": "MGc6LQM4owBtQlx8j",
+					"source": {
+						"library": "richardwilkes/gcs_master_library",
+						"path": "Basic Set/Basic Set Traits.adq",
+						"id": "MeIxCxW-bEsWKvsbq"
+					},
+					"name": "Severity",
+					"children": [
+						{
+							"id": "mB1M0TdoWN7wudU1U",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Basic Set/Basic Set Traits.adq",
+								"id": "mBLoRXOxM66SBF4uE"
+							},
+							"name": "Mild",
+							"reference": "B126",
+							"local_notes": "-2 to DX, IQ, and self-control rolls",
+							"cost_adj": "-5",
+							"disabled": true
+						},
+						{
+							"id": "mL61AZzj8cGS0rzXk",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Basic Set/Basic Set Traits.adq",
+								"id": "muQbWIEsN9dlT5ITw"
+							},
+							"name": "Severe",
+							"reference": "B126",
+							"local_notes": "-4 to DX, IQ, and self-control rolls",
+							"cost_adj": "-10"
+						},
+						{
+							"id": "meBWmg-RIprEH42St",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Basic Set/Basic Set Traits.adq",
+								"id": "mfnmrwaEdXxqxsFHd"
+							},
+							"name": "Agonizing",
+							"reference": "B126",
+							"local_notes": "-6 to DX, IQ, and self-control rolls",
+							"cost_adj": "-15",
+							"disabled": true
+						}
+					]
+				},
+				{
+					"id": "MWITOgVo_U9BkC9mJ",
+					"source": {
+						"library": "richardwilkes/gcs_master_library",
+						"path": "Basic Set/Basic Set Traits.adq",
+						"id": "MM6duoubw2tA_h0Ek"
+					},
+					"name": "Interval",
+					"children": [
+						{
+							"id": "mWPq4AisY-dWoh5MU",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Basic Set/Basic Set Traits.adq",
+								"id": "mXyT5bE_1zVQ6aIa3"
+							},
+							"name": "1 hour interval",
+							"reference": "B126",
+							"cost_adj": "x0.5"
+						},
+						{
+							"id": "mBEnkyCAjCju9QCLb",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Basic Set/Basic Set Traits.adq",
+								"id": "mTR9Wcf8Zo7k_h-Sv"
+							},
+							"name": "2 hour interval",
+							"reference": "B126",
+							"cost_adj": "x1",
+							"disabled": true
+						},
+						{
+							"id": "mde0vWkCV4sWK8SQX",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Basic Set/Basic Set Traits.adq",
+								"id": "m57bQ6VYbRgGp3s0m"
+							},
+							"name": "4 hour interval",
+							"reference": "B126",
+							"cost_adj": "x1.5",
+							"disabled": true
+						},
+						{
+							"id": "mcYC9Um1aL4wBj8pv",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Basic Set/Basic Set Traits.adq",
+								"id": "mqS86gg3pt_vzWoBN"
+							},
+							"name": "8 hour interval",
+							"reference": "B126",
+							"cost_adj": "x2",
+							"disabled": true
+						}
+					]
+				},
+				{
+					"id": "McGAFWELoB7h17iu8",
+					"source": {
+						"library": "richardwilkes/gcs_master_library",
+						"path": "Basic Set/Basic Set Traits.adq",
+						"id": "Mmy64DHBN5HyrP-vq"
+					},
+					"name": "Frequency of Appearance",
+					"children": [
+						{
+							"id": "mNXsUren3pkTc14e2",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Basic Set/Basic Set Traits.adq",
+								"id": "mXlm7b0Z0g9iWGDqW"
+							},
+							"name": "Quite rarely",
+							"local_notes": "6-",
+							"cost_adj": "x0.5",
+							"disabled": true
+						},
+						{
+							"id": "mIQlpG-wS5W325sgJ",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Basic Set/Basic Set Traits.adq",
+								"id": "m1lqERrEgCKr2nOuw"
+							},
+							"name": "Fairly often",
+							"local_notes": "9-",
+							"cost_adj": "x1"
+						},
+						{
+							"id": "m8FusuPWccIybEIcr",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Basic Set/Basic Set Traits.adq",
+								"id": "mDgD0KMG9yPx2fkVq"
+							},
+							"name": "Quite often",
+							"local_notes": "12-",
+							"cost_adj": "x2",
+							"disabled": true
+						},
+						{
+							"id": "m-RFA80U_xHU2Ubh2",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Basic Set/Basic Set Traits.adq",
+								"id": "me0f8nIvS73-dSY_L"
+							},
+							"name": "Almost all the time",
+							"local_notes": "15-",
+							"cost_adj": "x3",
+							"disabled": true
+						}
+					]
+				},
+				{
+					"id": "mZMsamFiqmzwtKt_j",
+					"source": {
+						"library": "richardwilkes/gcs_master_library",
+						"path": "Basic Set/Basic Set Limitation Modifiers.adm",
+						"id": "mGDgk4wUacUd_r2lz"
+					},
+					"name": "Mitigator",
+					"reference": "B112",
+					"local_notes": "Daily treatment of @drug or treatment@",
+					"cost_adj": "-60%",
+					"calc": {
+						"resolved_notes": "Daily treatment of painkillers"
+					}
+				}
+			],
+			"calc": {
+				"points": -2
+			}
+		},
+		{
+			"id": "TlOU4OybB7YUZybnf",
+			"source": {
+				"library": "richardwilkes/gcs_master_library",
+				"path": "Ultra Tech/Ultra Tech Meta-Traits.adq",
+				"id": "TIBe1Jxh8izhmheF1"
+			},
+			"name": "Cybernetic left arm (TL10)",
+			"reference": "UT209",
+			"local_notes": "Major procedure; $12,000; LC4.",
+			"children": [
+				{
+					"id": "tPf8OxEGWeRmlUdSN",
+					"source": {
+						"library": "richardwilkes/gcs_master_library",
+						"path": "Ultra Tech/Ultra Tech Meta-Traits.adq",
+						"id": "tP_LMQdk30Aeb_6zk"
+					},
+					"name": "One Arm",
+					"reference": "B147",
+					"tags": [
+						"Disadvantage",
+						"Physical"
+					],
+					"modifiers": [
+						{
+							"id": "mjKM0KL0CLzETiEeA",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Ultra Tech/Ultra Tech Meta-Traits.adq",
+								"id": "mQGiH1I81SeYRJc6W"
+							},
+							"name": "Mitigator",
+							"reference": "B112",
+							"cost_adj": "-70%"
+						}
+					],
+					"base_points": -20,
+					"calc": {
+						"points": -6
+					}
+				}
+			],
+			"calc": {
+				"points": -6
+			}
+		},
+		{
+			"id": "tKd-aKyDFZ5dspq6l",
+			"source": {
+				"library": "richardwilkes/gcs_master_library",
+				"path": "Basic Set/Basic Set Traits.adq",
+				"id": "t5bwP6TnS4cX-zM8L"
+			},
+			"name": "Enemy (@Who@)",
+			"reference": "B135",
+			"tags": [
+				"Disadvantage",
+				"Social"
+			],
+			"modifiers": [
+				{
+					"id": "MXINcKJgvnTH8O3Bw",
+					"source": {
+						"library": "richardwilkes/gcs_master_library",
+						"path": "Basic Set/Basic Set Traits.adq",
+						"id": "MuhpPg_sZ0YMN2OLy"
+					},
+					"name": "Power",
+					"children": [
+						{
+							"id": "m9E7gPXFKWVJ-aIxK",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Basic Set/Basic Set Traits.adq",
+								"id": "mdpxRwGIfAEEzQJNs"
+							},
+							"name": "Weak Individual",
+							"reference": "B135",
+							"local_notes": "50% of your starting points",
+							"cost_adj": "-5",
+							"disabled": true
+						},
+						{
+							"id": "m5lfuCc5mbnqTVI8U",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Basic Set/Basic Set Traits.adq",
+								"id": "m9eRtBs_PvWaOoAg2"
+							},
+							"name": "Equal Individual",
+							"reference": "B135",
+							"local_notes": "100% of your starting points",
+							"cost_adj": "-10",
+							"disabled": true
+						},
+						{
+							"id": "mKQOtu3yASsuWJOsK",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Basic Set/Basic Set Traits.adq",
+								"id": "mnmgUy__PpxcSuWvG"
+							},
+							"name": "Powerful Individual",
+							"reference": "B135",
+							"local_notes": "\\>150% of your starting points",
+							"cost_adj": "-20",
+							"disabled": true
+						},
+						{
+							"id": "m1mznrqluB3UxdicV",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Basic Set/Basic Set Traits.adq",
+								"id": "mnyr9YJcAS9tcd4El"
+							},
+							"name": "Weak Group",
+							"reference": "B135",
+							"cost_adj": "-10"
+						},
+						{
+							"id": "moWamL-IONSLor8gW",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Basic Set/Basic Set Traits.adq",
+								"id": "mvcToeZ31ONJQYEAi"
+							},
+							"name": "Medium Group",
+							"reference": "B135",
+							"cost_adj": "-20",
+							"disabled": true
+						},
+						{
+							"id": "m9VPBjmZEokFlxaHL",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Basic Set/Basic Set Traits.adq",
+								"id": "mnVNJXKoVWUTV-DiX"
+							},
+							"name": "Large/Powerful Group",
+							"reference": "B135",
+							"cost_adj": "-30",
+							"disabled": true
+						},
+						{
+							"id": "m4lTQKVWAvfuNy7Cu",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Basic Set/Basic Set Traits.adq",
+								"id": "m8rPaLMF1y8zw-snN"
+							},
+							"name": "Utterly Formidable Group",
+							"reference": "B135",
+							"cost_adj": "-40",
+							"disabled": true
+						}
+					]
+				},
+				{
+					"id": "MsOe-mM4HqtpLhXsQ",
+					"source": {
+						"library": "richardwilkes/gcs_master_library",
+						"path": "Basic Set/Basic Set Traits.adq",
+						"id": "MOOEyxJ-LWvPqW9WW"
+					},
+					"name": "Special Cases",
+					"children": [
+						{
+							"id": "mP30ENDCimuJkJs6h",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Basic Set/Basic Set Traits.adq",
+								"id": "mwyD3NRSCDf0AeNE-"
+							},
+							"name": "Evil Twin",
+							"reference": "B135",
+							"disabled": true
+						},
+						{
+							"id": "myYzwEFzFtRGHCCrV",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Basic Set/Basic Set Traits.adq",
+								"id": "mLesOO8TcI-twywPK"
+							},
+							"name": "Evil Twin",
+							"reference": "B135",
+							"local_notes": "More skilled or extra abilities",
+							"cost_adj": "-5",
+							"disabled": true
+						},
+						{
+							"id": "mfU8K0wUN9v7GAA1P",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Basic Set/Basic Set Traits.adq",
+								"id": "mJkUA1TIdHoXZ3Iew"
+							},
+							"name": "Evil Twin",
+							"reference": "B135",
+							"local_notes": "More skilled and extra abilities",
+							"cost_adj": "-10",
+							"disabled": true
+						},
+						{
+							"id": "mGdMOuja1CR3O4qP6",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Basic Set/Basic Set Traits.adq",
+								"id": "mQPgWxW12k3zOSfjH"
+							},
+							"name": "Unknown",
+							"reference": "B135",
+							"cost_adj": "-5"
+						}
+					]
+				},
+				{
+					"id": "MtuadvbJ12KkDpYAB",
+					"source": {
+						"library": "richardwilkes/gcs_master_library",
+						"path": "Basic Set/Basic Set Traits.adq",
+						"id": "Mwvk2QbX3FUFbrnsr"
+					},
+					"name": "Intent",
+					"children": [
+						{
+							"id": "mYjiFaM0-t4ppeiYs",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Basic Set/Basic Set Traits.adq",
+								"id": "m4FIJzgjcvqTqTOIM"
+							},
+							"name": "Watcher",
+							"reference": "B135",
+							"cost_adj": "x0.25",
+							"disabled": true
+						},
+						{
+							"id": "mbB7CiSoBlP6tbJzi",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Basic Set/Basic Set Traits.adq",
+								"id": "mF-8msYf3WUF1r7-1"
+							},
+							"name": "Rival",
+							"reference": "B135",
+							"cost_adj": "x0.5",
+							"disabled": true
+						},
+						{
+							"id": "m61k-kSGm3bueLXkw",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Basic Set/Basic Set Traits.adq",
+								"id": "mbSLA5BMoHNMi11YX"
+							},
+							"name": "Hunter",
+							"reference": "B135",
+							"cost_adj": "x1"
+						}
+					]
+				}
+			],
+			"frequency": 6,
+			"calc": {
+				"points": -7
+			}
+		},
+		{
+			"id": "tbJ4y-rtQ8sWyu0Hr",
+			"source": {
+				"library": "richardwilkes/gcs_master_library",
+				"path": "Basic Set/Basic Set Traits.adq",
+				"id": "tC7vHppsCtZue1RiC"
+			},
+			"name": "Addiction (@Substance@)",
+			"reference": "B122",
+			"tags": [
+				"Disadvantage",
+				"Mental",
+				"Physical"
+			],
+			"replacements": {
+				"Substance": "painkillers"
+			},
+			"modifiers": [
+				{
+					"id": "MgATGbLtUNg0-F-W7",
+					"source": {
+						"library": "richardwilkes/gcs_master_library",
+						"path": "Basic Set/Basic Set Traits.adq",
+						"id": "MddwVTEm-KLG8Lp4y"
+					},
+					"name": "Legality Modifiers",
+					"children": [
+						{
+							"id": "mEgG2Lqh7MpHFI8wJ",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Basic Set/Basic Set Traits.adq",
+								"id": "mUFds42lA4c5yh2nA"
+							},
+							"name": "Illegal",
+							"reference": "B122",
+							"disabled": true
+						},
+						{
+							"id": "mlbtJYEDzi_VCr36_",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Basic Set/Basic Set Traits.adq",
+								"id": "m1VCv2N_7RGZS7Xp4"
+							},
+							"name": "Legal",
+							"reference": "B122",
+							"cost_adj": "5"
+						}
+					]
+				},
+				{
+					"id": "MqwnsmwD3-9_nxaQC",
+					"source": {
+						"library": "richardwilkes/gcs_master_library",
+						"path": "Basic Set/Basic Set Traits.adq",
+						"id": "MufMEkBEUhvU8sqeK"
+					},
+					"name": "Cost Modifiers",
+					"children": [
+						{
+							"id": "mbpnRV18DAkHYHKnb",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Basic Set/Basic Set Traits.adq",
+								"id": "mjY8S5rvnNfgHAN-r"
+							},
+							"name": "Cheap",
+							"reference": "B122",
+							"cost_adj": "-5",
+							"disabled": true
+						},
+						{
+							"id": "my8EDagzmogKPpaQS",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Basic Set/Basic Set Traits.adq",
+								"id": "msT1VRtpn75dT9IHU"
+							},
+							"name": "Expensive",
+							"reference": "B122",
+							"cost_adj": "-10"
+						},
+						{
+							"id": "mzOd69BeW-eP1-0NR",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Basic Set/Basic Set Traits.adq",
+								"id": "mM6M8SVVefQXJRdB1"
+							},
+							"name": "Very Expensive",
+							"reference": "B122",
+							"cost_adj": "-20",
+							"disabled": true
+						}
+					]
+				},
+				{
+					"id": "M8QAT_zGxIZ3saZYG",
+					"source": {
+						"library": "richardwilkes/gcs_master_library",
+						"path": "Basic Set/Basic Set Traits.adq",
+						"id": "MYQ5NPffz7kzEWuvI"
+					},
+					"name": "Effect Modifiers",
+					"children": [
+						{
+							"id": "meMrBXem5HhJNHNf1",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Basic Set/Basic Set Traits.adq",
+								"id": "mP_iSOejAlFz71XfP"
+							},
+							"name": "Highly Addictive (-5 on withdrawal roll)",
+							"reference": "B122",
+							"cost_adj": "-5"
+						},
+						{
+							"id": "m-BPOA8f7A0SDNIc2",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Basic Set/Basic Set Traits.adq",
+								"id": "mZbbxMev1UHWVBWpY"
+							},
+							"name": "Totally Addictive (-10 on withdrawal roll)",
+							"reference": "B122",
+							"cost_adj": "-10",
+							"disabled": true
+						},
+						{
+							"id": "mblx1YbtQHPVwPjwm",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Basic Set/Basic Set Traits.adq",
+								"id": "m5A-j4wSSSF83Y9Rq"
+							},
+							"name": "Hallucinogenic",
+							"reference": "B122",
+							"cost_adj": "-10",
+							"disabled": true
+						},
+						{
+							"id": "mW7C4KDa2kHzFKws7",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Basic Set/Basic Set Traits.adq",
+								"id": "m_a4HUFkGedvZZpIi"
+							},
+							"name": "Incapacitating",
+							"reference": "B122",
+							"cost_adj": "-10",
+							"disabled": true
+						}
+					]
+				}
+			],
+			"calc": {
+				"points": -10
+			}
+		},
+		{
+			"id": "tZuGOTJe08WTXBfPT",
+			"source": {
+				"library": "richardwilkes/gcs_master_library",
+				"path": "Basic Set/Basic Set Traits.adq",
+				"id": "tIDqwizWRQYDHHGUX"
+			},
+			"name": "Dependent (@Who@)",
+			"reference": "B131",
+			"tags": [
+				"Disadvantage",
+				"Social"
+			],
+			"replacements": {
+				"Who": "Hana Kurosawa, adult daughter"
+			},
+			"modifiers": [
+				{
+					"id": "MikV8me7VUKE9nVrL",
+					"source": {
+						"library": "richardwilkes/gcs_master_library",
+						"path": "Basic Set/Basic Set Traits.adq",
+						"id": "MqTvOMTajOQI-4luf"
+					},
+					"name": "Competence",
+					"children": [
+						{
+							"id": "mIGAEIUADE-7QSa1Z",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Basic Set/Basic Set Traits.adq",
+								"id": "my8Irwi4mke6tV0cT"
+							},
+							"name": "Point total",
+							"reference": "B131",
+							"local_notes": "100% of your starting points",
+							"cost_adj": "-1",
+							"disabled": true
+						},
+						{
+							"id": "mGoubn89IHPmVUYRJ",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Basic Set/Basic Set Traits.adq",
+								"id": "mOQyL8faBvMNDAd9J"
+							},
+							"name": "Point total",
+							"reference": "B131",
+							"local_notes": "75% of your starting points",
+							"cost_adj": "-2",
+							"disabled": true
+						},
+						{
+							"id": "mNnJq4bhDA5YKn2Jc",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Basic Set/Basic Set Traits.adq",
+								"id": "mAD9MmNzIbVlIhcvk"
+							},
+							"name": "Point total",
+							"reference": "B131",
+							"local_notes": "50% of your starting points",
+							"cost_adj": "-5"
+						},
+						{
+							"id": "m2FKJeqT33gVaSM8g",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Basic Set/Basic Set Traits.adq",
+								"id": "mCZm1yihMwZNKjf4Z"
+							},
+							"name": "Point total",
+							"reference": "B131",
+							"local_notes": "25% of your starting points",
+							"cost_adj": "-10",
+							"disabled": true
+						},
+						{
+							"id": "m4KeJA3IW8bbZAmrV",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Basic Set/Basic Set Traits.adq",
+								"id": "m7QQiw_QJabn7_r-1"
+							},
+							"name": "Point total",
+							"reference": "B131",
+							"local_notes": "0 or fewer points",
+							"cost_adj": "-15",
+							"disabled": true
+						}
+					]
+				},
+				{
+					"id": "MG5r5vIzJlxJkWDwc",
+					"source": {
+						"library": "richardwilkes/gcs_master_library",
+						"path": "Basic Set/Basic Set Traits.adq",
+						"id": "MPLpwZQGgwJ9wvyS8"
+					},
+					"name": "Importance",
+					"children": [
+						{
+							"id": "mhi0ZDrS46F2BSJ4I",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Basic Set/Basic Set Traits.adq",
+								"id": "m5jvvDhHDIEfCS2l0"
+							},
+							"name": "Acquaintance",
+							"reference": "B131",
+							"cost_adj": "x0.5",
+							"disabled": true
+						},
+						{
+							"id": "mSL7u6TJHS4nvfKTT",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Basic Set/Basic Set Traits.adq",
+								"id": "mW2EQC41cuCjmhT3d"
+							},
+							"name": "Friend",
+							"reference": "B131",
+							"cost_adj": "x1",
+							"disabled": true
+						},
+						{
+							"id": "msddrv4XM0BznUAqi",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Basic Set/Basic Set Traits.adq",
+								"id": "mBbp6rb4G_z_l_UIr"
+							},
+							"name": "Loved one",
+							"reference": "B131",
+							"cost_adj": "x2"
+						}
+					]
+				},
+				{
+					"id": "mF4zevINyzrNFnyHC",
+					"source": {
+						"library": "richardwilkes/gcs_master_library",
+						"path": "Basic Set/Basic Set Traits.adq",
+						"id": "mCe6pU7XMOjr45QKq"
+					},
+					"name": "Group",
+					"reference": "B131",
+					"cost_adj": "x2",
+					"disabled": true
+				}
+			],
+			"frequency": 9,
+			"calc": {
+				"points": -10
+			}
+		},
+		{
+			"id": "treD8WOGmQAJhMQJR",
+			"source": {
+				"library": "richardwilkes/gcs_master_library",
+				"path": "Basic Set/Basic Set Traits.adq",
+				"id": "tIDqwizWRQYDHHGUX"
+			},
+			"name": "Dependent (@Who@)",
+			"reference": "B131",
+			"tags": [
+				"Disadvantage",
+				"Social"
+			],
+			"replacements": {
+				"Who": "Mika Kurosawa, wife"
+			},
+			"modifiers": [
+				{
+					"id": "MoiDmPCXxvsLXlITV",
+					"source": {
+						"library": "richardwilkes/gcs_master_library",
+						"path": "Basic Set/Basic Set Traits.adq",
+						"id": "MqTvOMTajOQI-4luf"
+					},
+					"name": "Competence",
+					"children": [
+						{
+							"id": "mdv1Jcs1pIOhe7Wf3",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Basic Set/Basic Set Traits.adq",
+								"id": "my8Irwi4mke6tV0cT"
+							},
+							"name": "Point total",
+							"reference": "B131",
+							"local_notes": "100% of your starting points",
+							"cost_adj": "-1",
+							"disabled": true
+						},
+						{
+							"id": "m1WQBMFHcBn5d7L-J",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Basic Set/Basic Set Traits.adq",
+								"id": "mOQyL8faBvMNDAd9J"
+							},
+							"name": "Point total",
+							"reference": "B131",
+							"local_notes": "75% of your starting points",
+							"cost_adj": "-2",
+							"disabled": true
+						},
+						{
+							"id": "mknZEMXu2R0DVBt4e",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Basic Set/Basic Set Traits.adq",
+								"id": "mAD9MmNzIbVlIhcvk"
+							},
+							"name": "Point total",
+							"reference": "B131",
+							"local_notes": "50% of your starting points",
+							"cost_adj": "-5"
+						},
+						{
+							"id": "mKXwniNpv8FMlLIRs",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Basic Set/Basic Set Traits.adq",
+								"id": "mCZm1yihMwZNKjf4Z"
+							},
+							"name": "Point total",
+							"reference": "B131",
+							"local_notes": "25% of your starting points",
+							"cost_adj": "-10",
+							"disabled": true
+						},
+						{
+							"id": "m0oKlFoB0qQrh9hJ0",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Basic Set/Basic Set Traits.adq",
+								"id": "m7QQiw_QJabn7_r-1"
+							},
+							"name": "Point total",
+							"reference": "B131",
+							"local_notes": "0 or fewer points",
+							"cost_adj": "-15",
+							"disabled": true
+						}
+					]
+				},
+				{
+					"id": "Mb-QxxZfH3_pHwgFr",
+					"source": {
+						"library": "richardwilkes/gcs_master_library",
+						"path": "Basic Set/Basic Set Traits.adq",
+						"id": "MPLpwZQGgwJ9wvyS8"
+					},
+					"name": "Importance",
+					"children": [
+						{
+							"id": "mQ0vVd_jCLlFB9Msm",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Basic Set/Basic Set Traits.adq",
+								"id": "m5jvvDhHDIEfCS2l0"
+							},
+							"name": "Acquaintance",
+							"reference": "B131",
+							"cost_adj": "x0.5",
+							"disabled": true
+						},
+						{
+							"id": "mhIxazajGEZEb9vbb",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Basic Set/Basic Set Traits.adq",
+								"id": "mW2EQC41cuCjmhT3d"
+							},
+							"name": "Friend",
+							"reference": "B131",
+							"cost_adj": "x1",
+							"disabled": true
+						},
+						{
+							"id": "mgocbHfRM2USiGDqz",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Basic Set/Basic Set Traits.adq",
+								"id": "mBbp6rb4G_z_l_UIr"
+							},
+							"name": "Loved one",
+							"reference": "B131",
+							"cost_adj": "x2"
+						}
+					]
+				},
+				{
+					"id": "mPASfge-Yz2n1XWhq",
+					"source": {
+						"library": "richardwilkes/gcs_master_library",
+						"path": "Basic Set/Basic Set Traits.adq",
+						"id": "mCe6pU7XMOjr45QKq"
+					},
+					"name": "Group",
+					"reference": "B131",
+					"cost_adj": "x2",
+					"disabled": true
+				}
+			],
+			"frequency": 9,
+			"calc": {
+				"points": -10
+			}
+		}
+	],
+	"skills": [
+		{
+			"id": "sstQgViOinx9E9jlU",
+			"source": {
+				"library": "richardwilkes/gcs_master_library",
+				"path": "Basic Set/Basic Set Skills.skl",
+				"id": "sfWUh9TJBpQuwZBVo"
+			},
+			"name": "Guns",
+			"reference": "B198",
+			"tags": [
+				"Combat",
+				"Ranged Combat",
+				"Weapon"
+			],
+			"specialization": "Pistol",
+			"difficulty": "dx/e",
+			"defaults": [
+				{
+					"type": "dx",
+					"modifier": -4
+				},
+				{
+					"type": "skill",
+					"name": {
+						"compare": "is",
+						"qualifier": "Guns"
+					},
+					"specialization": {
+						"compare": "is",
+						"qualifier": "Grenade Launcher"
+					},
+					"modifier": -4
+				},
+				{
+					"type": "skill",
+					"name": {
+						"compare": "is",
+						"qualifier": "Guns"
+					},
+					"specialization": {
+						"compare": "is",
+						"qualifier": "Gyroc"
+					},
+					"modifier": -4
+				},
+				{
+					"type": "skill",
+					"name": {
+						"compare": "is",
+						"qualifier": "Guns"
+					},
+					"specialization": {
+						"compare": "is",
+						"qualifier": "Light Anti-Armor Weapon"
+					},
+					"modifier": -4
+				},
+				{
+					"type": "skill",
+					"name": {
+						"compare": "is",
+						"qualifier": "Guns"
+					},
+					"specialization": {
+						"compare": "is",
+						"qualifier": "Light Machine Gun"
+					},
+					"modifier": -2
+				},
+				{
+					"type": "skill",
+					"name": {
+						"compare": "is",
+						"qualifier": "Guns"
+					},
+					"specialization": {
+						"compare": "is",
+						"qualifier": "Musket"
+					},
+					"modifier": -2
+				},
+				{
+					"type": "skill",
+					"name": {
+						"compare": "is",
+						"qualifier": "Beam Weapons"
+					},
+					"specialization": {
+						"compare": "is",
+						"qualifier": "Pistol"
+					},
+					"modifier": -4
+				},
+				{
+					"type": "skill",
+					"name": {
+						"compare": "is",
+						"qualifier": "Guns"
+					},
+					"specialization": {
+						"compare": "is",
+						"qualifier": "Rifle"
+					},
+					"modifier": -2
+				},
+				{
+					"type": "skill",
+					"name": {
+						"compare": "is",
+						"qualifier": "Guns"
+					},
+					"specialization": {
+						"compare": "is",
+						"qualifier": "Shotgun"
+					},
+					"modifier": -2
+				},
+				{
+					"type": "skill",
+					"name": {
+						"compare": "is",
+						"qualifier": "Guns"
+					},
+					"specialization": {
+						"compare": "is",
+						"qualifier": "Submachine Gun"
+					},
+					"modifier": -2
+				}
+			],
+			"tech_level": "10",
+			"points": 8,
+			"defaulted_from": {
+				"type": "dx",
+				"modifier": -4,
+				"level": 8,
+				"adjusted_level": 8,
+				"points": -8
+			},
+			"calc": {
+				"level": 15,
+				"rsl": "DX+3"
+			}
+		},
+		{
+			"id": "skK1HRgnz3UNRWmVB",
+			"source": {
+				"library": "richardwilkes/gcs_master_library",
+				"path": "Basic Set/Basic Set Skills.skl",
+				"id": "si-upI7A5RgdO0cjC"
+			},
+			"name": "Carousing",
+			"reference": "B183",
+			"tags": [
+				"Criminal",
+				"Social",
+				"Street"
+			],
+			"difficulty": "ht/e",
+			"defaults": [
+				{
+					"type": "ht",
+					"modifier": -4
+				}
+			],
+			"points": 4,
+			"defaulted_from": {
+				"type": "ht",
+				"modifier": -4,
+				"level": 6,
+				"adjusted_level": 6,
+				"points": -6
+			},
+			"calc": {
+				"level": 12,
+				"rsl": "HT+2"
+			}
+		},
+		{
+			"id": "s2URMyR8GOF5jOKYC",
+			"source": {
+				"library": "richardwilkes/gcs_master_library",
+				"path": "Basic Set/Basic Set Skills.skl",
+				"id": "sLoMDn7X8itpfsDPv"
+			},
+			"name": "Criminology",
+			"reference": "B186",
+			"tags": [
+				"Humanities",
+				"Police",
+				"Social Sciences"
+			],
+			"difficulty": "iq/a",
+			"defaults": [
+				{
+					"type": "iq",
+					"modifier": -5
+				},
+				{
+					"type": "skill",
+					"name": {
+						"compare": "is",
+						"qualifier": "Psychology"
+					},
+					"modifier": -4
+				}
+			],
+			"tech_level": "10",
+			"points": 4,
+			"defaulted_from": {
+				"type": "iq",
+				"modifier": -5,
+				"level": 6,
+				"adjusted_level": 6,
+				"points": -6
+			},
+			"calc": {
+				"level": 12,
+				"rsl": "IQ+1"
+			}
+		},
+		{
+			"id": "sESdTd-WnMHHA7toQ",
+			"source": {
+				"library": "richardwilkes/gcs_master_library",
+				"path": "Basic Set/Basic Set Skills.skl",
+				"id": "sKWsnqVrAhUQFZUr5"
+			},
+			"name": "Forensics",
+			"reference": "B196",
+			"tags": [
+				"Police"
+			],
+			"difficulty": "iq/h",
+			"defaults": [
+				{
+					"type": "iq",
+					"modifier": -6
+				},
+				{
+					"type": "skill",
+					"name": {
+						"compare": "is",
+						"qualifier": "Criminology"
+					},
+					"modifier": -4
+				}
+			],
+			"tech_level": "10",
+			"points": 4,
+			"defaulted_from": {
+				"type": "skill",
+				"name": {
+					"compare": "is",
+					"qualifier": "Criminology"
+				},
+				"specialization": {
+					"compare": "is"
+				},
+				"modifier": -4,
+				"level": 8,
+				"adjusted_level": 8,
+				"points": -8
+			},
+			"calc": {
+				"level": 11,
+				"rsl": "IQ+0"
+			}
+		},
+		{
+			"id": "sIKVSnhNuWqJpKOSu",
+			"source": {
+				"library": "richardwilkes/gcs_master_library",
+				"path": "Basic Set/Basic Set Skills.skl",
+				"id": "sfB-d4kTee0C-BZv0"
+			},
+			"name": "Interrogation",
+			"reference": "B202",
+			"tags": [
+				"Military",
+				"Police",
+				"Spy"
+			],
+			"difficulty": "iq/a",
+			"defaults": [
+				{
+					"type": "iq",
+					"modifier": -5
+				},
+				{
+					"type": "skill",
+					"name": {
+						"compare": "is",
+						"qualifier": "Intimidation"
+					},
+					"modifier": -3
+				},
+				{
+					"type": "skill",
+					"name": {
+						"compare": "is",
+						"qualifier": "Psychology"
+					},
+					"modifier": -4
+				}
+			],
+			"points": 4,
+			"defaulted_from": {
+				"type": "iq",
+				"modifier": -5,
+				"level": 6,
+				"adjusted_level": 6,
+				"points": -6
+			},
+			"calc": {
+				"level": 12,
+				"rsl": "IQ+1"
+			}
+		},
+		{
+			"id": "s91JPW6lBobKu72p9",
+			"source": {
+				"library": "richardwilkes/gcs_master_library",
+				"path": "Basic Set/Basic Set Skills.skl",
+				"id": "smTUpMWJGqPeT1KER"
+			},
+			"name": "Streetwise",
+			"reference": "B223",
+			"tags": [
+				"Criminal",
+				"Police",
+				"Social",
+				"Street"
+			],
+			"difficulty": "iq/a",
+			"defaults": [
+				{
+					"type": "iq",
+					"modifier": -5
+				}
+			],
+			"points": 4,
+			"defaulted_from": {
+				"type": "iq",
+				"modifier": -5,
+				"level": 6,
+				"adjusted_level": 6,
+				"points": -6
+			},
+			"calc": {
+				"level": 12,
+				"rsl": "IQ+1"
+			}
+		},
+		{
+			"id": "sRtkX3wt_xeaNBlBU",
+			"source": {
+				"library": "richardwilkes/gcs_master_library",
+				"path": "Basic Set/Basic Set Skills.skl",
+				"id": "sFv-HqFH4QW3yQGAF"
+			},
+			"name": "Guns",
+			"reference": "B198",
+			"tags": [
+				"Combat",
+				"Ranged Combat",
+				"Weapon"
+			],
+			"specialization": "Shotgun",
+			"difficulty": "dx/e",
+			"defaults": [
+				{
+					"type": "dx",
+					"modifier": -4
+				},
+				{
+					"type": "skill",
+					"name": {
+						"compare": "is",
+						"qualifier": "Guns"
+					},
+					"specialization": {
+						"compare": "is",
+						"qualifier": "Grenade Launcher"
+					},
+					"modifier": -4
+				},
+				{
+					"type": "skill",
+					"name": {
+						"compare": "is",
+						"qualifier": "Guns"
+					},
+					"specialization": {
+						"compare": "is",
+						"qualifier": "Gyroc"
+					},
+					"modifier": -4
+				},
+				{
+					"type": "skill",
+					"name": {
+						"compare": "is",
+						"qualifier": "Guns"
+					},
+					"specialization": {
+						"compare": "is",
+						"qualifier": "Light Anti-Armor Weapon"
+					},
+					"modifier": -4
+				},
+				{
+					"type": "skill",
+					"name": {
+						"compare": "is",
+						"qualifier": "Guns"
+					},
+					"specialization": {
+						"compare": "is",
+						"qualifier": "Light Machine Gun"
+					},
+					"modifier": -2
+				},
+				{
+					"type": "skill",
+					"name": {
+						"compare": "is",
+						"qualifier": "Guns"
+					},
+					"specialization": {
+						"compare": "is",
+						"qualifier": "Musket"
+					},
+					"modifier": -2
+				},
+				{
+					"type": "skill",
+					"name": {
+						"compare": "is",
+						"qualifier": "Guns"
+					},
+					"specialization": {
+						"compare": "is",
+						"qualifier": "Pistol"
+					},
+					"modifier": -2
+				},
+				{
+					"type": "skill",
+					"name": {
+						"compare": "is",
+						"qualifier": "Guns"
+					},
+					"specialization": {
+						"compare": "is",
+						"qualifier": "Rifle"
+					},
+					"modifier": -2
+				},
+				{
+					"type": "skill",
+					"name": {
+						"compare": "is",
+						"qualifier": "Guns"
+					},
+					"specialization": {
+						"compare": "is",
+						"qualifier": "Submachine Gun"
+					},
+					"modifier": -2
+				}
+			],
+			"tech_level": "10",
+			"points": 4,
+			"defaulted_from": {
+				"type": "skill",
+				"name": {
+					"compare": "is",
+					"qualifier": "Guns"
+				},
+				"specialization": {
+					"compare": "is",
+					"qualifier": "Pistol"
+				},
+				"modifier": -2,
+				"level": 13,
+				"adjusted_level": 13,
+				"points": 2
+			},
+			"calc": {
+				"level": 14,
+				"rsl": "DX+2"
+			}
+		},
+		{
+			"id": "s9_MuOc8Q9UJKLcOg",
+			"source": {
+				"library": "richardwilkes/gcs_master_library",
+				"path": "Basic Set/Basic Set Skills.skl",
+				"id": "sSxGnNPMXyZpZKoFZ"
+			},
+			"name": "Leadership",
+			"reference": "B204",
+			"tags": [
+				"Military",
+				"Social"
+			],
+			"difficulty": "iq/a",
+			"defaults": [
+				{
+					"type": "iq",
+					"modifier": -5
+				}
+			],
+			"points": 4,
+			"defaulted_from": {
+				"type": "iq",
+				"modifier": -5,
+				"level": 6,
+				"adjusted_level": 6,
+				"points": -6
+			},
+			"calc": {
+				"level": 12,
+				"rsl": "IQ+1"
+			}
+		},
+		{
+			"id": "sCdTPOHbgFn9VHfhc",
+			"source": {
+				"library": "richardwilkes/gcs_master_library",
+				"path": "Basic Set/Basic Set Skills.skl",
+				"id": "sIegIM7jx4oMnRMm2"
+			},
+			"name": "Detect Lies",
+			"reference": "B187",
+			"tags": [
+				"Police",
+				"Social",
+				"Spy"
+			],
+			"difficulty": "per/h",
+			"defaults": [
+				{
+					"type": "per",
+					"modifier": -6
+				},
+				{
+					"type": "skill",
+					"name": {
+						"compare": "is",
+						"qualifier": "Body Language"
+					},
+					"modifier": -4
+				},
+				{
+					"type": "skill",
+					"name": {
+						"compare": "is",
+						"qualifier": "Psychology"
+					},
+					"modifier": -4
+				}
+			],
+			"points": 2,
+			"defaulted_from": {
+				"type": "per",
+				"modifier": -6,
+				"level": 5,
+				"adjusted_level": 5,
+				"points": -5
+			},
+			"calc": {
+				"level": 10,
+				"rsl": "Per-1"
+			}
+		},
+		{
+			"id": "s2Aqlzhd4X06TMfp9",
+			"source": {
+				"library": "richardwilkes/gcs_master_library",
+				"path": "Basic Set/Basic Set Skills.skl",
+				"id": "sWVqswxT3hi7db0kD"
+			},
+			"name": "Judo",
+			"reference": "B203,MA57",
+			"local_notes": "Allows parrying two different attacks per turn, one with each hand.",
+			"tags": [
+				"Combat",
+				"Melee Combat",
+				"Weapon"
+			],
+			"difficulty": "dx/h",
+			"encumbrance_penalty_multiplier": 1,
+			"weapons": [
+				{
+					"id": "wKjijaeB9oi7vg6dB",
+					"sv": 1,
+					"damage": {
+						"type": "cr",
+						"st": "thr",
+						"base": "-1"
+					},
+					"usage": "Throw",
+					"reach": "C,1",
+					"parry": "0F",
+					"defaults": [
+						{
+							"type": "skill",
+							"name": {
+								"compare": "is",
+								"qualifier": "Judo"
+							}
+						}
+					],
+					"calc": {
+						"level": 11,
+						"damage": "1d-2 cr",
+						"parry": "8F"
+					}
+				}
+			],
+			"points": 2,
+			"calc": {
+				"level": 11,
+				"rsl": "DX-1"
+			}
+		},
+		{
+			"id": "sDN5_VGGREJFy4c-3",
+			"source": {
+				"library": "richardwilkes/gcs_master_library",
+				"path": "Basic Set/Basic Set Skills.skl",
+				"id": "sLe79aP8mpSWAoCLO"
+			},
+			"name": "Guns",
+			"reference": "B198",
+			"tags": [
+				"Combat",
+				"Ranged Combat",
+				"Weapon"
+			],
+			"specialization": "Submachine Gun",
+			"difficulty": "dx/e",
+			"defaults": [
+				{
+					"type": "dx",
+					"modifier": -4
+				},
+				{
+					"type": "skill",
+					"name": {
+						"compare": "is",
+						"qualifier": "Guns"
+					},
+					"specialization": {
+						"compare": "is",
+						"qualifier": "Grenade Launcher"
+					},
+					"modifier": -4
+				},
+				{
+					"type": "skill",
+					"name": {
+						"compare": "is",
+						"qualifier": "Guns"
+					},
+					"specialization": {
+						"compare": "is",
+						"qualifier": "Gyroc"
+					},
+					"modifier": -4
+				},
+				{
+					"type": "skill",
+					"name": {
+						"compare": "is",
+						"qualifier": "Guns"
+					},
+					"specialization": {
+						"compare": "is",
+						"qualifier": "Light Anti-Armor Weapon"
+					},
+					"modifier": -4
+				},
+				{
+					"type": "skill",
+					"name": {
+						"compare": "is",
+						"qualifier": "Guns"
+					},
+					"specialization": {
+						"compare": "is",
+						"qualifier": "Light Machine Gun"
+					},
+					"modifier": -2
+				},
+				{
+					"type": "skill",
+					"name": {
+						"compare": "is",
+						"qualifier": "Guns"
+					},
+					"specialization": {
+						"compare": "is",
+						"qualifier": "Musket"
+					},
+					"modifier": -2
+				},
+				{
+					"type": "skill",
+					"name": {
+						"compare": "is",
+						"qualifier": "Guns"
+					},
+					"specialization": {
+						"compare": "is",
+						"qualifier": "Pistol"
+					},
+					"modifier": -2
+				},
+				{
+					"type": "skill",
+					"name": {
+						"compare": "is",
+						"qualifier": "Guns"
+					},
+					"specialization": {
+						"compare": "is",
+						"qualifier": "Rifle"
+					},
+					"modifier": -2
+				},
+				{
+					"type": "skill",
+					"name": {
+						"compare": "is",
+						"qualifier": "Guns"
+					},
+					"specialization": {
+						"compare": "is",
+						"qualifier": "Shotgun"
+					},
+					"modifier": -2
+				}
+			],
+			"tech_level": "10",
+			"points": 2,
+			"defaulted_from": {
+				"type": "skill",
+				"name": {
+					"compare": "is",
+					"qualifier": "Guns"
+				},
+				"specialization": {
+					"compare": "is",
+					"qualifier": "Pistol"
+				},
+				"modifier": -2,
+				"level": 13,
+				"adjusted_level": 13,
+				"points": 2
+			},
+			"calc": {
+				"level": 14,
+				"rsl": "DX+2"
+			}
+		},
+		{
+			"id": "s2SGRDsEdfKC-3rKO",
+			"source": {
+				"library": "richardwilkes/gcs_master_library",
+				"path": "Basic Set/Basic Set Skills.skl",
+				"id": "sU4bjpp9TsvnRavPN"
+			},
+			"name": "Karate",
+			"reference": "B203,MA57",
+			"tags": [
+				"Combat",
+				"Melee Combat",
+				"Weapon"
+			],
+			"difficulty": "dx/h",
+			"encumbrance_penalty_multiplier": 1,
+			"features": [
+				{
+					"type": "weapon_bonus",
+					"selection_type": "weapons_with_required_skill",
+					"name": {
+						"compare": "is",
+						"qualifier": "Karate"
+					},
+					"level": {
+						"compare": "at_least"
+					},
+					"amount": 1,
+					"per_die": true
+				},
+				{
+					"type": "weapon_bonus",
+					"selection_type": "weapons_with_required_skill",
+					"name": {
+						"compare": "is",
+						"qualifier": "Karate"
+					},
+					"level": {
+						"compare": "at_least",
+						"qualifier": 1
+					},
+					"amount": 1,
+					"per_die": true
+				}
+			],
+			"points": 1,
+			"calc": {
+				"level": 10,
+				"rsl": "DX-2"
+			}
+		},
+		{
+			"id": "sLDn2Rep5shurOZVp",
+			"source": {
+				"library": "richardwilkes/gcs_master_library",
+				"path": "Basic Set/Basic Set Skills.skl",
+				"id": "seOTHXoGLYos5iL1P"
+			},
+			"name": "Driving",
+			"reference": "B188",
+			"tags": [
+				"Vehicle"
+			],
+			"specialization": "Automobile",
+			"difficulty": "dx/a",
+			"defaults": [
+				{
+					"type": "dx",
+					"modifier": -5
+				},
+				{
+					"type": "iq",
+					"modifier": -5
+				},
+				{
+					"type": "skill",
+					"name": {
+						"compare": "is",
+						"qualifier": "Driving"
+					},
+					"specialization": {
+						"compare": "is",
+						"qualifier": "Heavy Wheeled"
+					},
+					"modifier": -2
+				},
+				{
+					"type": "skill",
+					"name": {
+						"compare": "is",
+						"qualifier": "Driving"
+					},
+					"modifier": -4
+				}
+			],
+			"tech_level": "10",
+			"points": 1,
+			"defaulted_from": {
+				"type": "dx",
+				"modifier": -5,
+				"level": 7,
+				"adjusted_level": 7,
+				"points": -7
+			},
+			"calc": {
+				"level": 11,
+				"rsl": "DX-1"
+			}
+		},
+		{
+			"id": "sxidEuOzosGFJoV0D",
+			"source": {
+				"library": "richardwilkes/gcs_master_library",
+				"path": "Basic Set/Basic Set Skills.skl",
+				"id": "sT0agdf4emYBo8cUe"
+			},
+			"name": "Driving",
+			"reference": "B188",
+			"tags": [
+				"Vehicle"
+			],
+			"specialization": "Motorcycle",
+			"difficulty": "dx/a",
+			"defaults": [
+				{
+					"type": "dx",
+					"modifier": -5
+				},
+				{
+					"type": "iq",
+					"modifier": -5
+				},
+				{
+					"type": "skill",
+					"name": {
+						"compare": "is",
+						"qualifier": "Bicycling"
+					},
+					"modifier": -4
+				}
+			],
+			"tech_level": "10",
+			"points": 1,
+			"defaulted_from": {
+				"type": "dx",
+				"modifier": -5,
+				"level": 7,
+				"adjusted_level": 7,
+				"points": -7
+			},
+			"calc": {
+				"level": 11,
+				"rsl": "DX-1"
+			}
+		},
+		{
+			"id": "s5cAl_hFKdnj8aT5e",
+			"source": {
+				"library": "richardwilkes/gcs_master_library",
+				"path": "Basic Set/Basic Set Skills.skl",
+				"id": "s8j6tcaNxXkF89Xbt"
+			},
+			"name": "Diplomacy",
+			"reference": "B187",
+			"tags": [
+				"Business",
+				"Police",
+				"Social"
+			],
+			"difficulty": "iq/h",
+			"defaults": [
+				{
+					"type": "iq",
+					"modifier": -6
+				},
+				{
+					"type": "skill",
+					"name": {
+						"compare": "is",
+						"qualifier": "Politics"
+					},
+					"modifier": -6
+				}
+			],
+			"points": 1,
+			"defaulted_from": {
+				"type": "iq",
+				"modifier": -6,
+				"level": 5,
+				"adjusted_level": 5,
+				"points": -5
+			},
+			"calc": {
+				"level": 9,
+				"rsl": "IQ-2"
+			}
+		},
+		{
+			"id": "sXTSuAfFwqOYjEvXn",
+			"source": {
+				"library": "richardwilkes/gcs_master_library",
+				"path": "Basic Set/Basic Set Skills.skl",
+				"id": "szeHiRtktcHWqsul8"
+			},
+			"name": "Law",
+			"reference": "B204",
+			"tags": [
+				"Business",
+				"Humanities",
+				"Police",
+				"Social Sciences"
+			],
+			"replacements": {
+				"Specialty": "NUSA Criminal Law"
+			},
+			"specialization": "@Specialty@",
+			"difficulty": "iq/h",
+			"defaults": [
+				{
+					"type": "iq",
+					"modifier": -6
+				}
+			],
+			"points": 1,
+			"defaulted_from": {
+				"type": "iq",
+				"modifier": -6,
+				"level": 5,
+				"adjusted_level": 5,
+				"points": -5
+			},
+			"calc": {
+				"level": 9,
+				"rsl": "IQ-2"
+			}
+		},
+		{
+			"id": "sg-78q1_FpoojozOp",
+			"source": {
+				"library": "richardwilkes/gcs_master_library",
+				"path": "Basic Set/Basic Set Skills.skl",
+				"id": "serKIisXi15SP50f4"
+			},
+			"name": "Mechanic",
+			"reference": "B207",
+			"tags": [
+				"Maintenance",
+				"Repair"
+			],
+			"specialization": "Motorcycle",
+			"difficulty": "iq/a",
+			"defaults": [
+				{
+					"type": "iq",
+					"modifier": -5
+				},
+				{
+					"type": "skill",
+					"name": {
+						"compare": "is",
+						"qualifier": "Engineer"
+					},
+					"specialization": {
+						"compare": "is",
+						"qualifier": "Motorcycle"
+					},
+					"modifier": -4
+				},
+				{
+					"type": "skill",
+					"name": {
+						"compare": "is",
+						"qualifier": "Machinist"
+					},
+					"modifier": -5
+				},
+				{
+					"type": "skill",
+					"name": {
+						"compare": "is",
+						"qualifier": "Mechanic"
+					},
+					"modifier": -4
+				}
+			],
+			"tech_level": "10",
+			"points": 1,
+			"defaulted_from": {
+				"type": "iq",
+				"modifier": -5,
+				"level": 6,
+				"adjusted_level": 6,
+				"points": -6
+			},
+			"calc": {
+				"level": 10,
+				"rsl": "IQ-1"
+			}
+		},
+		{
+			"id": "soJ3CVNqYsIeb2giV",
+			"source": {
+				"library": "richardwilkes/gcs_master_library",
+				"path": "Basic Set/Basic Set Skills.skl",
+				"id": "sW_7zfEtZS5wjZRD-"
+			},
+			"name": "Savoir-Faire",
+			"reference": "B218,MA59",
+			"tags": [
+				"Knowledge",
+				"Police",
+				"Social"
+			],
+			"specialization": "Police",
+			"difficulty": "iq/e",
+			"defaults": [
+				{
+					"type": "iq",
+					"modifier": -4
+				}
+			],
+			"points": 1,
+			"defaulted_from": {
+				"type": "iq",
+				"modifier": -4,
+				"level": 7,
+				"adjusted_level": 7,
+				"points": -7
+			},
+			"calc": {
+				"level": 11,
+				"rsl": "IQ+0"
+			}
+		},
+		{
+			"id": "sVGsl1SZT9MgnmgZ9",
+			"source": {
+				"library": "richardwilkes/gcs_master_library",
+				"path": "Basic Set/Basic Set Skills.skl",
+				"id": "sqFw3NucoHE6Ki4XP"
+			},
+			"name": "Shadowing",
+			"reference": "B219",
+			"tags": [
+				"Criminal",
+				"Police",
+				"Spy",
+				"Street"
+			],
+			"difficulty": "iq/a",
+			"defaults": [
+				{
+					"type": "iq",
+					"modifier": -5
+				},
+				{
+					"type": "skill",
+					"name": {
+						"compare": "is",
+						"qualifier": "Observation"
+					},
+					"modifier": -5
+				},
+				{
+					"type": "skill",
+					"name": {
+						"compare": "is",
+						"qualifier": "Stealth"
+					},
+					"modifier": -4
+				}
+			],
+			"points": 1,
+			"defaulted_from": {
+				"type": "iq",
+				"modifier": -5,
+				"level": 6,
+				"adjusted_level": 6,
+				"points": -6
+			},
+			"calc": {
+				"level": 10,
+				"rsl": "IQ-1"
+			}
+		}
+	],
+	"equipment": [
+		{
+			"id": "e0cm8rx5PzQzytAt7",
+			"source": {
+				"library": "richardwilkes/gcs_master_library",
+				"path": "Ultra Tech/Ultra Tech Equipment.eqp",
+				"id": "erwRuJ-BeqXozI3Au"
+			},
+			"description": "Malorian Overture",
+			"reference": "UT137",
+			"local_notes": "Magnum Pistol, 15mmCLP",
+			"tech_level": "9",
+			"legality_class": "3",
+			"tags": [
+				"Missile Weapon",
+				"Weaponry"
+			],
+			"base_value": "870",
+			"base_weight": "3 lb",
+			"weapons": [
+				{
+					"id": "W8HplG4p2E44z6B-_",
+					"sv": 1,
+					"damage": {
+						"type": "pi+",
+						"base": "4d+1",
+						"armor_divisor": 3
+					},
+					"strength": "11",
+					"accuracy": "2",
+					"range": "235/2,600",
+					"rate_of_fire": "3",
+					"shots": "9+1(3)",
+					"bulk": "-2",
+					"recoil": "4",
+					"defaults": [
+						{
+							"type": "skill",
+							"name": {
+								"compare": "is",
+								"qualifier": "Guns"
+							},
+							"specialization": {
+								"compare": "is",
+								"qualifier": "Pistol"
+							}
+						},
+						{
+							"type": "dx",
+							"modifier": -4
+						},
+						{
+							"type": "skill",
+							"name": {
+								"compare": "is",
+								"qualifier": "Guns"
+							},
+							"modifier": -4
+						}
+					],
+					"calc": {
+						"level": 15,
+						"damage": "4d+1(3) pi+"
+					}
+				}
+			],
+			"modifiers": [
+				{
+					"id": "fXc6w9OWZ1g_eb72L",
+					"source": {
+						"library": "richardwilkes/gcs_master_library",
+						"path": "Ultra Tech/Ultra Tech Equipment.eqp",
+						"id": "ffy6jLzuJZp8rSdNa"
+					},
+					"name": "Using unloaded stats",
+					"cost": "-17.7",
+					"weight": "-1 lb",
+					"disabled": true
+				}
+			],
+			"quantity": 1,
+			"equipped": true,
+			"calc": {
+				"value": 870,
+				"extended_value": 870,
+				"weight": "3 lb",
+				"extended_weight": "3 lb"
+			}
+		},
+		{
+			"id": "ej0HmGNkPb4ViMBoH",
+			"source": {
+				"library": "richardwilkes/gcs_master_library",
+				"path": "Ultra Tech/Ultra Tech Equipment.eqp",
+				"id": "eyNeXclqr0xF1E5xo"
+			},
+			"description": "Reflex Tactical Vest",
+			"reference": "UT173",
+			"local_notes": "DR+11 vs. piercing and cutting. Flexible.",
+			"tech_level": "9",
+			"legality_class": "2",
+			"tags": [
+				"Defenses"
+			],
+			"base_value": "900",
+			"base_weight": "9 lb",
+			"features": [
+				{
+					"type": "dr_bonus",
+					"locations": [
+						"torso"
+					],
+					"amount": 7
+				},
+				{
+					"type": "dr_bonus",
+					"locations": [
+						"vitals"
+					],
+					"amount": 7
+				},
+				{
+					"type": "dr_bonus",
+					"locations": [
+						"groin"
+					],
+					"amount": 7
+				}
+			],
+			"quantity": 1,
+			"equipped": true,
+			"calc": {
+				"value": 900,
+				"extended_value": 900,
+				"weight": "9 lb",
+				"extended_weight": "9 lb"
+			}
+		}
+	],
+	"created_date": "2026-12-17T12:00:15+01:00",
+	"modified_date": "2026-12-18T11:55:26+01:00",
+	"calc": {
+		"swing": "1d+1",
+		"thrust": "1d-1",
+		"basic_lift": "24 lb",
+		"move": [
+			5,
+			4,
+			3,
+			2,
+			1
+		],
+		"dodge": [
+			8,
+			7,
+			6,
+			5,
+			4
+		]
+	}
+}
