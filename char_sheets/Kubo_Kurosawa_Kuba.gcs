@@ -16,12 +16,12 @@
 		"birthday": "April 4",
 		"eyes": "Dark",
 		"hair": "Black",
-		"skin": "Light Brown",
+		"skin": "Tan",
 		"handedness": "Right",
 		"gender": "Male",
 		"height": "6'",
 		"weight": "185 lb",
-		"player_name": "J.J. Rodak",
+		"player_name": "J.J.R.",
 		"title": "detective sergeant (DS)",
 		"organization": "NCPD",
 		"tech_level": "10",
@@ -3793,7 +3793,7 @@
 			}
 		},
 		{
-			"id": "tKd-aKyDFZ5dspq6l",
+			"id": "tnvElpurkW7bNiG5z",
 			"source": {
 				"library": "richardwilkes/gcs_master_library",
 				"path": "Basic Set/Basic Set Traits.adq",
@@ -3805,9 +3805,12 @@
 				"Disadvantage",
 				"Social"
 			],
+			"replacements": {
+				"Who": "Unknown Corrupt Officials"
+			},
 			"modifiers": [
 				{
-					"id": "MXINcKJgvnTH8O3Bw",
+					"id": "MxEAD4BAirQMgFXbA",
 					"source": {
 						"library": "richardwilkes/gcs_master_library",
 						"path": "Basic Set/Basic Set Traits.adq",
@@ -3816,7 +3819,7 @@
 					"name": "Power",
 					"children": [
 						{
-							"id": "m9E7gPXFKWVJ-aIxK",
+							"id": "mA0946S7yjWI6gKvP",
 							"source": {
 								"library": "richardwilkes/gcs_master_library",
 								"path": "Basic Set/Basic Set Traits.adq",
@@ -3829,7 +3832,7 @@
 							"disabled": true
 						},
 						{
-							"id": "m5lfuCc5mbnqTVI8U",
+							"id": "muahx46wnQNg8vlQf",
 							"source": {
 								"library": "richardwilkes/gcs_master_library",
 								"path": "Basic Set/Basic Set Traits.adq",
@@ -3842,7 +3845,7 @@
 							"disabled": true
 						},
 						{
-							"id": "mKQOtu3yASsuWJOsK",
+							"id": "mOVJLqN3ndIGvx2K4",
 							"source": {
 								"library": "richardwilkes/gcs_master_library",
 								"path": "Basic Set/Basic Set Traits.adq",
@@ -3855,7 +3858,7 @@
 							"disabled": true
 						},
 						{
-							"id": "m1mznrqluB3UxdicV",
+							"id": "mOCR2STuJXz9vmoo5",
 							"source": {
 								"library": "richardwilkes/gcs_master_library",
 								"path": "Basic Set/Basic Set Traits.adq",
@@ -3866,7 +3869,7 @@
 							"cost_adj": "-10"
 						},
 						{
-							"id": "moWamL-IONSLor8gW",
+							"id": "mgEEzlYu9cuPqfc_U",
 							"source": {
 								"library": "richardwilkes/gcs_master_library",
 								"path": "Basic Set/Basic Set Traits.adq",
@@ -3878,7 +3881,7 @@
 							"disabled": true
 						},
 						{
-							"id": "m9VPBjmZEokFlxaHL",
+							"id": "mTdkTO4kVRGUbb-II",
 							"source": {
 								"library": "richardwilkes/gcs_master_library",
 								"path": "Basic Set/Basic Set Traits.adq",
@@ -3890,7 +3893,7 @@
 							"disabled": true
 						},
 						{
-							"id": "m4lTQKVWAvfuNy7Cu",
+							"id": "mSctjqGfWc4AD0M5e",
 							"source": {
 								"library": "richardwilkes/gcs_master_library",
 								"path": "Basic Set/Basic Set Traits.adq",
@@ -3904,7 +3907,7 @@
 					]
 				},
 				{
-					"id": "MsOe-mM4HqtpLhXsQ",
+					"id": "Mj2ZyQAgv9Heyhq3v",
 					"source": {
 						"library": "richardwilkes/gcs_master_library",
 						"path": "Basic Set/Basic Set Traits.adq",
@@ -3913,7 +3916,7 @@
 					"name": "Special Cases",
 					"children": [
 						{
-							"id": "mP30ENDCimuJkJs6h",
+							"id": "mYMXGfnMYjQyYZZ2S",
 							"source": {
 								"library": "richardwilkes/gcs_master_library",
 								"path": "Basic Set/Basic Set Traits.adq",
@@ -3924,7 +3927,7 @@
 							"disabled": true
 						},
 						{
-							"id": "myYzwEFzFtRGHCCrV",
+							"id": "mA3yDudXdkibgHLMb",
 							"source": {
 								"library": "richardwilkes/gcs_master_library",
 								"path": "Basic Set/Basic Set Traits.adq",
@@ -3937,7 +3940,7 @@
 							"disabled": true
 						},
 						{
-							"id": "mfU8K0wUN9v7GAA1P",
+							"id": "mQkwm010Fk2a_V-U2",
 							"source": {
 								"library": "richardwilkes/gcs_master_library",
 								"path": "Basic Set/Basic Set Traits.adq",
@@ -3950,7 +3953,7 @@
 							"disabled": true
 						},
 						{
-							"id": "mGdMOuja1CR3O4qP6",
+							"id": "mwxqY4T414luOkkIV",
 							"source": {
 								"library": "richardwilkes/gcs_master_library",
 								"path": "Basic Set/Basic Set Traits.adq",
@@ -3963,7 +3966,7 @@
 					]
 				},
 				{
-					"id": "MtuadvbJ12KkDpYAB",
+					"id": "MRqXPuK-tHZGOVO_I",
 					"source": {
 						"library": "richardwilkes/gcs_master_library",
 						"path": "Basic Set/Basic Set Traits.adq",
@@ -3972,7 +3975,7 @@
 					"name": "Intent",
 					"children": [
 						{
-							"id": "mYjiFaM0-t4ppeiYs",
+							"id": "mMuin8BrvxuqiAy3z",
 							"source": {
 								"library": "richardwilkes/gcs_master_library",
 								"path": "Basic Set/Basic Set Traits.adq",
@@ -3984,7 +3987,7 @@
 							"disabled": true
 						},
 						{
-							"id": "mbB7CiSoBlP6tbJzi",
+							"id": "m0SI655ry2qoAuzF_",
 							"source": {
 								"library": "richardwilkes/gcs_master_library",
 								"path": "Basic Set/Basic Set Traits.adq",
@@ -3996,7 +3999,7 @@
 							"disabled": true
 						},
 						{
-							"id": "m61k-kSGm3bueLXkw",
+							"id": "mS89_XnDlOIk8z0SA",
 							"source": {
 								"library": "richardwilkes/gcs_master_library",
 								"path": "Basic Set/Basic Set Traits.adq",
@@ -4633,216 +4636,6 @@
 			}
 		},
 		{
-			"id": "skK1HRgnz3UNRWmVB",
-			"source": {
-				"library": "richardwilkes/gcs_master_library",
-				"path": "Basic Set/Basic Set Skills.skl",
-				"id": "si-upI7A5RgdO0cjC"
-			},
-			"name": "Carousing",
-			"reference": "B183",
-			"tags": [
-				"Criminal",
-				"Social",
-				"Street"
-			],
-			"difficulty": "ht/e",
-			"defaults": [
-				{
-					"type": "ht",
-					"modifier": -4
-				}
-			],
-			"points": 4,
-			"defaulted_from": {
-				"type": "ht",
-				"modifier": -4,
-				"level": 6,
-				"adjusted_level": 6,
-				"points": -6
-			},
-			"calc": {
-				"level": 12,
-				"rsl": "HT+2"
-			}
-		},
-		{
-			"id": "s2URMyR8GOF5jOKYC",
-			"source": {
-				"library": "richardwilkes/gcs_master_library",
-				"path": "Basic Set/Basic Set Skills.skl",
-				"id": "sLoMDn7X8itpfsDPv"
-			},
-			"name": "Criminology",
-			"reference": "B186",
-			"tags": [
-				"Humanities",
-				"Police",
-				"Social Sciences"
-			],
-			"difficulty": "iq/a",
-			"defaults": [
-				{
-					"type": "iq",
-					"modifier": -5
-				},
-				{
-					"type": "skill",
-					"name": {
-						"compare": "is",
-						"qualifier": "Psychology"
-					},
-					"modifier": -4
-				}
-			],
-			"tech_level": "10",
-			"points": 4,
-			"defaulted_from": {
-				"type": "iq",
-				"modifier": -5,
-				"level": 6,
-				"adjusted_level": 6,
-				"points": -6
-			},
-			"calc": {
-				"level": 12,
-				"rsl": "IQ+1"
-			}
-		},
-		{
-			"id": "sESdTd-WnMHHA7toQ",
-			"source": {
-				"library": "richardwilkes/gcs_master_library",
-				"path": "Basic Set/Basic Set Skills.skl",
-				"id": "sKWsnqVrAhUQFZUr5"
-			},
-			"name": "Forensics",
-			"reference": "B196",
-			"tags": [
-				"Police"
-			],
-			"difficulty": "iq/h",
-			"defaults": [
-				{
-					"type": "iq",
-					"modifier": -6
-				},
-				{
-					"type": "skill",
-					"name": {
-						"compare": "is",
-						"qualifier": "Criminology"
-					},
-					"modifier": -4
-				}
-			],
-			"tech_level": "10",
-			"points": 4,
-			"defaulted_from": {
-				"type": "skill",
-				"name": {
-					"compare": "is",
-					"qualifier": "Criminology"
-				},
-				"specialization": {
-					"compare": "is"
-				},
-				"modifier": -4,
-				"level": 8,
-				"adjusted_level": 8,
-				"points": -8
-			},
-			"calc": {
-				"level": 11,
-				"rsl": "IQ+0"
-			}
-		},
-		{
-			"id": "sIKVSnhNuWqJpKOSu",
-			"source": {
-				"library": "richardwilkes/gcs_master_library",
-				"path": "Basic Set/Basic Set Skills.skl",
-				"id": "sfB-d4kTee0C-BZv0"
-			},
-			"name": "Interrogation",
-			"reference": "B202",
-			"tags": [
-				"Military",
-				"Police",
-				"Spy"
-			],
-			"difficulty": "iq/a",
-			"defaults": [
-				{
-					"type": "iq",
-					"modifier": -5
-				},
-				{
-					"type": "skill",
-					"name": {
-						"compare": "is",
-						"qualifier": "Intimidation"
-					},
-					"modifier": -3
-				},
-				{
-					"type": "skill",
-					"name": {
-						"compare": "is",
-						"qualifier": "Psychology"
-					},
-					"modifier": -4
-				}
-			],
-			"points": 4,
-			"defaulted_from": {
-				"type": "iq",
-				"modifier": -5,
-				"level": 6,
-				"adjusted_level": 6,
-				"points": -6
-			},
-			"calc": {
-				"level": 12,
-				"rsl": "IQ+1"
-			}
-		},
-		{
-			"id": "s91JPW6lBobKu72p9",
-			"source": {
-				"library": "richardwilkes/gcs_master_library",
-				"path": "Basic Set/Basic Set Skills.skl",
-				"id": "smTUpMWJGqPeT1KER"
-			},
-			"name": "Streetwise",
-			"reference": "B223",
-			"tags": [
-				"Criminal",
-				"Police",
-				"Social",
-				"Street"
-			],
-			"difficulty": "iq/a",
-			"defaults": [
-				{
-					"type": "iq",
-					"modifier": -5
-				}
-			],
-			"points": 4,
-			"defaulted_from": {
-				"type": "iq",
-				"modifier": -5,
-				"level": 6,
-				"adjusted_level": 6,
-				"points": -6
-			},
-			"calc": {
-				"level": 12,
-				"rsl": "IQ+1"
-			}
-		},
-		{
 			"id": "sRtkX3wt_xeaNBlBU",
 			"source": {
 				"library": "richardwilkes/gcs_master_library",
@@ -4980,140 +4773,6 @@
 			"calc": {
 				"level": 14,
 				"rsl": "DX+2"
-			}
-		},
-		{
-			"id": "s9_MuOc8Q9UJKLcOg",
-			"source": {
-				"library": "richardwilkes/gcs_master_library",
-				"path": "Basic Set/Basic Set Skills.skl",
-				"id": "sSxGnNPMXyZpZKoFZ"
-			},
-			"name": "Leadership",
-			"reference": "B204",
-			"tags": [
-				"Military",
-				"Social"
-			],
-			"difficulty": "iq/a",
-			"defaults": [
-				{
-					"type": "iq",
-					"modifier": -5
-				}
-			],
-			"points": 4,
-			"defaulted_from": {
-				"type": "iq",
-				"modifier": -5,
-				"level": 6,
-				"adjusted_level": 6,
-				"points": -6
-			},
-			"calc": {
-				"level": 12,
-				"rsl": "IQ+1"
-			}
-		},
-		{
-			"id": "sCdTPOHbgFn9VHfhc",
-			"source": {
-				"library": "richardwilkes/gcs_master_library",
-				"path": "Basic Set/Basic Set Skills.skl",
-				"id": "sIegIM7jx4oMnRMm2"
-			},
-			"name": "Detect Lies",
-			"reference": "B187",
-			"tags": [
-				"Police",
-				"Social",
-				"Spy"
-			],
-			"difficulty": "per/h",
-			"defaults": [
-				{
-					"type": "per",
-					"modifier": -6
-				},
-				{
-					"type": "skill",
-					"name": {
-						"compare": "is",
-						"qualifier": "Body Language"
-					},
-					"modifier": -4
-				},
-				{
-					"type": "skill",
-					"name": {
-						"compare": "is",
-						"qualifier": "Psychology"
-					},
-					"modifier": -4
-				}
-			],
-			"points": 2,
-			"defaulted_from": {
-				"type": "per",
-				"modifier": -6,
-				"level": 5,
-				"adjusted_level": 5,
-				"points": -5
-			},
-			"calc": {
-				"level": 10,
-				"rsl": "Per-1"
-			}
-		},
-		{
-			"id": "s2Aqlzhd4X06TMfp9",
-			"source": {
-				"library": "richardwilkes/gcs_master_library",
-				"path": "Basic Set/Basic Set Skills.skl",
-				"id": "sWVqswxT3hi7db0kD"
-			},
-			"name": "Judo",
-			"reference": "B203,MA57",
-			"local_notes": "Allows parrying two different attacks per turn, one with each hand.",
-			"tags": [
-				"Combat",
-				"Melee Combat",
-				"Weapon"
-			],
-			"difficulty": "dx/h",
-			"encumbrance_penalty_multiplier": 1,
-			"weapons": [
-				{
-					"id": "wKjijaeB9oi7vg6dB",
-					"sv": 1,
-					"damage": {
-						"type": "cr",
-						"st": "thr",
-						"base": "-1"
-					},
-					"usage": "Throw",
-					"reach": "C,1",
-					"parry": "0F",
-					"defaults": [
-						{
-							"type": "skill",
-							"name": {
-								"compare": "is",
-								"qualifier": "Judo"
-							}
-						}
-					],
-					"calc": {
-						"level": 11,
-						"damage": "1d-2 cr",
-						"parry": "8F"
-					}
-				}
-			],
-			"points": 2,
-			"calc": {
-				"level": 11,
-				"rsl": "DX-1"
 			}
 		},
 		{
@@ -5257,14 +4916,258 @@
 			}
 		},
 		{
-			"id": "s2SGRDsEdfKC-3rKO",
+			"id": "skK1HRgnz3UNRWmVB",
 			"source": {
 				"library": "richardwilkes/gcs_master_library",
 				"path": "Basic Set/Basic Set Skills.skl",
-				"id": "sU4bjpp9TsvnRavPN"
+				"id": "si-upI7A5RgdO0cjC"
 			},
-			"name": "Karate",
+			"name": "Carousing",
+			"reference": "B183",
+			"tags": [
+				"Criminal",
+				"Social",
+				"Street"
+			],
+			"difficulty": "ht/e",
+			"defaults": [
+				{
+					"type": "ht",
+					"modifier": -4
+				}
+			],
+			"points": 4,
+			"defaulted_from": {
+				"type": "ht",
+				"modifier": -4,
+				"level": 6,
+				"adjusted_level": 6,
+				"points": -6
+			},
+			"calc": {
+				"level": 12,
+				"rsl": "HT+2"
+			}
+		},
+		{
+			"id": "s2URMyR8GOF5jOKYC",
+			"source": {
+				"library": "richardwilkes/gcs_master_library",
+				"path": "Basic Set/Basic Set Skills.skl",
+				"id": "sLoMDn7X8itpfsDPv"
+			},
+			"name": "Criminology",
+			"reference": "B186",
+			"tags": [
+				"Humanities",
+				"Police",
+				"Social Sciences"
+			],
+			"difficulty": "iq/a",
+			"defaults": [
+				{
+					"type": "iq",
+					"modifier": -5
+				},
+				{
+					"type": "skill",
+					"name": {
+						"compare": "is",
+						"qualifier": "Psychology"
+					},
+					"modifier": -4
+				}
+			],
+			"tech_level": "10",
+			"points": 4,
+			"defaulted_from": {
+				"type": "iq",
+				"modifier": -5,
+				"level": 6,
+				"adjusted_level": 6,
+				"points": -6
+			},
+			"calc": {
+				"level": 12,
+				"rsl": "IQ+1"
+			}
+		},
+		{
+			"id": "sIKVSnhNuWqJpKOSu",
+			"source": {
+				"library": "richardwilkes/gcs_master_library",
+				"path": "Basic Set/Basic Set Skills.skl",
+				"id": "sfB-d4kTee0C-BZv0"
+			},
+			"name": "Interrogation",
+			"reference": "B202",
+			"tags": [
+				"Military",
+				"Police",
+				"Spy"
+			],
+			"difficulty": "iq/a",
+			"defaults": [
+				{
+					"type": "iq",
+					"modifier": -5
+				},
+				{
+					"type": "skill",
+					"name": {
+						"compare": "is",
+						"qualifier": "Intimidation"
+					},
+					"modifier": -3
+				},
+				{
+					"type": "skill",
+					"name": {
+						"compare": "is",
+						"qualifier": "Psychology"
+					},
+					"modifier": -4
+				}
+			],
+			"points": 4,
+			"defaulted_from": {
+				"type": "iq",
+				"modifier": -5,
+				"level": 6,
+				"adjusted_level": 6,
+				"points": -6
+			},
+			"calc": {
+				"level": 12,
+				"rsl": "IQ+1"
+			}
+		},
+		{
+			"id": "s91JPW6lBobKu72p9",
+			"source": {
+				"library": "richardwilkes/gcs_master_library",
+				"path": "Basic Set/Basic Set Skills.skl",
+				"id": "smTUpMWJGqPeT1KER"
+			},
+			"name": "Streetwise",
+			"reference": "B223",
+			"tags": [
+				"Criminal",
+				"Police",
+				"Social",
+				"Street"
+			],
+			"difficulty": "iq/a",
+			"defaults": [
+				{
+					"type": "iq",
+					"modifier": -5
+				}
+			],
+			"points": 4,
+			"defaulted_from": {
+				"type": "iq",
+				"modifier": -5,
+				"level": 6,
+				"adjusted_level": 6,
+				"points": -6
+			},
+			"calc": {
+				"level": 12,
+				"rsl": "IQ+1"
+			}
+		},
+		{
+			"id": "s9_MuOc8Q9UJKLcOg",
+			"source": {
+				"library": "richardwilkes/gcs_master_library",
+				"path": "Basic Set/Basic Set Skills.skl",
+				"id": "sSxGnNPMXyZpZKoFZ"
+			},
+			"name": "Leadership",
+			"reference": "B204",
+			"tags": [
+				"Military",
+				"Social"
+			],
+			"difficulty": "iq/a",
+			"defaults": [
+				{
+					"type": "iq",
+					"modifier": -5
+				}
+			],
+			"points": 4,
+			"defaulted_from": {
+				"type": "iq",
+				"modifier": -5,
+				"level": 6,
+				"adjusted_level": 6,
+				"points": -6
+			},
+			"calc": {
+				"level": 12,
+				"rsl": "IQ+1"
+			}
+		},
+		{
+			"id": "sESdTd-WnMHHA7toQ",
+			"source": {
+				"library": "richardwilkes/gcs_master_library",
+				"path": "Basic Set/Basic Set Skills.skl",
+				"id": "sKWsnqVrAhUQFZUr5"
+			},
+			"name": "Forensics",
+			"reference": "B196",
+			"tags": [
+				"Police"
+			],
+			"difficulty": "iq/h",
+			"defaults": [
+				{
+					"type": "iq",
+					"modifier": -6
+				},
+				{
+					"type": "skill",
+					"name": {
+						"compare": "is",
+						"qualifier": "Criminology"
+					},
+					"modifier": -4
+				}
+			],
+			"tech_level": "10",
+			"points": 4,
+			"defaulted_from": {
+				"type": "skill",
+				"name": {
+					"compare": "is",
+					"qualifier": "Criminology"
+				},
+				"specialization": {
+					"compare": "is"
+				},
+				"modifier": -4,
+				"level": 8,
+				"adjusted_level": 8,
+				"points": -8
+			},
+			"calc": {
+				"level": 11,
+				"rsl": "IQ+0"
+			}
+		},
+		{
+			"id": "s2Aqlzhd4X06TMfp9",
+			"source": {
+				"library": "richardwilkes/gcs_master_library",
+				"path": "Basic Set/Basic Set Skills.skl",
+				"id": "sWVqswxT3hi7db0kD"
+			},
+			"name": "Judo",
 			"reference": "B203,MA57",
+			"local_notes": "Allows parrying two different attacks per turn, one with each hand.",
 			"tags": [
 				"Combat",
 				"Melee Combat",
@@ -5272,39 +5175,38 @@
 			],
 			"difficulty": "dx/h",
 			"encumbrance_penalty_multiplier": 1,
-			"features": [
+			"weapons": [
 				{
-					"type": "weapon_bonus",
-					"selection_type": "weapons_with_required_skill",
-					"name": {
-						"compare": "is",
-						"qualifier": "Karate"
+					"id": "wKjijaeB9oi7vg6dB",
+					"sv": 1,
+					"damage": {
+						"type": "cr",
+						"st": "thr",
+						"base": "-1"
 					},
-					"level": {
-						"compare": "at_least"
-					},
-					"amount": 1,
-					"per_die": true
-				},
-				{
-					"type": "weapon_bonus",
-					"selection_type": "weapons_with_required_skill",
-					"name": {
-						"compare": "is",
-						"qualifier": "Karate"
-					},
-					"level": {
-						"compare": "at_least",
-						"qualifier": 1
-					},
-					"amount": 1,
-					"per_die": true
+					"usage": "Throw",
+					"reach": "C,1",
+					"parry": "0F",
+					"defaults": [
+						{
+							"type": "skill",
+							"name": {
+								"compare": "is",
+								"qualifier": "Judo"
+							}
+						}
+					],
+					"calc": {
+						"level": 11,
+						"damage": "1d-2 cr",
+						"parry": "8F"
+					}
 				}
 			],
-			"points": 1,
+			"points": 2,
 			"calc": {
-				"level": 10,
-				"rsl": "DX-2"
+				"level": 11,
+				"rsl": "DX-1"
 			}
 		},
 		{
@@ -5412,6 +5314,256 @@
 			}
 		},
 		{
+			"id": "soJ3CVNqYsIeb2giV",
+			"source": {
+				"library": "richardwilkes/gcs_master_library",
+				"path": "Basic Set/Basic Set Skills.skl",
+				"id": "sW_7zfEtZS5wjZRD-"
+			},
+			"name": "Savoir-Faire",
+			"reference": "B218,MA59",
+			"tags": [
+				"Knowledge",
+				"Police",
+				"Social"
+			],
+			"specialization": "Police",
+			"difficulty": "iq/e",
+			"defaults": [
+				{
+					"type": "iq",
+					"modifier": -4
+				}
+			],
+			"points": 1,
+			"defaulted_from": {
+				"type": "iq",
+				"modifier": -4,
+				"level": 7,
+				"adjusted_level": 7,
+				"points": -7
+			},
+			"calc": {
+				"level": 11,
+				"rsl": "IQ+0"
+			}
+		},
+		{
+			"id": "sCdTPOHbgFn9VHfhc",
+			"source": {
+				"library": "richardwilkes/gcs_master_library",
+				"path": "Basic Set/Basic Set Skills.skl",
+				"id": "sIegIM7jx4oMnRMm2"
+			},
+			"name": "Detect Lies",
+			"reference": "B187",
+			"tags": [
+				"Police",
+				"Social",
+				"Spy"
+			],
+			"difficulty": "per/h",
+			"defaults": [
+				{
+					"type": "per",
+					"modifier": -6
+				},
+				{
+					"type": "skill",
+					"name": {
+						"compare": "is",
+						"qualifier": "Body Language"
+					},
+					"modifier": -4
+				},
+				{
+					"type": "skill",
+					"name": {
+						"compare": "is",
+						"qualifier": "Psychology"
+					},
+					"modifier": -4
+				}
+			],
+			"points": 2,
+			"defaulted_from": {
+				"type": "per",
+				"modifier": -6,
+				"level": 5,
+				"adjusted_level": 5,
+				"points": -5
+			},
+			"calc": {
+				"level": 10,
+				"rsl": "Per-1"
+			}
+		},
+		{
+			"id": "s2SGRDsEdfKC-3rKO",
+			"source": {
+				"library": "richardwilkes/gcs_master_library",
+				"path": "Basic Set/Basic Set Skills.skl",
+				"id": "sU4bjpp9TsvnRavPN"
+			},
+			"name": "Karate",
+			"reference": "B203,MA57",
+			"tags": [
+				"Combat",
+				"Melee Combat",
+				"Weapon"
+			],
+			"difficulty": "dx/h",
+			"encumbrance_penalty_multiplier": 1,
+			"features": [
+				{
+					"type": "weapon_bonus",
+					"selection_type": "weapons_with_required_skill",
+					"name": {
+						"compare": "is",
+						"qualifier": "Karate"
+					},
+					"level": {
+						"compare": "at_least"
+					},
+					"amount": 1,
+					"per_die": true
+				},
+				{
+					"type": "weapon_bonus",
+					"selection_type": "weapons_with_required_skill",
+					"name": {
+						"compare": "is",
+						"qualifier": "Karate"
+					},
+					"level": {
+						"compare": "at_least",
+						"qualifier": 1
+					},
+					"amount": 1,
+					"per_die": true
+				}
+			],
+			"points": 1,
+			"calc": {
+				"level": 10,
+				"rsl": "DX-2"
+			}
+		},
+		{
+			"id": "sg-78q1_FpoojozOp",
+			"source": {
+				"library": "richardwilkes/gcs_master_library",
+				"path": "Basic Set/Basic Set Skills.skl",
+				"id": "serKIisXi15SP50f4"
+			},
+			"name": "Mechanic",
+			"reference": "B207",
+			"tags": [
+				"Maintenance",
+				"Repair"
+			],
+			"specialization": "Motorcycle",
+			"difficulty": "iq/a",
+			"defaults": [
+				{
+					"type": "iq",
+					"modifier": -5
+				},
+				{
+					"type": "skill",
+					"name": {
+						"compare": "is",
+						"qualifier": "Engineer"
+					},
+					"specialization": {
+						"compare": "is",
+						"qualifier": "Motorcycle"
+					},
+					"modifier": -4
+				},
+				{
+					"type": "skill",
+					"name": {
+						"compare": "is",
+						"qualifier": "Machinist"
+					},
+					"modifier": -5
+				},
+				{
+					"type": "skill",
+					"name": {
+						"compare": "is",
+						"qualifier": "Mechanic"
+					},
+					"modifier": -4
+				}
+			],
+			"tech_level": "10",
+			"points": 1,
+			"defaulted_from": {
+				"type": "iq",
+				"modifier": -5,
+				"level": 6,
+				"adjusted_level": 6,
+				"points": -6
+			},
+			"calc": {
+				"level": 10,
+				"rsl": "IQ-1"
+			}
+		},
+		{
+			"id": "sVGsl1SZT9MgnmgZ9",
+			"source": {
+				"library": "richardwilkes/gcs_master_library",
+				"path": "Basic Set/Basic Set Skills.skl",
+				"id": "sqFw3NucoHE6Ki4XP"
+			},
+			"name": "Shadowing",
+			"reference": "B219",
+			"tags": [
+				"Criminal",
+				"Police",
+				"Spy",
+				"Street"
+			],
+			"difficulty": "iq/a",
+			"defaults": [
+				{
+					"type": "iq",
+					"modifier": -5
+				},
+				{
+					"type": "skill",
+					"name": {
+						"compare": "is",
+						"qualifier": "Observation"
+					},
+					"modifier": -5
+				},
+				{
+					"type": "skill",
+					"name": {
+						"compare": "is",
+						"qualifier": "Stealth"
+					},
+					"modifier": -4
+				}
+			],
+			"points": 1,
+			"defaulted_from": {
+				"type": "iq",
+				"modifier": -5,
+				"level": 6,
+				"adjusted_level": 6,
+				"points": -6
+			},
+			"calc": {
+				"level": 10,
+				"rsl": "IQ-1"
+			}
+		},
+		{
 			"id": "s5cAl_hFKdnj8aT5e",
 			"source": {
 				"library": "richardwilkes/gcs_master_library",
@@ -5491,155 +5643,6 @@
 				"level": 9,
 				"rsl": "IQ-2"
 			}
-		},
-		{
-			"id": "sg-78q1_FpoojozOp",
-			"source": {
-				"library": "richardwilkes/gcs_master_library",
-				"path": "Basic Set/Basic Set Skills.skl",
-				"id": "serKIisXi15SP50f4"
-			},
-			"name": "Mechanic",
-			"reference": "B207",
-			"tags": [
-				"Maintenance",
-				"Repair"
-			],
-			"specialization": "Motorcycle",
-			"difficulty": "iq/a",
-			"defaults": [
-				{
-					"type": "iq",
-					"modifier": -5
-				},
-				{
-					"type": "skill",
-					"name": {
-						"compare": "is",
-						"qualifier": "Engineer"
-					},
-					"specialization": {
-						"compare": "is",
-						"qualifier": "Motorcycle"
-					},
-					"modifier": -4
-				},
-				{
-					"type": "skill",
-					"name": {
-						"compare": "is",
-						"qualifier": "Machinist"
-					},
-					"modifier": -5
-				},
-				{
-					"type": "skill",
-					"name": {
-						"compare": "is",
-						"qualifier": "Mechanic"
-					},
-					"modifier": -4
-				}
-			],
-			"tech_level": "10",
-			"points": 1,
-			"defaulted_from": {
-				"type": "iq",
-				"modifier": -5,
-				"level": 6,
-				"adjusted_level": 6,
-				"points": -6
-			},
-			"calc": {
-				"level": 10,
-				"rsl": "IQ-1"
-			}
-		},
-		{
-			"id": "soJ3CVNqYsIeb2giV",
-			"source": {
-				"library": "richardwilkes/gcs_master_library",
-				"path": "Basic Set/Basic Set Skills.skl",
-				"id": "sW_7zfEtZS5wjZRD-"
-			},
-			"name": "Savoir-Faire",
-			"reference": "B218,MA59",
-			"tags": [
-				"Knowledge",
-				"Police",
-				"Social"
-			],
-			"specialization": "Police",
-			"difficulty": "iq/e",
-			"defaults": [
-				{
-					"type": "iq",
-					"modifier": -4
-				}
-			],
-			"points": 1,
-			"defaulted_from": {
-				"type": "iq",
-				"modifier": -4,
-				"level": 7,
-				"adjusted_level": 7,
-				"points": -7
-			},
-			"calc": {
-				"level": 11,
-				"rsl": "IQ+0"
-			}
-		},
-		{
-			"id": "sVGsl1SZT9MgnmgZ9",
-			"source": {
-				"library": "richardwilkes/gcs_master_library",
-				"path": "Basic Set/Basic Set Skills.skl",
-				"id": "sqFw3NucoHE6Ki4XP"
-			},
-			"name": "Shadowing",
-			"reference": "B219",
-			"tags": [
-				"Criminal",
-				"Police",
-				"Spy",
-				"Street"
-			],
-			"difficulty": "iq/a",
-			"defaults": [
-				{
-					"type": "iq",
-					"modifier": -5
-				},
-				{
-					"type": "skill",
-					"name": {
-						"compare": "is",
-						"qualifier": "Observation"
-					},
-					"modifier": -5
-				},
-				{
-					"type": "skill",
-					"name": {
-						"compare": "is",
-						"qualifier": "Stealth"
-					},
-					"modifier": -4
-				}
-			],
-			"points": 1,
-			"defaulted_from": {
-				"type": "iq",
-				"modifier": -5,
-				"level": 6,
-				"adjusted_level": 6,
-				"points": -6
-			},
-			"calc": {
-				"level": 10,
-				"rsl": "IQ-1"
-			}
 		}
 	],
 	"equipment": [
@@ -5671,6 +5674,7 @@
 						"armor_divisor": 3
 					},
 					"strength": "11",
+					"usage_notes": "Armor-Piercing Enhanced Penetrator (APEP)",
 					"accuracy": "2",
 					"range": "235/2,600",
 					"rate_of_fire": "3",
@@ -5781,8 +5785,53 @@
 			}
 		}
 	],
+	"other_equipment": [
+		{
+			"id": "eKHYjsyjAVb5bqerA",
+			"description": "Archer Hella EC-D i360",
+			"local_notes": "grey sedan, 20 year old car",
+			"tech_level": "10",
+			"legality_class": "4",
+			"quantity": 1,
+			"equipped": true,
+			"calc": {
+				"value": 0,
+				"extended_value": 0,
+				"weight": "0 lb",
+				"extended_weight": "0 lb"
+			}
+		},
+		{
+			"id": "eDPF7iMdTqYZ2EfR3",
+			"description": "Brennan Apollo",
+			"local_notes": "faulty off-road motorcycle (requires repair)",
+			"tech_level": "10",
+			"legality_class": "4",
+			"quantity": 1,
+			"equipped": true,
+			"calc": {
+				"value": 0,
+				"extended_value": 0,
+				"weight": "0 lb",
+				"extended_weight": "0 lb"
+			}
+		},
+		{
+			"id": "eLXaculPCaYIL04Qo",
+			"description": "Three-room apartment. Vista del Rey (Heywood)",
+			"legality_class": "4",
+			"quantity": 1,
+			"equipped": true,
+			"calc": {
+				"value": 0,
+				"extended_value": 0,
+				"weight": "0 lb",
+				"extended_weight": "0 lb"
+			}
+		}
+	],
 	"created_date": "2026-12-17T12:00:15+01:00",
-	"modified_date": "2026-12-18T11:55:26+01:00",
+	"modified_date": "2026-12-23T22:58:00+01:00",
 	"calc": {
 		"swing": "1d+1",
 		"thrust": "1d-1",

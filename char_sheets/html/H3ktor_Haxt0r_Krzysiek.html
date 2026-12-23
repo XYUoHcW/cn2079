@@ -1,0 +1,2188 @@
+<!DOCTYPE html>
+<html lang="en">
+
+
+<head>
+	<meta charset="utf-8" />
+	<title>H3ktor Haxt0r</title>
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link href="https://fonts.googleapis.com/css2?family=Roboto:wght&#64;400;500&display=swap" rel="stylesheet">
+	<style>
+		:root {
+			--section-gap: 1px;
+			--header-font-size: 80%;
+			--padding-standard: 0px 4px;
+			--padding-header: 1px 8px;
+			--standard-border: 1px solid rgb(var(--color-header));
+
+			--font-page-primary-fields: 500 var(--font-size-14) 'Roboto', sans-serif;
+			--font-page-secondary-fields: 400 var(--font-size-12) 'Roboto', sans-serif;
+			--font-page-primary-labels: 400 var(--font-size-14) 'Roboto', sans-serif;
+			--font-page-secondary-lables: 400 var(--font-size-12) 'Roboto', sans-serif;
+			--font-page-primary-footer: 500 var(--font-size-12) 'Roboto', sans-serif;
+			--font-page-secondary-footer: 400 var(--font-size-11) 'Roboto', sans-serif;
+
+			--font-size-14: 0.875rem;
+			--font-size-12: 0.75rem;
+			--font-size-11: 0.6375rem;
+
+			--color-background: 238, 238, 238;
+			--color-on-background: 0, 0, 0;
+			--color-content: 255, 255, 255;
+			--color-on-content: 0, 0, 0;
+			--color-banding: 235, 235, 220;
+			--color-on-banding: 0, 0, 0;
+			--color-header: 43, 43, 43;
+			--color-on-header: 255, 255, 255;
+			--color-focused-tab: 224, 212, 175;
+			--color-on-focused-tab: 0, 0, 0;
+			--color-current-tab: 211, 207, 197;
+			--color-on-current-tab: 0, 0, 0;
+			--color-editable: 255, 255, 255;
+			--color-on-editable: 0, 0, 160;
+			--color-editable-border: 192, 192, 192;
+			--color-focused-editable-border: 0, 0, 192;
+			--color-selection: 0, 96, 160;
+			--color-on-selection: 255, 255, 255;
+			--color-inactive-selection: 0, 64, 128;
+			--color-on-inactive-selection: 228, 228, 228;
+			--color-inactive-selection: 0, 64, 128;
+			--color-on-inactive-selection: 0, 0, 0;
+			--color-scroll: 192, 192, 192, 0.5;
+			--color-scroll-rollover: 192, 192, 192;
+			--color-scroll-edge: 128, 128, 128;
+			--color-accent: 0, 102, 102;
+			--color-control: 248, 248, 255;
+			--color-on-control: 0, 0, 0;
+			--color-pressed-control: 0, 96, 160;
+			--color-on-pressed-control: 255, 255, 255;
+			--color-control-edge: 96, 96, 96;
+			--color-divider: 192, 192, 192;
+			--color-icon-button: 96, 96, 96;
+			--color-icon-button-rollover: 0, 0, 0;
+			--color-pressed-icon-button: 0, 96, 160;
+			--color-drop-area: 204, 0, 51;
+			--color-toolip: 252, 252, 196;
+			--color-on-tooltip: 0, 0, 0;
+			--color-search-list: 224, 255, 255;
+			--color-on-search-list: 0, 0, 0;
+			--color-marker: 252, 242, 196;
+			--color-on-marker: 0, 0, 0;
+			--color-error: 192, 64, 64;
+			--color-on-error: 255, 255, 255;
+			--color-warning: 224, 128, 0;
+			--color-on-warning: 255, 255, 255;
+			--color-overloaded: 192, 64, 64;
+			--color-on-overloaded: 255, 255, 255;
+			--color-page: 255, 255, 255;
+			--color-on-page: 0, 0, 0;
+			--color-page-void: 128, 128, 128;
+			--color-hint: 128, 128, 128;
+			--color-link: 0, 255, 127;
+			--color-on-link: 0, 0, 0;
+			--color-pdf-link-highlight: 0, 255, 127;
+			--color-pdf-marker-highlight: 255, 255, 0;
+		}
+
+
+		svg {
+			width: 1em;
+			height: 1em;
+			background-color: transparent;
+		}
+
+		body {
+			background-color: rgb(var(--color-page));
+			color: rgb(var(--color-on-page));
+			width: 8.5in;
+			margin-top: 0.25in;
+			margin-left: 0.25in;
+			margin-bottom: 0.25in;
+			margin-right: 0.25in;
+		}
+
+		#sheet {
+			background-color: rgb(var(--color-page));
+			padding: var(--padding-header);
+
+			display: flex;
+			flex-flow: column nowrap;
+			justify-content: start;
+			gap: var(--section-gap);
+			min-width: 840px;
+		}
+
+		.header {
+			grid-area: header;
+			background-color: rgb(var(--color-header));
+			color: rgb(var(--color-on-header));
+			justify-content: center;
+			text-align: center;
+			padding-bottom: 2px;
+			font: var(--font-page-primary-labels);
+		}
+
+		.header:not(.entry-parent) {
+			padding: var(--padding-header);
+		}
+
+		.fieldblock {
+			display: grid;
+			grid-template-columns: 0fr 1fr;
+			align-items: end;
+			text-align: left;
+			white-space: nowrap;
+			align-self: stretch;
+			background-color: rgb(var(--color-content));
+			color: rgb(var(--color-on-content));
+		}
+
+		.fieldblock3 {
+			display: grid;
+			grid-template-columns: 0fr 0fr 1fr;
+			white-space: nowrap;
+			background-color: rgb(var(--color-content));
+			color: rgb(var(--color-on-content));
+		}
+
+		.fieldblock3>* {
+			padding: var(--padding-standard);
+		}
+
+		.fieldblock5 {
+			display: grid;
+			grid-template-columns: repeat(5, 0fr);
+			white-space: nowrap;
+			background-color: rgb(var(--color-content));
+			color: rgb(var(--color-on-content));
+		}
+
+		.fieldblock5>* {
+			padding: var(--padding-standard);
+		}
+
+		.label {
+			font: var(--font-page-primary-labels);
+			padding: var(--padding-standard);
+		}
+
+		.field {
+			font: var(--font-page-primary-fields);
+			padding: 0;
+			border: none;
+			border-bottom: 1px solid rgb(var(--color-control-edge));
+			border-radius: 0;
+			color: rgb(var(--color-on-editable));
+		}
+
+		.field.noedit {
+			background-color: rgb(var(--color-content));
+			border-bottom: none;
+		}
+
+		#sheet {
+			background-color: rgb(var(--color-page));
+			padding: var(--padding-header);
+			display: flex;
+			flex-flow: column nowrap;
+			justify-content: start;
+			gap: var(--section-gap);
+		}
+
+		#personal {
+			grid-area: personal;
+			display: grid;
+			grid-template: "portrait identity miscellaneous points""portrait description description points";
+			grid-template-rows: 0fr;
+			grid-template-columns: min-content auto auto 0fr;
+			gap: var(--section-gap);
+		}
+
+		#portrait {
+			grid-area: portrait;
+			display: grid;
+			grid-template: "header""portrait";
+			grid-template-rows: 0fr auto;
+			border: var(--standard-border);
+			height: calc(100% - 2px);
+		}
+
+		.portrait {
+			background-image: url(data:image/webp;base64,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);
+			background-position: center;
+			background-repeat: no-repeat;
+			background-size: contain;
+			aspect-ratio: 1 / 1;
+			height: 100%;
+		}
+
+		#identity {
+			grid-area: identity;
+			display: grid;
+			grid-template: "header""block";
+			grid-template-rows: 0fr 1fr;
+			border: var(--standard-border);
+		}
+
+		#identity .label {
+			text-align: right;
+		}
+
+		#miscellaneous {
+			grid-area: miscellaneous;
+			display: grid;
+			grid-template: "header""block";
+			grid-template-rows: 0fr 1fr;
+			border: var(--standard-border);
+		}
+
+		#miscellaneous .label {
+			text-align: right;
+		}
+
+		#description {
+			grid-area: description;
+			display: grid;
+			grid-template: "header header header""block block block";
+			grid-template-columns: 1fr 1fr 1fr;
+			border: var(--standard-border);
+		}
+
+		#description .label {
+			text-align: right;
+		}
+
+		#points {
+			grid-area: points;
+			display: grid;
+			grid-template: "header""block";
+			grid-template-rows: 0fr 1fr;
+			border: var(--standard-border);
+		}
+
+		#points .field {
+			text-align: right;
+			padding: var(--padding-standard);
+		}
+
+		#points .fieldblock .field:nth-child(4n-1),
+		#points .fieldblock .label:nth-child(4n) {
+			background-color: rgb(var(--color-banding));
+		}
+
+		#stats {
+			grid-area: stats;
+			display: grid;
+			grid-template: "attributes hit-locations encumbrance-lifting";
+			gap: var(--section-gap);
+		}
+
+		#attributes {
+			grid-area: attributes;
+			display: grid;
+			grid-template: "primary-attributes secondary-attributes""basic-damage secondary-attributes""pool-attributes pool-attributes";
+			grid-template-columns: 1fr 1fr;
+			gap: var(--section-gap);
+		}
+
+		#primary-attributes {
+			grid-area: primary-attributes;
+		}
+
+		#secondary-attributes {
+			grid-area: secondary-attributes;
+		}
+
+		#pool-attributes {
+			grid-area: pool-attributes;
+		}
+
+		#basic-damage {
+			grid-area: basic-damage;
+		}
+
+		#basic-damage .fieldblock3 .points {
+			color: transparent;
+		}
+
+		#basic-damage .fieldblock3 .label:nth-child(6n),
+		#basic-damage .fieldblock3 .field:nth-child(6n-1),
+		#basic-damage .fieldblock3 .points:nth-child(6n-2) {
+			background-color: rgb(var(--color-banding));
+		}
+
+		#attributes .points {
+			font: var(--font-page-secondary-fields);
+			color: rgba(var(--color-on-editable), 0.6);
+		}
+
+		#attributes .label {
+			font: var(--font-page-primary-labels);
+			color: rgb(var(--color-on-content));
+		}
+
+		#attributes .field {
+			text-align: right;
+		}
+
+		#hit-locations {
+			grid-area: hit-locations;
+			display: grid;
+			grid-template: "title title title title title""entry-parent roll location penalty dr";
+			grid-template-columns: min-content min-content 1fr min-content min-content;
+			grid-template-rows: 0fr;
+			white-space: nowrap;
+		}
+
+		#hit-locations .header {
+			grid-area: auto;
+		}
+
+		#hit-locations .header.body-plan {
+			grid-area: title;
+		}
+
+		#hit-locations .header.location {
+			grid-column: span 2;
+		}
+
+		#hit-locations .penalty:not(.header),
+		#hit-locations .dr:not(.header) {
+			color: rgba(var(--color-on-editable), 0.6);
+			font: var(--font-page-primary-fields);
+		}
+
+		#hit-locations .penalty:not(.header) {
+			text-align: right;
+		}
+
+		#hit-locations .roll:not(.header),
+		#hit-locations .location:not(.header) {
+			color: rgb(var(--color-on-content));
+			font: var(--font-page-primary-labels);
+		}
+
+		#hit-locations .dr {
+			text-align: center;
+		}
+
+		#hit-locations .roll,
+		#hit-locations .penalty {
+			border-right: 1px solid rgb(var(--color-header));
+		}
+
+		#hit-locations :not(.header):not(.entry-parent) {
+			padding: var(--padding-standard);
+		}
+
+		#hit-locations .entry-parent:nth-child(10n+1):not(.header),
+		#hit-locations .roll:nth-child(10n+2):not(.header),
+		#hit-locations .location:nth-child(10n+3):not(.header),
+		#hit-locations .penalty:nth-child(10n+4):not(.header),
+		#hit-locations .dr:nth-child(10n+5):not(.header) {
+			background-color: rgb(var(--color-banding));
+		}
+
+		#encumbrance-lifting {
+			grid-area: encumbrance-lifting;
+			display: grid;
+			grid-template: "encumbrance""lifting";
+			gap: var(--section-gap);
+		}
+
+		#encumbrance {
+			grid-area: encumbrance;
+			display: grid;
+			grid-template: "title title title title title title""header1 header1 header1 header2 header3 header4""encumbrance-marker level-number level max-load move dodge";
+			grid-template-columns: min-content min-content 1fr min-content min-content min-content;
+			grid-template-rows: 0fr 0fr;
+			align-content: baseline;
+			white-space: nowrap;
+			font: var(--font-page-primary-fields);
+			background-color: rgb(var(--color-content));
+			color: rgba(var(--color-on-editable), 0.6);
+			text-align: right;
+		}
+
+		#encumbrance .encumbrance-marker {
+			color: rgb(var(--color-on-content));
+		}
+
+		#encumbrance .encumbrance-marker path {
+			display: none;
+		}
+
+		#encumbrance .encumbrance-marker.current path.current {
+			display: inline;
+		}
+
+		#encumbrance .level:not(.header) {
+			color: rgb(var(--color-on-content));
+			font: var(--font-page-primary-labels);
+			text-align: left;
+		}
+
+		#encumbrance .current {
+			background-color: rgb(var(--color-marker)) !important;
+		}
+
+		#encumbrance .current.level {
+			color: rgb(var(--color-on-marker)) !important;
+		}
+
+		#encumbrance .header {
+			grid-area: auto;
+			text-align: center;
+		}
+
+		#encumbrance .title {
+			grid-area: title;
+		}
+
+		#encumbrance .level.header {
+			grid-column: 1/span 3;
+		}
+
+		#encumbrance .level,
+		#encumbrance .max-load,
+		#encumbrance .move {
+			border-right: 1px solid rgb(var(--color-header));
+		}
+
+		#encumbrance> :not(.header) {
+			padding: var(--padding-standard);
+		}
+
+		#encumbrance .encumbrance-marker:nth-child(12n):not(.header),
+		#encumbrance .level-number:nth-child(12n+1):not(.header),
+		#encumbrance .level:nth-child(12n+2):not(.header),
+		#encumbrance .max-load:nth-child(12n+3):not(.header),
+		#encumbrance .move:nth-child(12n+4):not(.header),
+		#encumbrance .dodge:nth-child(12n+5):not(.header) {
+			background-color: rgb(var(--color-banding));
+		}
+
+
+		#lifting {
+			grid-area: lifting;
+			display: grid;
+			grid-template: "header header""lift label";
+			grid-template-rows: 0fr;
+		}
+
+		#lifting .lift {
+			font: var(--font-page-primary-fields);
+			color: rgba(var(--color-on-editable), 0.6);
+			text-align: right;
+		}
+
+		#lifting .label {
+			font: var(--font-page-primary-labels);
+			color: rgb(var(--color-on-content));
+		}
+
+		#lifting .lift:nth-child(4n),
+		#lifting .label:nth-child(4n+1) {
+			background-color: rgb(var(--color-banding));
+		}
+
+		#embeds {
+			display: grid;
+			grid-auto-columns: 1fr 1fr;
+			gap: var(--section-gap);
+			grid-template: "reactions conditional_modifiers"
+"melee melee"
+"ranged ranged"
+"traits skills"
+"spells spells"
+"equipment equipment"
+"other_equipment other_equipment"
+"notes notes"
+;
+		}
+
+		#melee {
+			grid-area: melee;
+			grid-template-columns: min-content 1fr repeat(7, auto);
+		}
+
+		#melee .entry-parent:nth-child(18n+1):not(.header),
+		#melee .desc:nth-child(18n+2):not(.header),
+		#melee .usage:nth-child(18n+3):not(.header),
+		#melee .level:nth-child(18n+4):not(.header),
+		#melee .parry:nth-child(18n+5):not(.header),
+		#melee .block:nth-child(18n+6):not(.header),
+		#melee .damage:nth-child(18n+7):not(.header),
+		#melee .reach:nth-child(18n+8):not(.header),
+		#melee .st:nth-child(18n+9):not(.header) {
+			background-color: rgb(var(--color-banding));
+			color: rgb(var(--color-on-banding));
+		}
+
+		#melee .desc:not(.header),
+		#melee .usage:not(.header),
+		#melee .level:not(.header),
+		#melee .parry:not(.header),
+		#melee .block:not(.header),
+		#melee .damage:not(.header),
+		#melee .reach:not(.header) {
+			border-bottom: 1px solid rgb(var(--color-header));
+			border-right: 1px solid rgb(var(--color-header));
+		}
+
+		#melee .st:not(.header) {
+			border-bottom: 1px solid rgb(var(--color-header));
+		}
+
+		#melee :nth-last-child(-n+9) {
+			border-bottom: none !important;
+		}
+
+		#ranged {
+			grid-area: ranged;
+			grid-template-columns: min-content 1fr repeat(10, auto);
+		}
+
+		#ranged .entry-parent:nth-child(24n+1):not(.header),
+		#ranged .desc:nth-child(24n+2):not(.header),
+		#ranged .usage:nth-child(24n+3):not(.header),
+		#ranged .level:nth-child(24n+4):not(.header),
+		#ranged .acc:nth-child(24n+5):not(.header),
+		#ranged .range:nth-child(24n+6):not(.header),
+		#ranged .damage:nth-child(24n+7):not(.header),
+		#ranged .rof:nth-child(24n+8):not(.header),
+		#ranged .shots:nth-child(24n+9):not(.header),
+		#ranged .bulk:nth-child(24n+10):not(.header),
+		#ranged .recoil:nth-child(24n+11):not(.header),
+		#ranged .st:nth-child(24n+12):not(.header) {
+			background-color: rgb(var(--color-banding));
+			color: rgb(var(--color-on-banding));
+		}
+
+		#ranged .desc:not(.header),
+		#ranged .usage:not(.header),
+		#ranged .level:not(.header),
+		#ranged .acc:not(.header),
+		#ranged .range:not(.header),
+		#ranged .damage:not(.header),
+		#ranged .rof:not(.header),
+		#ranged .shots:not(.header),
+		#ranged .bulk:not(.header),
+		#ranged .recoil:not(.header) {
+			border-bottom: 1px solid rgb(var(--color-header));
+			border-right: 1px solid rgb(var(--color-header));
+		}
+
+		#ranged .st:not(.header) {
+			border-bottom: 1px solid rgb(var(--color-header));
+		}
+
+		#ranged :nth-last-child(-n+12) {
+			border-bottom: none !important;
+		}
+
+		#reactions {
+			grid-area: reactions;
+			grid-template-columns: min-content min-content auto;
+		}
+
+		#reactions .entry-parent:nth-child(6n+1):not(.header),
+		#reactions .modifier:nth-child(6n+2):not(.header),
+		#reactions .situation:nth-child(6n+3):not(.header) {
+			background-color: rgb(var(--color-banding));
+			color: rgb(var(--color-on-banding));
+		}
+
+		#reactions .modifier:not(.header) {
+			border-bottom: 1px solid rgb(var(--color-header));
+			border-right: 1px solid rgb(var(--color-header));
+		}
+
+		#reactions .situation:not(.header) {
+			border-bottom: 1px solid rgb(var(--color-header));
+		}
+
+		#reactions :nth-last-child(-n+3) {
+			border-bottom: none !important;
+		}
+
+		#conditional-modifiers {
+			grid-area: conditional_modifiers;
+			grid-template-columns: min-content min-content auto;
+		}
+
+		#conditional-modifiers .entry-parent:nth-child(6n+1):not(.header),
+		#conditional-modifiers .modifier:nth-child(6n+2):not(.header),
+		#conditional-modifiers .situation:nth-child(6n+3):not(.header) {
+			background-color: rgb(var(--color-banding));
+			color: rgb(var(--color-on-banding));
+		}
+
+		#conditional-modifiers .modifier:not(.header) {
+			border-bottom: 1px solid rgb(var(--color-header));
+			border-right: 1px solid rgb(var(--color-header));
+		}
+
+		#conditional-modifiers .situation:not(.header) {
+			border-bottom: 1px solid rgb(var(--color-header));
+		}
+
+		#conditional-modifiers :nth-last-child(-n+3) {
+			border-bottom: none !important;
+		}
+
+		#traits {
+			grid-area: traits;
+			grid-template-columns: min-content 1fr repeat(2, auto);
+		}
+
+		#embeds>div>.header {
+			grid-area: auto;
+		}
+
+		#traits .entry-parent:nth-child(8n+1):not(.header),
+		#traits .desc:nth-child(8n+2):not(.header),
+		#traits .points:nth-child(8n+3):not(.header),
+		#traits .reference:nth-child(8n+4):not(.header) {
+			background-color: rgb(var(--color-banding));
+			color: rgb(var(--color-on-banding));
+		}
+
+		#traits .desc:not(.header),
+		#traits .points:not(.header) {
+			border-bottom: 1px solid rgb(var(--color-header));
+			border-right: 1px solid rgb(var(--color-header));
+		}
+
+		#traits .reference:not(.header) {
+			border-bottom: 1px solid rgb(var(--color-header));
+		}
+
+
+		#traits :nth-last-child(-n+4) {
+			border-bottom: none !important;
+		}
+
+		#skills {
+			grid-area: skills;
+			grid-template-columns: min-content 1fr repeat(4, auto);
+		}
+
+		#skills .header {
+			grid-area: auto;
+		}
+
+		#skills .entry-parent:nth-child(12n+1):not(.header),
+		#skills .desc:nth-child(12n+2):not(.header),
+		#skills .level:nth-child(12n+3):not(.header),
+		#skills .rsl:nth-child(12n+4):not(.header),
+		#skills .points:nth-child(12n+5):not(.header),
+		#skills .reference:nth-child(12n+6):not(.header) {
+			background-color: rgb(var(--color-banding));
+			color: rgb(var(--color-on-banding));
+		}
+
+		#skills .desc:not(.header),
+		#skills .level:not(.header),
+		#skills .rsl:not(.header),
+		#skills .points:not(.header) {
+			border-bottom: 1px solid rgb(var(--color-header));
+			border-right: 1px solid rgb(var(--color-header));
+		}
+
+		#skills .reference:not(.header) {
+			border-bottom: 1px solid rgb(var(--color-header));
+		}
+
+		#skills :nth-last-child(-n+6) {
+			border-bottom: none !important;
+		}
+
+		#spells {
+			grid-area: spells;
+			grid-template-columns: min-content 1fr repeat(5, auto);
+		}
+
+		#spells .header {
+			grid-area: auto;
+		}
+
+		#spells span[class=""] {
+			display: none;
+		}
+
+		#spells .entry-parent:nth-child(14n+1):not(.header),
+		#spells .desc:nth-child(14n+2):not(.header),
+		#spells .college:nth-child(14n+3):not(.header),
+		#spells .level:nth-child(14n+4):not(.header),
+		#spells .rsl:nth-child(14n+5):not(.header),
+		#spells .points:nth-child(14n+6):not(.header),
+		#spells .reference:nth-child(14n+7):not(.header) {
+			background-color: rgb(var(--color-banding));
+			color: rgb(var(--color-on-banding));
+		}
+
+		#spells .desc:not(.header),
+		#spells .college:not(.header),
+		#spells .level:not(.header),
+		#spells .rsl:not(.header),
+		#spells .points:not(.header) {
+			border-bottom: 1px solid rgb(var(--color-header));
+			border-right: 1px solid rgb(var(--color-header));
+		}
+
+
+		#spells .reference:not(.header) {
+			border-bottom: 1px solid rgb(var(--color-header));
+		}
+
+
+		#spells :nth-last-child(-n+7) {
+			border-bottom: none !important;
+		}
+
+		#equipment {
+			grid-area: equipment;
+			grid-template-columns: min-content auto auto 1fr repeat(8, auto);
+		}
+
+		#equipment .header {
+			grid-area: auto;
+		}
+
+		#embeds #equipment>div>.equipped:not(.header) {
+			padding: var(--padding-header);
+		}
+
+		#equipment .entry-parent:nth-child(24n+1):not(.header),
+		#equipment .equipped:nth-child(24n+2):not(.header),
+		#equipment .quantity:nth-child(24n+3):not(.header),
+		#equipment .desc:nth-child(24n+4):not(.header),
+		#equipment .uses:nth-child(24n+5):not(.header),
+		#equipment .tech-level:nth-child(24n+6):not(.header),
+		#equipment .legality-class:nth-child(24n+7):not(.header),
+		#equipment .value:nth-child(24n+8):not(.header),
+		#equipment .weight:nth-child(24n+9):not(.header),
+		#equipment .extended-value:nth-child(24n+10):not(.header),
+		#equipment .extended-weight:nth-child(24n+11):not(.header),
+		#equipment .reference:nth-child(24n+12):not(.header) {
+			background-color: rgb(var(--color-banding));
+			color: rgb(var(--color-on-banding));
+		}
+
+		#equipment .equipped:not(.header),
+		#equipment .quantity:not(.header),
+		#equipment .desc:not(.header),
+		#equipment .uses:not(.header),
+		#equipment .tech-level:not(.header),
+		#equipment .legality-class:not(.header),
+		#equipment .weight:not(.header),
+		#equipment .value:not(.header),
+		#equipment .extended-weight:not(.header),
+		#equipment .extended-value:not(.header) {
+			border-bottom: 1px solid rgb(var(--color-header));
+			border-right: 1px solid rgb(var(--color-header));
+		}
+
+		#equipment .reference:not(.header) {
+			border-bottom: 1px solid rgb(var(--color-header));
+		}
+
+		#equipment :nth-last-child(-n+11) {
+			border-bottom: none !important;
+		}
+
+		#equipment .equipped {
+			padding: var(--padding-header);
+		}
+
+		#other-equipment {
+			grid-area: other_equipment;
+			grid-template-columns: min-content auto 1fr repeat(8, auto);
+		}
+
+		#other-equipment .header {
+			grid-area: auto;
+		}
+
+		#other-equipment .entry-parent:nth-child(22n+1):not(.header),
+		#other-equipment .quantity:nth-child(22n+2):not(.header),
+		#other-equipment .desc:nth-child(22n+3):not(.header),
+		#other-equipment .uses:nth-child(22n+4):not(.header),
+		#other-equipment .tech-level:nth-child(22n+5):not(.header),
+		#other-equipment .legality-class:nth-child(22n+6):not(.header),
+		#other-equipment .value:nth-child(22n+7):not(.header),
+		#other-equipment .weight:nth-child(22n+8):not(.header),
+		#other-equipment .extended-value:nth-child(22n+9):not(.header),
+		#other-equipment .extended-weight:nth-child(22n+10):not(.header),
+		#other-equipment .reference:nth-child(22n+11):not(.header) {
+			background-color: rgb(var(--color-banding));
+			color: rgb(var(--color-on-banding));
+		}
+
+		#other-equipment .quantity:not(.header),
+		#other-equipment .desc:not(.header),
+		#other-equipment .uses:not(.header),
+		#other-equipment .tech-level:not(.header),
+		#other-equipment .legality-class:not(.header),
+		#other-equipment .weight:not(.header),
+		#other-equipment .value:not(.header),
+		#other-equipment .extended-weight:not(.header),
+		#other-equipment .extended-value:not(.header) {
+			border-bottom: 1px solid rgb(var(--color-header));
+			border-right: 1px solid rgb(var(--color-header));
+		}
+
+		#other-equipment .reference:not(.header) {
+			border-bottom: 1px solid rgb(var(--color-header));
+		}
+
+		#other-equipment :nth-last-child(-n+10) {
+			border-bottom: none !important;
+		}
+
+		#notes {
+			grid-area: notes;
+			grid-template-columns: min-content 1fr auto;
+		}
+
+		#notes .header {
+			grid-area: auto;
+		}
+
+		#notes .entry-parent:nth-child(8n+1):not(.header),
+		#notes .desc:nth-child(8n+2):not(.header),
+		#notes .reference:nth-child(8n+3):not(.header) {
+			background-color: rgb(var(--color-banding));
+			color: rgb(var(--color-on-banding));
+		}
+
+		#notes .desc:not(.header),
+		#notes .reference:not(.header) {
+			border-bottom: 1px solid rgb(var(--color-header));
+		}
+
+		#notes .desc:not(.header) {
+			border-right: 1px solid rgb(var(--color-header));
+		}
+
+		#notes :nth-last-child(-n+3) {
+			border-bottom: none !important;
+		}
+
+		#embeds>div {
+			display: grid;
+			grid-template-rows: repeat(1000, auto) 1fr;
+		}
+
+		#embeds>div>.desc .item-notes {
+			grid-area: notes;
+		}
+
+		#embeds>div> :not(.header):not(.entry-parent).quantity {
+			min-width: 1em;
+		}
+
+		#embeds>div> :not(.header):not(.entry-parent).drop-over {
+			border-top: 2px dashed rgb(var(--color-drop-area));
+		}
+
+		#embeds .desc.header {
+			white-space: nowrap;
+		}
+
+		#embeds .equipped,
+		#embeds .header.reference,
+		#embeds .header.weight,
+		#embeds .header.value,
+		#embeds .header.extended-weight,
+		#embeds .header.extended-value {
+			display: grid;
+			align-items: center;
+			grid-auto-flow: column;
+			gap: 1px;
+		}
+
+		#embeds .points:not(.header),
+		#embeds .level:not(.header),
+		#embeds .quantity:not(.header),
+		#embeds .uses:not(.header),
+		#embeds .tech-level:not(.header),
+		#embeds .legality-class:not(.header),
+		#embeds .weight:not(.header),
+		#embeds .value:not(.header),
+		#embeds .extended-weight:not(.header),
+		#embeds .extended-value:not(.header) {
+			text-align: right;
+		}
+
+		#embeds>div>.header:not(.entry-parent) {
+			padding: var(--padding-header);
+		}
+
+		#embeds>div> :not(.header):not(svg) {
+			background-color: rgb(var(--color-content));
+			color: rgb(var(--color-on-content));
+			font: var(--font-page-primary-fields);
+		}
+
+		#embeds>div> :not(.header):not(.entry-parent):not(.equipped) {
+			padding: var(--padding-standard);
+		}
+
+		#embeds .item-notes {
+			font: var(--font-page-secondary-fields);
+			background-color: transparent;
+		}
+
+		div {
+			background-color: rgb(var(--color-content));
+		}
+
+		#sheet>div {
+			background-color: rgb(var(--color-page));
+		}
+
+		#personal>div:not(#attributes),
+		#attributes>div,
+		#stats>div:not(#attributes),
+		#attributes>div,
+		#embeds>div:not(#attributes),
+		#attributes>div {
+			border: var(--standard-border);
+		}
+
+		#footer {
+			font: var(--font-page-secondary-footer);
+			background-color: rgb(var(--color-page));
+			color: rgb(var(--color-on-page));
+			text-align: left;
+			display: grid;
+			grid-template-columns: repeat(3, 1fr);
+		}
+
+		#footer div {
+			background-color: inherit;
+		}
+
+		#footer .center {
+			text-align: center;
+		}
+
+		#footer .center a {
+			color: inherit;
+			text-decoration: inherit;
+		}
+
+		#footer .primary {
+			font: var(--font-page-primary-footer);
+		}
+
+		#footer .right {
+			text-align: right;
+		}
+	</style>
+</head>
+
+<body>
+<div id="sheet">
+	<div id="personal">
+		<div id="portrait">
+			<div class="header">Portrait</div>
+			<div class="portrait"></div>
+		</div>
+		<div id="identity">
+			<div class="header">Identity</div>
+			<div class="fieldblock">
+				<div class="label">Name</div>
+				<div class="field">H3ktor Haxt0r</div>
+				<div class="label">Title</div>
+				<div class="field">Jailbreaker</div>
+				<div class="label">Organization</div>
+				<div class="field">Valentinos (associate, non-member)</div>
+			</div>
+		</div>
+		<div id="miscellaneous">
+			<div class="header">Miscellaneous</div>
+			<div class="fieldblock">
+				<div class="label">Created</div>
+				<div class="field">Dec 22, 2026, 11:53 AM</div>
+				<div class="label">Modified</div>
+				<div class="field">Dec 23, 2026, 10:29 PM</div>
+				<div class="label">Player</div>
+				<div class="field">wizardlvl80</div>
+			</div>
+		</div>
+		<div id="description">
+			<div class="header">Description</div>
+			<div class="fieldblock">
+				<div class="label">Gender</div>
+				<div class="field">Male</div>
+				<div class="label">Age</div>
+				<div class="field">17</div>
+				<div class="label">Birthday</div>
+				<div class="field">July 8</div>
+				<div class="label">Religion</div>
+				<div class="field"></div>
+			</div>
+			<div class="fieldblock">
+				<div class="label">Height</div>
+				<div class="field">5&#39;11&#34;</div>
+				<div class="label">Weight</div>
+				<div class="field">154 lb</div>
+				<div class="label">Size</div>
+				<div class="field">0</div>
+				<div class="label">TL</div>
+				<div class="field">10</div>
+			</div>
+			<div class="fieldblock">
+				<div class="label">Hair</div>
+				<div class="field">Black</div>
+				<div class="label">Eyes</div>
+				<div class="field">Brown</div>
+				<div class="label">Skin</div>
+				<div class="field">Light Brown</div>
+				<div class="label">Hand</div>
+				<div class="field">Left</div>
+			</div>
+		</div>
+		<div id="points">
+			<div class="header">196 Points</div>
+			<div class="fieldblock">
+				<div class="field noedit">0</div>
+				<div class="label">Unspent</div>
+				<div class="field noedit">0</div>
+				<div class="label">Race</div>
+				<div class="field noedit">80</div>
+				<div class="label">Attributes</div>
+				<div class="field noedit">80</div>
+				<div class="label">Advantages</div>
+				<div class="field noedit">-15</div>
+				<div class="label">Disadvantages</div>
+				<div class="field noedit">-1</div>
+				<div class="label">Quirks</div>
+				<div class="field noedit">42</div>
+				<div class="label">Skills</div>
+				<div class="field noedit">10</div>
+				<div class="label">Spells</div>
+			</div>
+		</div>
+	</div>
+	<div id="stats">
+		<div id="attributes">
+			<div id="primary-attributes">
+				<div class="header">Primary Attributes</div>
+				<div class="fieldblock3">
+					
+					<div class="points">[0]</div>
+					<div class="field">10</div>
+					<div class="label">Strength (ST)</div>
+					
+					<div class="points">[20]</div>
+					<div class="field">11</div>
+					<div class="label">Dexterity (DX)</div>
+					
+					<div class="points">[60]</div>
+					<div class="field">13</div>
+					<div class="label">Intelligence (IQ)</div>
+					
+					<div class="points">[0]</div>
+					<div class="field">10</div>
+					<div class="label">Health (HT)</div>
+					
+				</div>
+			</div>
+			<div id="basic-damage">
+				<div class="header">Basic Damage</div>
+				<div class="fieldblock3">
+					<div class="points">[20]</div>
+					<div class="field noedit">1d-2</div>
+					<div class="label">Basic Thrust</div>
+					<div class="points">[20]</div>
+					<div class="field noedit">1d</div>
+					<div class="label">Basic Swing</div>
+				</div>
+			</div>
+			<div id="secondary-attributes">
+				<div class="header">Secondary Attributes</div>
+				<div class="fieldblock3">
+					
+					<div class="points">[0]</div>
+					<div class="field">13</div>
+					<div class="label">Will</div>
+					
+					<div class="points">[0]</div>
+					<div class="field">13</div>
+					<div class="label">Fright Check</div>
+					
+					<div class="points">[0]</div>
+					<div class="field">13</div>
+					<div class="label">Perception (Per)</div>
+					
+					<div class="points">[0]</div>
+					<div class="field">13</div>
+					<div class="label">Vision</div>
+					
+					<div class="points">[0]</div>
+					<div class="field">13</div>
+					<div class="label">Hearing</div>
+					
+					<div class="points">[0]</div>
+					<div class="field">13</div>
+					<div class="label">Taste &amp; Smell</div>
+					
+					<div class="points">[0]</div>
+					<div class="field">13</div>
+					<div class="label">Touch</div>
+					
+					<div class="points">[0]</div>
+					<div class="field">5.25</div>
+					<div class="label">Basic Speed</div>
+					
+					<div class="points">[0]</div>
+					<div class="field">5</div>
+					<div class="label">Basic Move</div>
+					
+				</div>
+			</div>
+			<div id="pool-attributes">
+				<div class="header">Point Pools</div>
+				<div class="fieldblock5">
+					
+					<div class="points">[0]</div>
+					<div class="field">10</div>
+					<div class="label">of</div>
+					<div class="field">10</div>
+					<div class="label">Fatigue Points (FP)</div>
+					
+					<div class="points">[0]</div>
+					<div class="field">10</div>
+					<div class="label">of</div>
+					<div class="field">10</div>
+					<div class="label">Hit Points (HP)</div>
+					
+				</div>
+			</div>
+		</div>
+		<div id="hit-locations">
+			<div class="header body-plan">Humanoid</div>
+			<div class="header entry-parent" readonly></div>
+			<div class="header roll">Roll</div>
+			<div class="header location">Location</div>
+			<div class="header dr">DR</div>
+			
+			<div class="entry-parent" readonly></div>
+			<div class="roll" style="padding-left: calc(0 * 10px + 4px)">-</div>
+			<div class="location" style="padding-left: calc(0 * 10px + 4px)">Eyes</div>
+			<div class="penalty">-9</div>
+			<div class="dr">0</div>
+			
+			<div class="entry-parent" readonly></div>
+			<div class="roll" style="padding-left: calc(0 * 10px + 4px)">3-4</div>
+			<div class="location" style="padding-left: calc(0 * 10px + 4px)">Skull</div>
+			<div class="penalty">-7</div>
+			<div class="dr">8</div>
+			
+			<div class="entry-parent" readonly></div>
+			<div class="roll" style="padding-left: calc(0 * 10px + 4px)">5</div>
+			<div class="location" style="padding-left: calc(0 * 10px + 4px)">Face</div>
+			<div class="penalty">-5</div>
+			<div class="dr">0</div>
+			
+			<div class="entry-parent" readonly></div>
+			<div class="roll" style="padding-left: calc(0 * 10px + 4px)">6-7</div>
+			<div class="location" style="padding-left: calc(0 * 10px + 4px)">Right Leg</div>
+			<div class="penalty">-2</div>
+			<div class="dr">6</div>
+			
+			<div class="entry-parent" readonly></div>
+			<div class="roll" style="padding-left: calc(0 * 10px + 4px)">8</div>
+			<div class="location" style="padding-left: calc(0 * 10px + 4px)">Right Arm</div>
+			<div class="penalty">-2</div>
+			<div class="dr">6</div>
+			
+			<div class="entry-parent" readonly></div>
+			<div class="roll" style="padding-left: calc(0 * 10px + 4px)">9-10</div>
+			<div class="location" style="padding-left: calc(0 * 10px + 4px)">Torso</div>
+			<div class="penalty">0</div>
+			<div class="dr">6</div>
+			
+			<div class="entry-parent" readonly></div>
+			<div class="roll" style="padding-left: calc(0 * 10px + 4px)">11</div>
+			<div class="location" style="padding-left: calc(0 * 10px + 4px)">Groin</div>
+			<div class="penalty">-3</div>
+			<div class="dr">6</div>
+			
+			<div class="entry-parent" readonly></div>
+			<div class="roll" style="padding-left: calc(0 * 10px + 4px)">12</div>
+			<div class="location" style="padding-left: calc(0 * 10px + 4px)">Left Arm</div>
+			<div class="penalty">-2</div>
+			<div class="dr">6</div>
+			
+			<div class="entry-parent" readonly></div>
+			<div class="roll" style="padding-left: calc(0 * 10px + 4px)">13-14</div>
+			<div class="location" style="padding-left: calc(0 * 10px + 4px)">Left Leg</div>
+			<div class="penalty">-2</div>
+			<div class="dr">6</div>
+			
+			<div class="entry-parent" readonly></div>
+			<div class="roll" style="padding-left: calc(0 * 10px + 4px)">15</div>
+			<div class="location" style="padding-left: calc(0 * 10px + 4px)">Hand</div>
+			<div class="penalty">-4</div>
+			<div class="dr">6</div>
+			
+			<div class="entry-parent" readonly></div>
+			<div class="roll" style="padding-left: calc(0 * 10px + 4px)">16</div>
+			<div class="location" style="padding-left: calc(0 * 10px + 4px)">Foot</div>
+			<div class="penalty">-4</div>
+			<div class="dr">6</div>
+			
+			<div class="entry-parent" readonly></div>
+			<div class="roll" style="padding-left: calc(0 * 10px + 4px)">17-18</div>
+			<div class="location" style="padding-left: calc(0 * 10px + 4px)">Neck</div>
+			<div class="penalty">-5</div>
+			<div class="dr">6</div>
+			
+			<div class="entry-parent" readonly></div>
+			<div class="roll" style="padding-left: calc(0 * 10px + 4px)">-</div>
+			<div class="location" style="padding-left: calc(0 * 10px + 4px)">Vitals</div>
+			<div class="penalty">-3</div>
+			<div class="dr">6</div>
+			
+		</div>
+		<div id="encumbrance-lifting">
+			<div id="encumbrance">
+				<div class="header title">Encumbrance, Move &amp; Dodge</div>
+				<div class="header level">Level</div>
+				<div class="header max-load">Max Load</div>
+				<div class="header move">Move</div>
+				<div class="header dodge">Dodge</div>
+				
+				<div class="encumbrance-marker current">
+					
+					<svg viewBox="0 0 512 512" xmlns="http://www.w3.org/2000/svg" fill="currentColor">
+						<path class="current"
+							  d="m510.3 445.9-73-292.1c-3.8-15.3-16.5-25.8-30.9-25.8h-60.3c3.625-9.1 5.875-20.75 5.875-32 0-53-42.1-96-96-96S159.1 43 159.1 96c0 11.25 2.25 22 5.875 32H105.6c-14.38 0-27.13 10.5-30.88 25.75L1.71 445.85C-6.641 479.1 16.36 512 47.99 512h416c31.61 0 54.61-32.9 46.31-66.1zM256 128c-17.6 0-32.9-14.4-32.9-32s15.3-32 32.9-32c17.63 0 32 14.38 32 32s-14.4 32-32 32z">
+						</path>
+					</svg>
+					
+				</div>
+				<div class="level-number current">0</div>
+				<div class="level current">None</div>
+				<div class="max-load current">20 lb</div>
+				<div class="move current">5</div>
+				<div class="dodge current">8</div>
+				
+				<div class="encumbrance-marker ">
+					
+				</div>
+				<div class="level-number ">1</div>
+				<div class="level ">Light</div>
+				<div class="max-load ">40 lb</div>
+				<div class="move ">4</div>
+				<div class="dodge ">7</div>
+				
+				<div class="encumbrance-marker ">
+					
+				</div>
+				<div class="level-number ">2</div>
+				<div class="level ">Medium</div>
+				<div class="max-load ">60 lb</div>
+				<div class="move ">3</div>
+				<div class="dodge ">6</div>
+				
+				<div class="encumbrance-marker ">
+					
+				</div>
+				<div class="level-number ">3</div>
+				<div class="level ">Heavy</div>
+				<div class="max-load ">120 lb</div>
+				<div class="move ">2</div>
+				<div class="dodge ">5</div>
+				
+				<div class="encumbrance-marker ">
+					
+				</div>
+				<div class="level-number ">4</div>
+				<div class="level ">X-Heavy</div>
+				<div class="max-load ">200 lb</div>
+				<div class="move ">1</div>
+				<div class="dodge ">4</div>
+				
+			</div>
+			<div id="lifting">
+				<div class="header">Lifting &amp; Moving Things</div>
+				<div class="lift">20 lb</div>
+				<div class="label">Basic Lift</div>
+				<div class="lift">40 lb</div>
+				<div class="label">One-Handed Lift</div>
+				<div class="lift">160 lb</div>
+				<div class="label">Two-Handed Lift</div>
+				<div class="lift">240 lb</div>
+				<div class="label">Shove &amp; Knock Over</div>
+				<div class="lift">480 lb</div>
+				<div class="label">Running Shove &amp; Knock Over</div>
+				<div class="lift">300 lb</div>
+				<div class="label">Carry on Back</div>
+				<div class="lift">1,000 lb</div>
+				<div class="label">Shift Slightly</div>
+			</div>
+		</div>
+	</div>
+	<div id="embeds">
+		<div id="reactions">
+			<div class="entry-parent header" readonly></div>
+			<div class="modifier header">&#177;</div>
+			<div class="situation header">Reaction</div>
+			
+			<div class="entry-parent" readonly></div>
+			<div class="modifier">&#43;3</div>
+			<div class="situation">from others aware of your reputation</div>
+			
+			<div class="entry-parent" readonly></div>
+			<div class="modifier">-2</div>
+			<div class="situation">from others whenever you try to deal with them as an adult; they might like you, but they do not fully respect you</div>
+			
+			<div class="entry-parent" readonly></div>
+			<div class="modifier">&#43;3</div>
+			<div class="situation">from those who consider you to be in a position of helplessness, weakness, or need (which never includes those with the Callous disadvantage)</div>
+			
+		</div>
+		<div id="conditional-modifiers">
+			<div class="entry-parent header" readonly></div>
+			<div class="modifier header">&#177;</div>
+			<div class="situation header">Condition</div>
+			
+		</div>
+		<div id="melee">
+			<div class="header entry-parent" readonly></div>
+			<div class="header desc">Melee Weapon</div>
+			<div class="header usage">Usage</div>
+			<div class="header level">SL</div>
+			<div class="header parry">Parry</div>
+			<div class="header block">Block</div>
+			<div class="header damage">Damage</div>
+			<div class="header reach">Reach</div>
+			<div class="header st">ST</div>
+			
+			<div class="entry-parent" readonly></div>
+			<div class="desc">
+				Natural Attacks
+				<div class="item-notes"></div>
+			</div>
+			<div class="usage">Bite</div>
+			<div class="level">11</div>
+			<div class="parry">No</div>
+			<div class="block">No</div>
+			<div class="damage">1d-3 cr</div>
+			<div class="reach">C</div>
+			<div class="st"></div>
+			
+			<div class="entry-parent" readonly></div>
+			<div class="desc">
+				Natural Attacks
+				<div class="item-notes"></div>
+			</div>
+			<div class="usage">Kick</div>
+			<div class="level">9</div>
+			<div class="parry">No</div>
+			<div class="block">No</div>
+			<div class="damage">1d-2 cr</div>
+			<div class="reach">C,1</div>
+			<div class="st"></div>
+			
+			<div class="entry-parent" readonly></div>
+			<div class="desc">
+				Natural Attacks
+				<div class="item-notes"></div>
+			</div>
+			<div class="usage">Punch</div>
+			<div class="level">11</div>
+			<div class="parry">8</div>
+			<div class="block">No</div>
+			<div class="damage">1d-3 cr</div>
+			<div class="reach">C</div>
+			<div class="st"></div>
+			
+		</div>
+		<div id="ranged">
+			<div class="header entry-parent" readonly></div>
+			<div class="header desc">Ranged Weapon</div>
+			<div class="header usage">Usage</div>
+			<div class="header level">SL</div>
+			<div class="header acc">Acc</div>
+			<div class="header range">Range</div>
+			<div class="header damage">Damage</div>
+			<div class="header rof">RoF</div>
+			<div class="header shots">Shots</div>
+			<div class="header bulk">Bulk</div>
+			<div class="header recoil">Recoil</div>
+			<div class="header st">ST</div>
+			
+			<div class="entry-parent" readonly></div>
+			<div class="desc">
+				Arasaka HJKE-11 Yukimura (smart)
+				<div class="item-notes">Armor-Piercing Enhanced Penetrator (APEP)</div>
+			</div>
+			<div class="usage"></div>
+			<div class="level">14</div>
+			<div class="acc">2</div>
+			<div class="range">180/2,000</div>
+			<div class="damage">3d(3) pi</div>
+			<div class="rof">3</div>
+			<div class="shots">20&#43;1(3)</div>
+			<div class="bulk">-2</div>
+			<div class="recoil">3</div>
+			<div class="st">10</div>
+			
+		</div>
+		
+		<div id="traits">
+			<div class="header entry-parent" readonly></div>
+			<div class="header desc">Trait</div>
+			<div class="header points">Pts</div>
+			<div class="header reference">
+				<svg viewBox="0 0 512 512" xmlns="http://www.w3.org/2000/svg" fill="currentColor">
+					<path d="M384 48v464L192 400 0 512V48C0 21.5 21.5 0 48 0h288c26.5 0 48 21.5 48 48z"></path>
+				</svg>
+			</div>
+			
+			<div class="entry-parent" readonly></div>
+			<div class="desc" style="padding-left: calc(0 * 20px + 4px)">
+				Patron
+				<div class="item-notes">Frequency Roll (FR): 9 or less (Fairly often)<br>
+Valentinos</div>
+				<div class="item-notes"></div>
+			</div>
+			<div class="points">20</div>
+			<div class="reference">B72,P65</div>
+			
+			<div class="entry-parent" readonly></div>
+			<div class="desc" style="padding-left: calc(0 * 20px + 4px)">
+				RAM 3
+				<div class="item-notes"></div>
+				<div class="item-notes"></div>
+			</div>
+			<div class="points">9</div>
+			<div class="reference">DFA48</div>
+			
+			<div class="entry-parent" readonly></div>
+			<div class="desc" style="padding-left: calc(0 * 20px + 4px)">
+				Pitiable
+				<div class="item-notes"></div>
+				<div class="item-notes"></div>
+			</div>
+			<div class="points">5</div>
+			<div class="reference">B22</div>
+			
+			<div class="entry-parent" readonly></div>
+			<div class="desc" style="padding-left: calc(0 * 20px + 4px)">
+				Cyberdeck (gen. III)
+				<div class="item-notes"></div>
+				<div class="item-notes"></div>
+			</div>
+			<div class="points">5</div>
+			<div class="reference"></div>
+			
+			<div class="entry-parent" readonly></div>
+			<div class="desc" style="padding-left: calc(1 * 20px + 4px)">
+				Magery 0
+				<div class="item-notes"></div>
+				<div class="item-notes"></div>
+			</div>
+			<div class="points">5</div>
+			<div class="reference">B66</div>
+			
+			<div class="entry-parent" readonly></div>
+			<div class="desc" style="padding-left: calc(0 * 20px + 4px)">
+				Language: Spanish
+				<div class="item-notes">Spoken (Broken); Written (Broken)</div>
+				<div class="item-notes"></div>
+			</div>
+			<div class="points">2</div>
+			<div class="reference">B24</div>
+			
+			<div class="entry-parent" readonly></div>
+			<div class="desc" style="padding-left: calc(0 * 20px + 4px)">
+				Good Reputation 3
+				<div class="item-notes">People Affected (Cyberware Security Expert); Recognized occasionally (7-)</div>
+				<div class="item-notes"></div>
+			</div>
+			<div class="points">1</div>
+			<div class="reference">B26,MA54</div>
+			
+			<div class="entry-parent" readonly></div>
+			<div class="desc" style="padding-left: calc(0 * 20px + 4px)">
+				Natural Attacks
+				<div class="item-notes"></div>
+				<div class="item-notes"></div>
+			</div>
+			<div class="points">0</div>
+			<div class="reference">B271</div>
+			
+			<div class="entry-parent" readonly></div>
+			<div class="desc" style="padding-left: calc(0 * 20px + 4px)">
+				Language: English
+				<div class="item-notes">Native; Spoken (Native); Written (Native)</div>
+				<div class="item-notes"></div>
+			</div>
+			<div class="points">0</div>
+			<div class="reference">B24</div>
+			
+			<div class="entry-parent" readonly></div>
+			<div class="desc" style="padding-left: calc(0 * 20px + 4px)">
+				Interfejs Smart
+				<div class="item-notes"></div>
+				<div class="item-notes"></div>
+			</div>
+			<div class="points">0</div>
+			<div class="reference"></div>
+			
+			<div class="entry-parent" readonly></div>
+			<div class="desc" style="padding-left: calc(0 * 20px + 4px)">
+				Minor Addiction
+				<div class="item-notes"></div>
+				<div class="item-notes">Nicola</div>
+			</div>
+			<div class="points">-1</div>
+			<div class="reference">B164</div>
+			
+			<div class="entry-parent" readonly></div>
+			<div class="desc" style="padding-left: calc(0 * 20px + 4px)">
+				Social Stigma (Minor)
+				<div class="item-notes"></div>
+				<div class="item-notes">You are underage by your culture’s standards. You must buy off this trait when you reach “legal age” (usually 18) for your time and place.</div>
+			</div>
+			<div class="points">-5</div>
+			<div class="reference">B155</div>
+			
+			<div class="entry-parent" readonly></div>
+			<div class="desc" style="padding-left: calc(0 * 20px + 4px)">
+				Struggling
+				<div class="item-notes"></div>
+				<div class="item-notes">Starting wealth is ½ normal</div>
+			</div>
+			<div class="points">-10</div>
+			<div class="reference">B25, L8, DFA67, DW33</div>
+			
+			<div class="entry-parent" readonly></div>
+			<div class="desc" style="padding-left: calc(0 * 20px + 4px)">
+				Biomonitor Implant (TL10)
+				<div class="item-notes"></div>
+				<div class="item-notes">Minor procedure (simple at TL10-12); $100; LC4.</div>
+			</div>
+			<div class="points">1</div>
+			<div class="reference">UT208</div>
+			
+			<div class="entry-parent" readonly></div>
+			<div class="desc" style="padding-left: calc(1 * 20px + 4px)">
+				Accessory (Biomonitor)
+				<div class="item-notes"></div>
+				<div class="item-notes"></div>
+			</div>
+			<div class="points">1</div>
+			<div class="reference">B100</div>
+			
+			<div class="entry-parent" readonly></div>
+			<div class="desc" style="padding-left: calc(0 * 20px + 4px)">
+				Neuroport
+				<div class="item-notes"></div>
+				<div class="item-notes"></div>
+			</div>
+			<div class="points">37</div>
+			<div class="reference"></div>
+			
+			<div class="entry-parent" readonly></div>
+			<div class="desc" style="padding-left: calc(1 * 20px + 4px)">
+				Chip Slots (TL9)
+				<div class="item-notes"></div>
+				<div class="item-notes">Major procedure (minor at TL10-12). Cost is $5,000 per slot plus $3,000 per point of abilities that a chip can hold. LC3.</div>
+			</div>
+			<div class="points">14</div>
+			<div class="reference">UT216</div>
+			
+			<div class="entry-parent" readonly></div>
+			<div class="desc" style="padding-left: calc(2 * 20px + 4px)">
+				Modular Abilities (Chip Slots) 1
+				<div class="item-notes">Temporary Disadvantage, Electrical</div>
+				<div class="item-notes"></div>
+			</div>
+			<div class="points">7</div>
+			<div class="reference">B71</div>
+			
+			<div class="entry-parent" readonly></div>
+			<div class="desc" style="padding-left: calc(2 * 20px + 4px)">
+				Modular Abilities (Chip Slots) 1
+				<div class="item-notes">Temporary Disadvantage, Electrical</div>
+				<div class="item-notes"></div>
+			</div>
+			<div class="points">7</div>
+			<div class="reference">B71</div>
+			
+			<div class="entry-parent" readonly></div>
+			<div class="desc" style="padding-left: calc(1 * 20px + 4px)">
+				Computer Implant (TL9)
+				<div class="item-notes"></div>
+				<div class="item-notes">Major procedure (minor at TL10-12). $4,000 + the cost of a tiny computer (p. 22) with the compact option. LC4.</div>
+			</div>
+			<div class="points">7</div>
+			<div class="reference">UT215</div>
+			
+			<div class="entry-parent" readonly></div>
+			<div class="desc" style="padding-left: calc(2 * 20px + 4px)">
+				Accessory (Tiny computer)
+				<div class="item-notes"></div>
+				<div class="item-notes"></div>
+			</div>
+			<div class="points">1</div>
+			<div class="reference">B100</div>
+			
+			<div class="entry-parent" readonly></div>
+			<div class="desc" style="padding-left: calc(2 * 20px + 4px)">
+				Eidetic Memory
+				<div class="item-notes">Photographic; Temporary Disadvantage, Electrical; Recorded data only</div>
+				<div class="item-notes"></div>
+			</div>
+			<div class="points">6</div>
+			<div class="reference">B51</div>
+			
+			<div class="entry-parent" readonly></div>
+			<div class="desc" style="padding-left: calc(1 * 20px + 4px)">
+				Implant Radio (TL9)
+				<div class="item-notes"></div>
+				<div class="item-notes">Simple procedure. $100. LC4.</div>
+			</div>
+			<div class="points">7</div>
+			<div class="reference">UT211</div>
+			
+			<div class="entry-parent" readonly></div>
+			<div class="desc" style="padding-left: calc(2 * 20px + 4px)">
+				Telecommunication
+				<div class="item-notes">Radio; Secure; Reduced Range, 1/10; Temporary Disadvantage, Electrical</div>
+				<div class="item-notes"></div>
+			</div>
+			<div class="points">7</div>
+			<div class="reference">B91</div>
+			
+			<div class="entry-parent" readonly></div>
+			<div class="desc" style="padding-left: calc(1 * 20px + 4px)">
+				Neural Jack (TL9)
+				<div class="item-notes"></div>
+				<div class="item-notes">Major procedure (minor at TL10-12). $4,000. LC3.</div>
+			</div>
+			<div class="points">9</div>
+			<div class="reference">UT217</div>
+			
+			<div class="entry-parent" readonly></div>
+			<div class="desc" style="padding-left: calc(2 * 20px + 4px)">
+				Telecommunication
+				<div class="item-notes">Sensie; Cable Jack</div>
+				<div class="item-notes"></div>
+			</div>
+			<div class="points">9</div>
+			<div class="reference">B91</div>
+			
+		</div>
+		
+		
+		<div id="skills">
+			<div class="header entry-parent" readonly></div>
+			<div class="header desc">Skill / Technique</div>
+			<div class="header level">SL</div>
+			<div class="header rsl">RSL</div>
+			<div class="header points">Pts</div>
+			<div class="header reference">
+				<svg viewBox="0 0 512 512" xmlns="http://www.w3.org/2000/svg" fill="currentColor">
+					<path d="M384 48v464L192 400 0 512V48C0 21.5 21.5 0 48 0h288c26.5 0 48 21.5 48 48z"></path>
+				</svg>
+			</div>
+			
+			<div class="entry-parent" readonly></div>
+			<div class="desc" style="padding-left: calc(0 * 20px + 4px)">
+				Guns/TL10 (Pistol)
+				<div class="item-notes"></div>
+				<div class="item-notes"></div>
+			</div>
+			<div class="level">14</div>
+			<div class="rsl">DX&#43;3</div>
+			<div class="points">8</div>
+			<div class="reference">B198</div>
+			
+			<div class="entry-parent" readonly></div>
+			<div class="desc" style="padding-left: calc(0 * 20px + 4px)">
+				Computer Hacking/TL10
+				<div class="item-notes"></div>
+				<div class="item-notes"></div>
+			</div>
+			<div class="level">13</div>
+			<div class="rsl">IQ&#43;0</div>
+			<div class="points">8</div>
+			<div class="reference">B184</div>
+			
+			<div class="entry-parent" readonly></div>
+			<div class="desc" style="padding-left: calc(0 * 20px + 4px)">
+				Computer Operation/TL10
+				<div class="item-notes"></div>
+				<div class="item-notes"></div>
+			</div>
+			<div class="level">13</div>
+			<div class="rsl">IQ&#43;0</div>
+			<div class="points">1</div>
+			<div class="reference">B184</div>
+			
+			<div class="entry-parent" readonly></div>
+			<div class="desc" style="padding-left: calc(0 * 20px + 4px)">
+				Expert Skill (Computer Security)
+				<div class="item-notes"></div>
+				<div class="item-notes"></div>
+			</div>
+			<div class="level">13</div>
+			<div class="rsl">IQ&#43;0</div>
+			<div class="points">4</div>
+			<div class="reference">B193,MA56</div>
+			
+			<div class="entry-parent" readonly></div>
+			<div class="desc" style="padding-left: calc(0 * 20px + 4px)">
+				Fast-Talk
+				<div class="item-notes"></div>
+				<div class="item-notes"></div>
+			</div>
+			<div class="level">13</div>
+			<div class="rsl">IQ&#43;0</div>
+			<div class="points">2</div>
+			<div class="reference">B195</div>
+			
+			<div class="entry-parent" readonly></div>
+			<div class="desc" style="padding-left: calc(0 * 20px + 4px)">
+				Current Affairs/TL10 (Night City Low-Life)
+				<div class="item-notes"></div>
+				<div class="item-notes"></div>
+			</div>
+			<div class="level">13</div>
+			<div class="rsl">IQ&#43;0</div>
+			<div class="points">1</div>
+			<div class="reference">B186</div>
+			
+			<div class="entry-parent" readonly></div>
+			<div class="desc" style="padding-left: calc(0 * 20px + 4px)">
+				Hobby Skill (Anime)
+				<div class="item-notes"></div>
+				<div class="item-notes"></div>
+			</div>
+			<div class="level">13</div>
+			<div class="rsl">IQ&#43;0</div>
+			<div class="points">1</div>
+			<div class="reference">B200,MA57</div>
+			
+			<div class="entry-parent" readonly></div>
+			<div class="desc" style="padding-left: calc(0 * 20px + 4px)">
+				Scrounging
+				<div class="item-notes"></div>
+				<div class="item-notes"></div>
+			</div>
+			<div class="level">13</div>
+			<div class="rsl">Per&#43;0</div>
+			<div class="points">1</div>
+			<div class="reference">B218</div>
+			
+			<div class="entry-parent" readonly></div>
+			<div class="desc" style="padding-left: calc(0 * 20px + 4px)">
+				Fast-Draw (Pistol)
+				<div class="item-notes"></div>
+				<div class="item-notes"></div>
+			</div>
+			<div class="level">13</div>
+			<div class="rsl">DX&#43;2</div>
+			<div class="points">4</div>
+			<div class="reference">B194,MA56</div>
+			
+			<div class="entry-parent" readonly></div>
+			<div class="desc" style="padding-left: calc(0 * 20px + 4px)">
+				Electronics Repair/TL10 (Computers)
+				<div class="item-notes"></div>
+				<div class="item-notes"></div>
+			</div>
+			<div class="level">12</div>
+			<div class="rsl">IQ-1</div>
+			<div class="points">1</div>
+			<div class="reference">B190</div>
+			
+			<div class="entry-parent" readonly></div>
+			<div class="desc" style="padding-left: calc(0 * 20px + 4px)">
+				Electronics Operation/TL10 (Security)
+				<div class="item-notes"></div>
+				<div class="item-notes"></div>
+			</div>
+			<div class="level">12</div>
+			<div class="rsl">IQ-1</div>
+			<div class="points">1</div>
+			<div class="reference">B189</div>
+			
+			<div class="entry-parent" readonly></div>
+			<div class="desc" style="padding-left: calc(0 * 20px + 4px)">
+				Electronics Operation/TL10 (Communications)
+				<div class="item-notes"></div>
+				<div class="item-notes"></div>
+			</div>
+			<div class="level">12</div>
+			<div class="rsl">IQ-1</div>
+			<div class="points">1</div>
+			<div class="reference">B189</div>
+			
+			<div class="entry-parent" readonly></div>
+			<div class="desc" style="padding-left: calc(0 * 20px + 4px)">
+				Streetwise
+				<div class="item-notes"></div>
+				<div class="item-notes"></div>
+			</div>
+			<div class="level">12</div>
+			<div class="rsl">IQ-1</div>
+			<div class="points">1</div>
+			<div class="reference">B223</div>
+			
+			<div class="entry-parent" readonly></div>
+			<div class="desc" style="padding-left: calc(0 * 20px + 4px)">
+				Computer Programming/TL10
+				<div class="item-notes"></div>
+				<div class="item-notes"></div>
+			</div>
+			<div class="level">12</div>
+			<div class="rsl">IQ-1</div>
+			<div class="points">2</div>
+			<div class="reference">B184</div>
+			
+			<div class="entry-parent" readonly></div>
+			<div class="desc" style="padding-left: calc(0 * 20px + 4px)">
+				Brawling
+				<div class="item-notes"></div>
+				<div class="item-notes"></div>
+			</div>
+			<div class="level">11</div>
+			<div class="rsl">DX&#43;0</div>
+			<div class="points">1</div>
+			<div class="reference">B182,MA55</div>
+			
+			<div class="entry-parent" readonly></div>
+			<div class="desc" style="padding-left: calc(0 * 20px + 4px)">
+				Filch
+				<div class="item-notes"></div>
+				<div class="item-notes"></div>
+			</div>
+			<div class="level">11</div>
+			<div class="rsl">DX&#43;0</div>
+			<div class="points">2</div>
+			<div class="reference">B195</div>
+			
+			<div class="entry-parent" readonly></div>
+			<div class="desc" style="padding-left: calc(0 * 20px + 4px)">
+				Wrestling
+				<div class="item-notes"></div>
+				<div class="item-notes"></div>
+			</div>
+			<div class="level">10</div>
+			<div class="rsl">DX-1</div>
+			<div class="points">1</div>
+			<div class="reference">B228,MA61</div>
+			
+			<div class="entry-parent" readonly></div>
+			<div class="desc" style="padding-left: calc(0 * 20px + 4px)">
+				Stealth
+				<div class="item-notes"></div>
+				<div class="item-notes"></div>
+			</div>
+			<div class="level">10</div>
+			<div class="rsl">DX-1</div>
+			<div class="points">1</div>
+			<div class="reference">B222</div>
+			
+			<div class="entry-parent" readonly></div>
+			<div class="desc" style="padding-left: calc(0 * 20px + 4px)">
+				Pickpocket
+				<div class="item-notes">Default: Filch-5</div>
+				<div class="item-notes"></div>
+			</div>
+			<div class="level">9</div>
+			<div class="rsl">DX-2</div>
+			<div class="points">1</div>
+			<div class="reference">B213</div>
+			
+		</div>
+		
+		
+		<div id="spells">
+			<div class="header entry-parent" readonly></div>
+			<div class="header desc">Spell</div>
+			<div class="header college">College</div>
+			<div class="header level">SL</div>
+			<div class="header rsl">RSL</div>
+			<div class="header points">Pts</div>
+			<div class="header reference">
+				<svg viewBox="0 0 512 512" xmlns="http://www.w3.org/2000/svg" fill="currentColor">
+					<path d="M384 48v464L192 400 0 512V48C0 21.5 21.5 0 48 0h288c26.5 0 48 21.5 48 48z"></path>
+				</svg>
+			</div>
+			
+			<div class="entry-parent" readonly></div>
+			<div class="desc" style="padding-left: calc(0 * 20px + 4px)">
+				Przegrzanie
+				<div class="item-notes">**Ritual:** speak quietly and make a gesture</div>
+				<div class="item-notes"></div>
+				<div class="item-notes">Class: Regular; Cast: 2; Maintain: 1; Time: 1 second; Duration: Instant</div>
+			</div>
+			<div class="college"></div>
+			<div class="level">13</div>
+			<div class="rsl">IQ&#43;0</div>
+			<div class="points">4</div>
+			<div class="reference"></div>
+			
+			<div class="entry-parent" readonly></div>
+			<div class="desc" style="padding-left: calc(0 * 20px + 4px)">
+				Atak wirusowy
+				<div class="item-notes">**Ritual:** speak quietly and make a gesture</div>
+				<div class="item-notes"></div>
+				<div class="item-notes">Class: Regular; Cast: 1-3; Time: 1 second; Duration: Instant</div>
+			</div>
+			<div class="college"></div>
+			<div class="level">13</div>
+			<div class="rsl">IQ&#43;0</div>
+			<div class="points">4</div>
+			<div class="reference"></div>
+			
+			<div class="entry-parent" readonly></div>
+			<div class="desc" style="padding-left: calc(0 * 20px + 4px)">
+				Ujawnienie interfejsów
+				<div class="item-notes">**Ritual:** speak quietly and make a gesture</div>
+				<div class="item-notes"></div>
+				<div class="item-notes">Class: Regular; Cast: 3; Maintain: 2; Time: 1 second; Duration: Instant</div>
+			</div>
+			<div class="college"></div>
+			<div class="level">11</div>
+			<div class="rsl">IQ-2</div>
+			<div class="points">1</div>
+			<div class="reference"></div>
+			
+			<div class="entry-parent" readonly></div>
+			<div class="desc" style="padding-left: calc(0 * 20px + 4px)">
+				Dezaktywacja
+				<div class="item-notes">**Ritual:** speak quietly and make a gesture</div>
+				<div class="item-notes"></div>
+				<div class="item-notes">Class: Regular; Cast: 3; Time: 1 second; Duration: Instant</div>
+			</div>
+			<div class="college"></div>
+			<div class="level">11</div>
+			<div class="rsl">IQ-2</div>
+			<div class="points">1</div>
+			<div class="reference"></div>
+			
+		</div>
+		
+		
+		<div id="equipment">
+			<div class="header entry-parent" readonly></div>
+			<div class="header equipped">
+				<svg viewBox="0 0 512 512" xmlns="http://www.w3.org/2000/svg" fill="currentColor">
+					<path
+							d="M 492.1883,51.561176 447.69973,21.315702 C 435.38472,12.98066 418.51958,16.176634 410.28207,28.39411 L 192.1793,350.02095 91.94873,249.79038 c -10.469445,-10.46569 -27.533399,-10.46569 -37.999091,0 L 15.849269,287.887 c -10.4656924,10.46569 -10.4656924,27.52965 0,38.09662 L 169.97628,480.10687 c 8.62763,8.62763 22.19551,15.22215 34.40924,15.22215 12.21748,0 24.52498,-7.65984 32.47365,-19.19461 L 499.36048,88.881308 c 8.33505,-12.213725 5.13907,-28.98509 -7.17594,-37.323883 z">
+					</path>
+				</svg>
+			</div>
+			<div class="header quantity">#</div>
+			<div class="header desc">Carried Equipment (10.5 lb; $1740)</div>
+			<div class="header uses">Uses</div>
+			<div class="header tech-level">TL</div>
+			<div class="header legality-class">LC</div>
+			<div class="header value">
+				<svg viewBox="0 0 512 512" xmlns="http://www.w3.org/2000/svg" fill="currentColor">
+					<path
+							d="M512 80c0 18.01-14.3 34.6-38.4 48-29.1 16.1-72.4 27.5-122.3 30.9-3.6-1.7-7.4-3.4-11.2-5C300.6 137.4 248.2 128 192 128c-8.3 0-16.4.2-24.5.6l-1.1-.6C142.3 114.6 128 98.01 128 80c0-44.18 85.1-80 192-80 106 0 192 35.82 192 80zm-351.3 81.1c10.2-.7 20.6-1.1 31.3-1.1 62.2 0 117.4 12.3 152.5 31.4 24.8 13.5 39.5 30.3 39.5 48.6 0 3.1-.7 7.9-2.1 11.7-4.6 13.2-17.8 25.3-35 35.6-.1 0-.3.1-.4.2-.3.2-.6.3-.9.5-35 19.4-90.8 32-153.6 32-59.6 0-112.94-11.3-148.16-29.1-1.87-1-3.69-2.8-5.45-2.9C14.28 274.6 0 258 0 240c0-34.8 53.43-64.5 128-75.4 10.5-1.6 21.4-2.8 32.7-3.5zm231.2 25.5c28.3-4.4 54.2-11.4 76.2-20.5 16.3-6.8 31.4-15.2 43.9-25.5V176c0 19.3-16.5 37.1-43.8 50.9-14.7 7.4-32.4 13.6-52.4 18.4.1-1.7.2-3.5.2-5.3 0-21.9-10.6-39.9-24.1-53.4zM384 336c0 18-14.3 34.6-38.4 48-1.8.1-3.6 1.9-5.4 2.9C304.9 404.7 251.6 416 192 416c-62.8 0-118.58-12.6-153.61-32C14.28 370.6 0 354 0 336v-35.4c12.45 10.3 27.62 18.7 43.93 25.5C83.44 342.6 135.8 352 192 352c56.2 0 108.6-9.4 148.1-25.9 7.8-3.2 15.3-6.9 22.4-10.9 6.1-3.4 11.8-7.2 17.2-11.2 1.5-1.1 2.9-2.3 4.3-3.4V336zm32-57.9c18.1-5 36.5-9.5 52.1-16 16.3-6.8 31.4-15.2 43.9-25.5V272c0 10.5-5 21-14.9 30.9-16.3 16.3-45 29.7-81.3 38.4.1-1.7.2-3.5.2-5.3v-57.9zM192 448c56.2 0 108.6-9.4 148.1-25.9 16.3-6.8 31.4-15.2 43.9-25.5V432c0 44.2-86 80-192 80C85.96 512 0 476.2 0 432v-35.4c12.45 10.3 27.62 18.7 43.93 25.5C83.44 438.6 135.8 448 192 448z">
+					</path>
+				</svg>
+			</div>
+			<div class="header weight">
+				<svg viewBox="0 0 512 512" xmlns="http://www.w3.org/2000/svg" fill="currentColor">
+					<path
+							d="m510.3 445.9-73-292.1c-3.8-15.3-16.5-25.8-30.9-25.8h-60.3c3.625-9.1 5.875-20.75 5.875-32 0-53-42.1-96-96-96S159.1 43 159.1 96c0 11.25 2.25 22 5.875 32H105.6c-14.38 0-27.13 10.5-30.88 25.75L1.71 445.85C-6.641 479.1 16.36 512 47.99 512h416c31.61 0 54.61-32.9 46.31-66.1zM256 128c-17.6 0-32.9-14.4-32.9-32s15.3-32 32.9-32c17.63 0 32 14.38 32 32s-14.4 32-32 32z">
+					</path>
+				</svg>
+			</div>
+			<div class="header extended-value">
+				<svg viewBox="0 0 512 512" xmlns="http://www.w3.org/2000/svg" fill="currentColor">
+					<path
+							d="M232.5 5.171a56.026 56.026 0 0 1 47 0L498.1 106.2c8.5 3.9 13.9 12.4 13.9 20.9 0 10.2-5.4 18.7-13.9 22.7l-218.6 101c-14.9 6.9-32.1 6.9-47 0l-218.57-101C5.438 145.8 0 137.3 0 127.1c0-8.5 5.437-17 13.93-20.9L232.5 5.171zM498.1 234.2c8.5 3.9 13.9 12.4 13.9 20.9 0 10.2-5.4 18.7-13.9 22.7l-218.6 101c-14.9 6.9-32.1 6.9-47 0l-218.57-101C5.438 273.8 0 265.3 0 255.1c0-8.5 5.437-17 13.93-20.9l53.2-24.6 151.97 70.2c23.4 10.9 50.4 10.9 73.8 0l152-70.2 53.2 24.6zM292.9 407.8l152-70.2 53.2 24.6c8.5 3.9 13.9 12.4 13.9 20.9 0 10.2-5.4 18.7-13.9 22.7l-218.6 101c-14.9 6.9-32.1 6.9-47 0l-218.57-101C5.438 401.8 0 393.3 0 383.1c0-8.5 5.437-17 13.93-20.9l53.2-24.6 151.97 70.2c23.4 10.9 50.4 10.9 73.8 0z">
+					</path>
+				</svg>
+				<svg viewBox="0 0 512 512" xmlns="http://www.w3.org/2000/svg" fill="currentColor">
+					<path
+							d="M512 80c0 18.01-14.3 34.6-38.4 48-29.1 16.1-72.4 27.5-122.3 30.9-3.6-1.7-7.4-3.4-11.2-5C300.6 137.4 248.2 128 192 128c-8.3 0-16.4.2-24.5.6l-1.1-.6C142.3 114.6 128 98.01 128 80c0-44.18 85.1-80 192-80 106 0 192 35.82 192 80zm-351.3 81.1c10.2-.7 20.6-1.1 31.3-1.1 62.2 0 117.4 12.3 152.5 31.4 24.8 13.5 39.5 30.3 39.5 48.6 0 3.1-.7 7.9-2.1 11.7-4.6 13.2-17.8 25.3-35 35.6-.1 0-.3.1-.4.2-.3.2-.6.3-.9.5-35 19.4-90.8 32-153.6 32-59.6 0-112.94-11.3-148.16-29.1-1.87-1-3.69-2.8-5.45-2.9C14.28 274.6 0 258 0 240c0-34.8 53.43-64.5 128-75.4 10.5-1.6 21.4-2.8 32.7-3.5zm231.2 25.5c28.3-4.4 54.2-11.4 76.2-20.5 16.3-6.8 31.4-15.2 43.9-25.5V176c0 19.3-16.5 37.1-43.8 50.9-14.7 7.4-32.4 13.6-52.4 18.4.1-1.7.2-3.5.2-5.3 0-21.9-10.6-39.9-24.1-53.4zM384 336c0 18-14.3 34.6-38.4 48-1.8.1-3.6 1.9-5.4 2.9C304.9 404.7 251.6 416 192 416c-62.8 0-118.58-12.6-153.61-32C14.28 370.6 0 354 0 336v-35.4c12.45 10.3 27.62 18.7 43.93 25.5C83.44 342.6 135.8 352 192 352c56.2 0 108.6-9.4 148.1-25.9 7.8-3.2 15.3-6.9 22.4-10.9 6.1-3.4 11.8-7.2 17.2-11.2 1.5-1.1 2.9-2.3 4.3-3.4V336zm32-57.9c18.1-5 36.5-9.5 52.1-16 16.3-6.8 31.4-15.2 43.9-25.5V272c0 10.5-5 21-14.9 30.9-16.3 16.3-45 29.7-81.3 38.4.1-1.7.2-3.5.2-5.3v-57.9zM192 448c56.2 0 108.6-9.4 148.1-25.9 16.3-6.8 31.4-15.2 43.9-25.5V432c0 44.2-86 80-192 80C85.96 512 0 476.2 0 432v-35.4c12.45 10.3 27.62 18.7 43.93 25.5C83.44 438.6 135.8 448 192 448z">
+					</path>
+				</svg>
+			</div>
+			<div class="header extended-weight">
+				<svg viewBox="0 0 512 512" xmlns="http://www.w3.org/2000/svg" fill="currentColor">
+					<path
+							d="M232.5 5.171a56.026 56.026 0 0 1 47 0L498.1 106.2c8.5 3.9 13.9 12.4 13.9 20.9 0 10.2-5.4 18.7-13.9 22.7l-218.6 101c-14.9 6.9-32.1 6.9-47 0l-218.57-101C5.438 145.8 0 137.3 0 127.1c0-8.5 5.437-17 13.93-20.9L232.5 5.171zM498.1 234.2c8.5 3.9 13.9 12.4 13.9 20.9 0 10.2-5.4 18.7-13.9 22.7l-218.6 101c-14.9 6.9-32.1 6.9-47 0l-218.57-101C5.438 273.8 0 265.3 0 255.1c0-8.5 5.437-17 13.93-20.9l53.2-24.6 151.97 70.2c23.4 10.9 50.4 10.9 73.8 0l152-70.2 53.2 24.6zM292.9 407.8l152-70.2 53.2 24.6c8.5 3.9 13.9 12.4 13.9 20.9 0 10.2-5.4 18.7-13.9 22.7l-218.6 101c-14.9 6.9-32.1 6.9-47 0l-218.57-101C5.438 401.8 0 393.3 0 383.1c0-8.5 5.437-17 13.93-20.9l53.2-24.6 151.97 70.2c23.4 10.9 50.4 10.9 73.8 0z">
+					</path>
+				</svg>
+				<svg viewBox="0 0 512 512" xmlns="http://www.w3.org/2000/svg" fill="currentColor">
+					<path
+							d="m510.3 445.9-73-292.1c-3.8-15.3-16.5-25.8-30.9-25.8h-60.3c3.625-9.1 5.875-20.75 5.875-32 0-53-42.1-96-96-96S159.1 43 159.1 96c0 11.25 2.25 22 5.875 32H105.6c-14.38 0-27.13 10.5-30.88 25.75L1.71 445.85C-6.641 479.1 16.36 512 47.99 512h416c31.61 0 54.61-32.9 46.31-66.1zM256 128c-17.6 0-32.9-14.4-32.9-32s15.3-32 32.9-32c17.63 0 32 14.38 32 32s-14.4 32-32 32z">
+					</path>
+				</svg>
+			</div>
+			<div class="header reference">
+				<svg viewBox="0 0 512 512" xmlns="http://www.w3.org/2000/svg" fill="currentColor">
+					<path d="M384 48v464L192 400 0 512V48C0 21.5 21.5 0 48 0h288c26.5 0 48 21.5 48 48z"></path>
+				</svg>
+			</div>
+			
+			<div class="entry-parent" readonly></div>
+			<div class="equipped">
+				
+				<svg viewBox="0 0 512 512" xmlns="http://www.w3.org/2000/svg" fill="currentColor">
+					<path d="M 492.1883,51.561176 447.69973,21.315702 C 435.38472,12.98066 418.51958,16.176634 410.28207,28.39411 L 192.1793,350.02095 91.94873,249.79038 c -10.469445,-10.46569 -27.533399,-10.46569 -37.999091,0 L 15.849269,287.887 c -10.4656924,10.46569 -10.4656924,27.52965 0,38.09662 L 169.97628,480.10687 c 8.62763,8.62763 22.19551,15.22215 34.40924,15.22215 12.21748,0 24.52498,-7.65984 32.47365,-19.19461 L 499.36048,88.881308 c 8.33505,-12.213725 5.13907,-28.98509 -7.17594,-37.323883 z">
+					</path>
+				</svg>
+				
+			</div>
+			<div class="quantity">1</div>
+			<div class="desc" style="padding-left: calc(0 * 20px + 4px)">
+				Arasaka HJKE-11 Yukimura (smart)
+				<div class="item-notes"></div>
+				<div class="item-notes">Heavy Pistol, 10mmCLP</div>
+			</div>
+			<div class="uses"></div>
+			<div class="tech-level">9</div>
+			<div class="legality-class 3"></div>
+			<div class="value">540</div>
+			<div class="weight">2.5 lb</div>
+			<div class="extended-value">540</div>
+			<div class="extended-weight">2.5 lb</div>
+			<div class="reference">UT137</div>
+			
+			<div class="entry-parent" readonly></div>
+			<div class="equipped">
+				
+				<svg viewBox="0 0 512 512" xmlns="http://www.w3.org/2000/svg" fill="currentColor">
+					<path d="M 492.1883,51.561176 447.69973,21.315702 C 435.38472,12.98066 418.51958,16.176634 410.28207,28.39411 L 192.1793,350.02095 91.94873,249.79038 c -10.469445,-10.46569 -27.533399,-10.46569 -37.999091,0 L 15.849269,287.887 c -10.4656924,10.46569 -10.4656924,27.52965 0,38.09662 L 169.97628,480.10687 c 8.62763,8.62763 22.19551,15.22215 34.40924,15.22215 12.21748,0 24.52498,-7.65984 32.47365,-19.19461 L 499.36048,88.881308 c 8.33505,-12.213725 5.13907,-28.98509 -7.17594,-37.323883 z">
+					</path>
+				</svg>
+				
+			</div>
+			<div class="quantity">1</div>
+			<div class="desc" style="padding-left: calc(0 * 20px + 4px)">
+				Netrunner Suit (gen. IV)
+				<div class="item-notes"></div>
+				<div class="item-notes">DR+12 vs. piercing and cutting. Flexible.</div>
+			</div>
+			<div class="uses"></div>
+			<div class="tech-level">10</div>
+			<div class="legality-class 3"></div>
+			<div class="value">1200</div>
+			<div class="weight">8 lb</div>
+			<div class="extended-value">1200</div>
+			<div class="extended-weight">8 lb</div>
+			<div class="reference">UT172</div>
+			
+		</div>
+		
+		
+		<div id="other-equipment">
+			<div class="header entry-parent" readonly></div>
+			<div class="header quantity">#</div>
+			<div class="header desc">Other Equipment ($0)</div>
+			<div class="header uses">Uses</div>
+			<div class="header tech-level">TL</div>
+			<div class="header legality-class">LC</div>
+			<div class="header value">
+				<svg viewBox="0 0 512 512" xmlns="http://www.w3.org/2000/svg" fill="currentColor">
+					<path
+							d="M512 80c0 18.01-14.3 34.6-38.4 48-29.1 16.1-72.4 27.5-122.3 30.9-3.6-1.7-7.4-3.4-11.2-5C300.6 137.4 248.2 128 192 128c-8.3 0-16.4.2-24.5.6l-1.1-.6C142.3 114.6 128 98.01 128 80c0-44.18 85.1-80 192-80 106 0 192 35.82 192 80zm-351.3 81.1c10.2-.7 20.6-1.1 31.3-1.1 62.2 0 117.4 12.3 152.5 31.4 24.8 13.5 39.5 30.3 39.5 48.6 0 3.1-.7 7.9-2.1 11.7-4.6 13.2-17.8 25.3-35 35.6-.1 0-.3.1-.4.2-.3.2-.6.3-.9.5-35 19.4-90.8 32-153.6 32-59.6 0-112.94-11.3-148.16-29.1-1.87-1-3.69-2.8-5.45-2.9C14.28 274.6 0 258 0 240c0-34.8 53.43-64.5 128-75.4 10.5-1.6 21.4-2.8 32.7-3.5zm231.2 25.5c28.3-4.4 54.2-11.4 76.2-20.5 16.3-6.8 31.4-15.2 43.9-25.5V176c0 19.3-16.5 37.1-43.8 50.9-14.7 7.4-32.4 13.6-52.4 18.4.1-1.7.2-3.5.2-5.3 0-21.9-10.6-39.9-24.1-53.4zM384 336c0 18-14.3 34.6-38.4 48-1.8.1-3.6 1.9-5.4 2.9C304.9 404.7 251.6 416 192 416c-62.8 0-118.58-12.6-153.61-32C14.28 370.6 0 354 0 336v-35.4c12.45 10.3 27.62 18.7 43.93 25.5C83.44 342.6 135.8 352 192 352c56.2 0 108.6-9.4 148.1-25.9 7.8-3.2 15.3-6.9 22.4-10.9 6.1-3.4 11.8-7.2 17.2-11.2 1.5-1.1 2.9-2.3 4.3-3.4V336zm32-57.9c18.1-5 36.5-9.5 52.1-16 16.3-6.8 31.4-15.2 43.9-25.5V272c0 10.5-5 21-14.9 30.9-16.3 16.3-45 29.7-81.3 38.4.1-1.7.2-3.5.2-5.3v-57.9zM192 448c56.2 0 108.6-9.4 148.1-25.9 16.3-6.8 31.4-15.2 43.9-25.5V432c0 44.2-86 80-192 80C85.96 512 0 476.2 0 432v-35.4c12.45 10.3 27.62 18.7 43.93 25.5C83.44 438.6 135.8 448 192 448z">
+					</path>
+				</svg>
+			</div>
+			<div class="header weight">
+				<svg viewBox="0 0 512 512" xmlns="http://www.w3.org/2000/svg" fill="currentColor">
+					<path
+							d="m510.3 445.9-73-292.1c-3.8-15.3-16.5-25.8-30.9-25.8h-60.3c3.625-9.1 5.875-20.75 5.875-32 0-53-42.1-96-96-96S159.1 43 159.1 96c0 11.25 2.25 22 5.875 32H105.6c-14.38 0-27.13 10.5-30.88 25.75L1.71 445.85C-6.641 479.1 16.36 512 47.99 512h416c31.61 0 54.61-32.9 46.31-66.1zM256 128c-17.6 0-32.9-14.4-32.9-32s15.3-32 32.9-32c17.63 0 32 14.38 32 32s-14.4 32-32 32z">
+					</path>
+				</svg>
+			</div>
+			<div class="header extended-value">
+				<svg viewBox="0 0 512 512" xmlns="http://www.w3.org/2000/svg" fill="currentColor">
+					<path
+							d="M232.5 5.171a56.026 56.026 0 0 1 47 0L498.1 106.2c8.5 3.9 13.9 12.4 13.9 20.9 0 10.2-5.4 18.7-13.9 22.7l-218.6 101c-14.9 6.9-32.1 6.9-47 0l-218.57-101C5.438 145.8 0 137.3 0 127.1c0-8.5 5.437-17 13.93-20.9L232.5 5.171zM498.1 234.2c8.5 3.9 13.9 12.4 13.9 20.9 0 10.2-5.4 18.7-13.9 22.7l-218.6 101c-14.9 6.9-32.1 6.9-47 0l-218.57-101C5.438 273.8 0 265.3 0 255.1c0-8.5 5.437-17 13.93-20.9l53.2-24.6 151.97 70.2c23.4 10.9 50.4 10.9 73.8 0l152-70.2 53.2 24.6zM292.9 407.8l152-70.2 53.2 24.6c8.5 3.9 13.9 12.4 13.9 20.9 0 10.2-5.4 18.7-13.9 22.7l-218.6 101c-14.9 6.9-32.1 6.9-47 0l-218.57-101C5.438 401.8 0 393.3 0 383.1c0-8.5 5.437-17 13.93-20.9l53.2-24.6 151.97 70.2c23.4 10.9 50.4 10.9 73.8 0z">
+					</path>
+				</svg>
+				<svg viewBox="0 0 512 512" xmlns="http://www.w3.org/2000/svg" fill="currentColor">
+					<path
+							d="M512 80c0 18.01-14.3 34.6-38.4 48-29.1 16.1-72.4 27.5-122.3 30.9-3.6-1.7-7.4-3.4-11.2-5C300.6 137.4 248.2 128 192 128c-8.3 0-16.4.2-24.5.6l-1.1-.6C142.3 114.6 128 98.01 128 80c0-44.18 85.1-80 192-80 106 0 192 35.82 192 80zm-351.3 81.1c10.2-.7 20.6-1.1 31.3-1.1 62.2 0 117.4 12.3 152.5 31.4 24.8 13.5 39.5 30.3 39.5 48.6 0 3.1-.7 7.9-2.1 11.7-4.6 13.2-17.8 25.3-35 35.6-.1 0-.3.1-.4.2-.3.2-.6.3-.9.5-35 19.4-90.8 32-153.6 32-59.6 0-112.94-11.3-148.16-29.1-1.87-1-3.69-2.8-5.45-2.9C14.28 274.6 0 258 0 240c0-34.8 53.43-64.5 128-75.4 10.5-1.6 21.4-2.8 32.7-3.5zm231.2 25.5c28.3-4.4 54.2-11.4 76.2-20.5 16.3-6.8 31.4-15.2 43.9-25.5V176c0 19.3-16.5 37.1-43.8 50.9-14.7 7.4-32.4 13.6-52.4 18.4.1-1.7.2-3.5.2-5.3 0-21.9-10.6-39.9-24.1-53.4zM384 336c0 18-14.3 34.6-38.4 48-1.8.1-3.6 1.9-5.4 2.9C304.9 404.7 251.6 416 192 416c-62.8 0-118.58-12.6-153.61-32C14.28 370.6 0 354 0 336v-35.4c12.45 10.3 27.62 18.7 43.93 25.5C83.44 342.6 135.8 352 192 352c56.2 0 108.6-9.4 148.1-25.9 7.8-3.2 15.3-6.9 22.4-10.9 6.1-3.4 11.8-7.2 17.2-11.2 1.5-1.1 2.9-2.3 4.3-3.4V336zm32-57.9c18.1-5 36.5-9.5 52.1-16 16.3-6.8 31.4-15.2 43.9-25.5V272c0 10.5-5 21-14.9 30.9-16.3 16.3-45 29.7-81.3 38.4.1-1.7.2-3.5.2-5.3v-57.9zM192 448c56.2 0 108.6-9.4 148.1-25.9 16.3-6.8 31.4-15.2 43.9-25.5V432c0 44.2-86 80-192 80C85.96 512 0 476.2 0 432v-35.4c12.45 10.3 27.62 18.7 43.93 25.5C83.44 438.6 135.8 448 192 448z">
+					</path>
+				</svg>
+			</div>
+			<div class="header extended-weight">
+				<svg viewBox="0 0 512 512" xmlns="http://www.w3.org/2000/svg" fill="currentColor">
+					<path
+							d="M232.5 5.171a56.026 56.026 0 0 1 47 0L498.1 106.2c8.5 3.9 13.9 12.4 13.9 20.9 0 10.2-5.4 18.7-13.9 22.7l-218.6 101c-14.9 6.9-32.1 6.9-47 0l-218.57-101C5.438 145.8 0 137.3 0 127.1c0-8.5 5.437-17 13.93-20.9L232.5 5.171zM498.1 234.2c8.5 3.9 13.9 12.4 13.9 20.9 0 10.2-5.4 18.7-13.9 22.7l-218.6 101c-14.9 6.9-32.1 6.9-47 0l-218.57-101C5.438 273.8 0 265.3 0 255.1c0-8.5 5.437-17 13.93-20.9l53.2-24.6 151.97 70.2c23.4 10.9 50.4 10.9 73.8 0l152-70.2 53.2 24.6zM292.9 407.8l152-70.2 53.2 24.6c8.5 3.9 13.9 12.4 13.9 20.9 0 10.2-5.4 18.7-13.9 22.7l-218.6 101c-14.9 6.9-32.1 6.9-47 0l-218.57-101C5.438 401.8 0 393.3 0 383.1c0-8.5 5.437-17 13.93-20.9l53.2-24.6 151.97 70.2c23.4 10.9 50.4 10.9 73.8 0z">
+					</path>
+				</svg>
+				<svg viewBox="0 0 512 512" xmlns="http://www.w3.org/2000/svg" fill="currentColor">
+					<path
+							d="m510.3 445.9-73-292.1c-3.8-15.3-16.5-25.8-30.9-25.8h-60.3c3.625-9.1 5.875-20.75 5.875-32 0-53-42.1-96-96-96S159.1 43 159.1 96c0 11.25 2.25 22 5.875 32H105.6c-14.38 0-27.13 10.5-30.88 25.75L1.71 445.85C-6.641 479.1 16.36 512 47.99 512h416c31.61 0 54.61-32.9 46.31-66.1zM256 128c-17.6 0-32.9-14.4-32.9-32s15.3-32 32.9-32c17.63 0 32 14.38 32 32s-14.4 32-32 32z">
+					</path>
+				</svg>
+			</div>
+			<div class="header reference">
+				<svg viewBox="0 0 512 512" xmlns="http://www.w3.org/2000/svg" fill="currentColor">
+					<path d="M384 48v464L192 400 0 512V48C0 21.5 21.5 0 48 0h288c26.5 0 48 21.5 48 48z"></path>
+				</svg>
+			</div>
+			
+			<div class="entry-parent" readonly></div>
+			<div class="quantity">1</div>
+			<div class="desc" style="padding-left: calc(0 * 20px + 4px)">
+				Container unit in a megablock
+				<div class="item-notes"></div>
+				<div class="item-notes">Megabuilding H1 (HW357) in The Glen (Heywood)</div>
+			</div>
+			<div class="uses"></div>
+			<div class="tech-level"></div>
+			<div class="legality-class 4"></div>
+			<div class="value">0</div>
+			<div class="weight">0 lb</div>
+			<div class="extended-value">0</div>
+			<div class="extended-weight">0 lb</div>
+			<div class="reference"></div>
+			
+			<div class="entry-parent" readonly></div>
+			<div class="quantity">1</div>
+			<div class="desc" style="padding-left: calc(0 * 20px + 4px)">
+				Monthly metro pass
+				<div class="item-notes"></div>
+				<div class="item-notes">No driver&#39;s license</div>
+			</div>
+			<div class="uses"></div>
+			<div class="tech-level"></div>
+			<div class="legality-class 4"></div>
+			<div class="value">0</div>
+			<div class="weight">0 lb</div>
+			<div class="extended-value">0</div>
+			<div class="extended-weight">0 lb</div>
+			<div class="reference"></div>
+			
+		</div>
+		
+		
+	</div>
+	<div id="footer">
+		<div class="left">GCS is copyrighted &copy;1998-2023 by Richard A. Wilkes</div>
+		<div class="center primary">H3ktor Haxt0r</div>
+		<div class="right">Modified Dec 23, 2026, 10:29 PM</div>
+		<div class="left">All rights reserved</div>
+		<div class="center"><a href="https://gurpscharactersheet.com/">gurpscharactersheet.com</a></div>
+		<div class="right">Created Dec 22, 2026, 11:53 AM</div>
+	</div>
+</div>
+</body>
+
+</html>
